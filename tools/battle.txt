@@ -1,0 +1,101 @@
+advance 1020
+press START 5
+advance 600
+press START 5
+advance 180
+press START 5
+advance 60
+press A 5
+advance 240
+press START 5
+advance 2440
+press A 5
+advance 480
+press A 5
+advance 120
+press A 5
+advance 160
+shot
+advance 180
+shot
+advance 360
+shot
+press A 5
+advance 25
+press START 5
+advance 45
+shot
+press LEFT 5
+advance 15
+press A 5
+advance 560
+shot
+advance 760
+shot
+press A 5
+advance 320
+shot
+advance 280
+shot
+advance 200
+press A 5
+advance 660
+shot
+press A 5
+advance 550
+press A 5
+advance 550
+press A 5
+advance 550
+shot
+advance 900
+shot
+press A 5
+advance 100
+shot
+save 1
+press A 5
+advance 450
+press A 5
+advance 420
+press A 5
+advance 100
+shot
+advance 600
+shot
+press A 5
+advance 900
+shot
+load 1
+press DOWN 5
+advance 20
+press A 5
+advance 480
+shot
+press DOWN 5
+advance 20
+press A 5
+advance 420
+press A 5
+advance 560
+shot
+press A 5
+advance 440
+press A 5
+advance 720
+shot
+advance 900
+shot
+press A 5
+advance 480
+press A 5
+advance 480
+press A 5
+advance 500
+shot
+press A 5
+advance 630
+press A 5
+advance 600
+shot
+save 2

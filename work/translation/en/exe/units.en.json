@@ -1,0 +1,98 @@
+{
+ "EX-08DD7C": {
+  "sha": "8a33c311a24288725a3d3539ade089266daf58b6a773aeeabbc3df1367a28071",
+  "en": "Nadesico-B"
+ },
+ "EX-08DD94": {
+  "sha": "e0eb63a1368b2087c8b79cd16a18e50ab4a67be5df3b67c5c21314d6c4eb2cdc",
+  "en": "Nadesico-C"
+ },
+ "EX-08DDAC": {
+  "sha": "727a631211e45b40b1edf454d5f2fe100b8856a4bc015a38a000acda598b5c4d",
+  "en": "Destroyer"
+ },
+ "EX-08DDC0": {
+  "sha": "fe586af2beb23131e62051a1992ffc4f95e823f156ea9e966558c094cde25597",
+  "en": "Liatris"
+ },
+ "EX-08DDEC": {
+  "sha": "50a5a611de7ab2f55663f00bb1fb4bbbb25961a3dbec0595533df1978931f142",
+  "en": "Katonbo"
+ },
+ "EX-08DE00": {
+  "sha": "98177237adb7b30bc4a6a7c6abfc87bc5e1b76c0e676e77c471a5073a0074c61",
+  "en": "Yanma"
+ },
+ "EX-08DE10": {
+  "sha": "91608cf7121446a03c4f856b75f4fbc5f03f9ee35054f69ce52d96ff5dd3dcae",
+  "en": "Yumemizuki"
+ },
+ "EX-08DE28": {
+  "sha": "bb8b9243cdfd6e8a16adc13a2e41e71d100d2aa84fd6abf7bd4f8abb85df78dd",
+  "en": "Yumemizuki BB"
+ },
+ "EX-08DE4C": {
+  "sha": "a7b534387cfc2634b4c9ec6962bf4dce6e056ef87fdd5aacc439bce0140b3ba3",
+  "en": "Quad Gun BB"
+ },
+ "EX-08DE6C": {
+  "sha": "ddb9b0e20dc37a1391a0d49a58b60bbf124a712d9cde109e2cb6803d0ae3f9c8",
+  "en": "Jovian DD"
+ },
+ "EX-08DE84": {
+  "sha": "5b847cbf697a3781be347192b65ea644ddc9d7bb523e16ffb92c67d6f402df86",
+  "en": "Kannazuki"
+ },
+ "EX-08DE9C": {
+  "sha": "5206be6605cb596a5ef7f14b415370dbd9e10368536b0a742cc3ba25005e7f51",
+  "en": "Batta"
+ },
+ "EX-08DEAC": {
+  "sha": "73262e90ac17bbc2b2fe3c8da50211469302b97d0b3d5b0c17f6f26850e33071",
+  "en": "New Batta"
+ },
+ "EX-08DEC4": {
+  "sha": "deb500bdd6463a94e4009433898e9e85869f274aa8941b40c26d2f7cf74efccc",
+  "en": "Devil Aesti"
+ },
+ "EX-08DEE4": {
+  "sha": "fe476805ff596e836b8ce14d3f6e08e31b10770795e71bc5a19d4fc2df2f4907",
+  "en": "Devil Stern"
+ },
+ "EX-08DF00": {
+  "sha": "24a621d7b81884235d2c2c411d3b1ecc2f1bdb8738a66bb331e815e290793fbe",
+  "en": "Joro"
+ },
+ "EX-08DF10": {
+  "sha": "c310df8f2a27aa60c147e5cd333ac214e021fc33f1624da257997953d44c9cf4",
+  "en": "Giant Joro"
+ },
+ "EX-08DF28": {
+  "sha": "a225efb842f76aa82a7cb5af6fd4cb0e8d240ae375ace3aee2e703da9b8d31a5",
+  "en": "Okera"
+ },
+ "EX-08E48C": {
+  "sha": "93015b3ca2f1be25df3a94fb27072b74cc7a0ad7f6b295d2ecdb51827f220945",
+  "en": "Pillar"
+ },
+ "EX-08E498": {
+  "sha": "860ee1f5c4efc521001688f2d989c01f3b5d844fa700cf18477eb92cbc181279",
+  "en": "Rock"
+ },
+ "EX-08E4A0": {
+  "sha": "d1484da298c3fee8acd720f17cb32d232f9bb9f7f474319645a6302b1d068495",
+  "en": "Cliff"
+ },
+ "EX-08E4AC": {
+  "sha": "25d2c2892dac28cbb6d7515cefd930f8ccb47b10be5fe8a8523493bba761a654",
+  "en": "Tulip"
+ },
+ "EX-08E4C4": {
+  "sha": "4555206486ab666dbb3bf39d69644d5e700cec2faef84545ec36c6a2e997eb71",
+  "en": "Meteor"
+ },
+ "EX-08E4D4": {
+  "sha": "b960bcc6ee9d4c20100e5a416f2ad9a99fd982411b6a5cb274e7b3a1cbb741e9",
+  "en": "Mag. Meteor"
+ }
+}

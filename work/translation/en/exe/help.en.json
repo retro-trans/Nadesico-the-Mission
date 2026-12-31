@@ -1,0 +1,158 @@
+{
+ "EX-082260": {
+  "sha": "e3b2214c112e55e53766ee69f23e88d1dc15e64217df0a1749bf15ec358428bb",
+  "en": "Move at an energy cost.{br0}Aim the bar. Its length{br0}sets distance."
+ },
+ "EX-0822C8": {
+  "sha": "3afcc7d079feaec96e2c4dcd7d87542f17d9e2c23da05bce60c03077515db522",
+  "en": "Too far from Nadesico?{br0}Your Aesti's battery{br0}drains slowly."
+ },
+ "EX-082320": {
+  "sha": "704ddab57c04f0986dda9a34083ecbe6ab9da7c38ea58e33ea671d758e3aa608",
+  "en": "Show combat commands.{br0}Use Change to customize{br0}the Action menu."
+ },
+ "EX-08237C": {
+  "sha": "09d86083dd05e587db113dd49378f6f0cc96b1eb25f17e0da80bb64e4d7db27c",
+  "en": "Show combat commands."
+ },
+ "EX-082398": {
+  "sha": "1cc1c222f4428597dd7a63b83392570dfc302910506dcf22127e4984778f286d",
+  "en": "Use Link Skills.{br0}They form at turn start.{br0}Change clears them."
+ },
+ "EX-08240C": {
+  "sha": "6c08bf40478fce8e282437d483a612fdffdfeec6ad5a34f691179ec85694549d",
+  "en": "Edit Action commands.{br0}Their order determines{br0}your Link Skills."
+ },
+ "EX-082470": {
+  "sha": "26064dee07d08c29b26d9c0401fcc99879795653e9670452c389bbae83eb5d67",
+  "en": "Show Status, Analyze,{br0}List and Report."
+ },
+ "EX-0824A8": {
+  "sha": "235b92b851175dc8e77f9cd3d963cf49edc01f70a72ec66b37c0412434201512",
+  "en": "Adjust options, including{br0}Captain Mode (auto)."
+ },
+ "EX-0824E0": {
+  "sha": "179f197a750ecadc91c09fd8a0b548ea93ec4d9c6b7a772ccd1468b3000db0e3",
+  "en": "End your turn.{br0}Fewer actions mean{br0}a shorter wait to act again."
+ },
+ "EX-08252C": {
+  "sha": "87a13f01daf3e8dc6225871352d8a9cf75b4e5fac00b18e7c5aa749659b08fd5",
+  "en": "Check the status of the{br0}Nadesico or an Aesti."
+ },
+ "EX-082568": {
+  "sha": "8b2511852f5d409ae73e607e5ccbd9364bf0709ce57e6c3af4af17251213f782",
+  "en": "Hari analyzes the enemy{br0}and shows its stats."
+ },
+ "EX-0825A4": {
+  "sha": "24defb629eabacf257206bc45c6db88254cc81b9ee3cbad3b0468987b6657491",
+  "en": "List all units{br0}on the map."
+ },
+ "EX-0825D4": {
+  "sha": "01cea874a62c7243eb623fa410281fa0c847f7a7be0958d7f983db433875ec8f",
+  "en": "Check the Nadesico's condition{br0}and see which parts are damaged."
+ },
+ "EX-082624": {
+  "sha": "cadceb2631c851aff2fd6eb9e0903fcc12ad7e7f91c792b7f160b4698a43791a",
+  "en": "Fire missiles. Higher levels{br0}add moves, accuracy{br0}and shots."
+ },
+ "EX-082684": {
+  "sha": "8fecb8c30a2a3a9ad9c07b53a3413a8302e31a1890ab6609067e4beb9b1f04d2",
+  "en": "Fire Gravity Blast.{br0}Levels raise power,{br0}accuracy and shots."
+ },
+ "EX-0826E4": {
+  "sha": "2f8e75659bb44f559822eb9f6b171773fc7799d655187f781d464c4bd0a3e920",
+  "en": "When attacked, lower{br0}enemy accuracy. Higher{br0}levels cut it more."
+ },
+ "EX-082744": {
+  "sha": "7a1e4265079fb52fd7619991655f989178302610958d82a0c827d5024a30530b",
+  "en": "Toggle Distortion Field.{br0}Boosts defense but{br0}uses more energy."
+ },
+ "EX-0827BC": {
+  "sha": "b9d53b6e8d58db6784d26d6b43bdfbf37a8d32e9557a8a4960888e164d1be790",
+  "en": "Restore HP or fix{br0}a damaged system.{br0}One repair at a time."
+ },
+ "EX-082818": {
+  "sha": "6a8a037f6e017bc6b2eb61161fb4792769f6f68a207aed15fabd09d62747b3df",
+  "en": "Launch units from{br0}the Nadesico, one per{br0}command gauge level."
+ },
+ "EX-08287C": {
+  "sha": "d96a6ace0040135d15a0358373b6a6e44b3a49061ff0d65ab2a6b0b60ba5ed0b",
+  "en": "Apply changes."
+ },
+ "EX-082890": {
+  "sha": "06f3363ba2b15676fa68d4fef4a8a8532b934ca2a5056a40fc75272abfb5959c",
+  "en": "No command."
+ },
+ "EX-0828A0": {
+  "sha": "5fa8f17337ed6d476bb5773b960447e26240c77af7ec4f0a76afe31c79829150",
+  "en": "Fire your Aesti's{br0}weapon. Close targets{br0}are easier to hit."
+ },
+ "EX-0828F0": {
+  "sha": "fd304ce6c77ad42d8ee574d2c618dc9d859d8542198241d7dfd7cf42ffe0b66d",
+  "en": "At high IFS, use{br0}your weapon's special{br0}attack. Costs IFS."
+ },
+ "EX-082960": {
+  "sha": "28ce7196a339397f3f587367407bd5bd56e3e56a36c7991c98bd6a912fde2171",
+  "en": "Only when attacked.{br0}Lowers enemy accuracy."
+ },
+ "EX-08299C": {
+  "sha": "f189fb2f74f0e08e8c13fb442f094629d94b3c30b7a891931075ad7c5ac74bc5",
+  "en": "Boost Distortion Field{br0}activation odds for{br0}a few attacks."
+ },
+ "EX-0829E8": {
+  "sha": "5364559e32d1269f8330b5dd20c53cd7131cb9602319469cba14d7642fddeee4",
+  "en": "Focus on attack.{br0}Raises accuracy.{br0}Higher numbers last longer."
+ },
+ "EX-082A48": {
+  "sha": "232b2fca85e7502cc853a2545b7edce2245f362b0b1a2bb22c679cb5656127bb",
+  "en": "Focus on evasion.{br0}Take fewer hits.{br0}Higher numbers last longer."
+ },
+ "EX-082AAC": {
+  "sha": "e4cd80f915c51c2063a74ec71c5be4f48e897fb1757999d54d3b2188327f7f5a",
+  "en": "Max field output.{br0}Block all attacks.{br0}Higher numbers last longer."
+ },
+ "EX-082B20": {
+  "sha": "715e558604231419cdddd2b418ab847b689a81beff7eccdfd0b0031190e76e6b",
+  "en": "Fully repair ship systems.{br0}Restore double HP."
+ },
+ "EX-082B58": {
+  "sha": "201c0eeb401e49ee958fbf3c8675cbbb6c4062fdc9fefb7aad300d0c245ac7ef",
+  "en": "Fully repair one Aesti{br0}in the hangar."
+ },
+ "EX-082B90": {
+  "sha": "7935ae8df49bf0857ddb04ec8d27967497edf66cfd94e539cd30c60c5ae0e0d1",
+  "en": "Speed up the Nadesico's{br0}actions until next turn."
+ },
+ "EX-082BD4": {
+  "sha": "bda0dd7f44b2a22e601646e489ff6498d680c01fca399198a12ff555aa91d5a0",
+  "en": "Max out main engine output{br0}to move faster."
+ },
+ "EX-082C18": {
+  "sha": "c0264d050b82a15a0ae253347ffc4c96f21560d8617d0d40fee44b908a007c2a",
+  "en": "Restore some HP to{br0}one deployed Aesti."
+ },
+ "EX-082C4C": {
+  "sha": "559fe363810c9df4e65d6200f61edb409468da7afc36e916e022007d29c61ccb",
+  "en": "Ram the enemy.{br0}Both target and Nadesico{br0}take heavy damage."
+ },
+ "EX-082CAC": {
+  "sha": "25d7efa51e73df02dbf07307503866c53c2d50b7b73cb3e21d5d88f4cad5f362",
+  "en": "Ram with the field up.{br0}Unstoppable, but we{br0}take minor damage."
+ },
+ "EX-082D1C": {
+  "sha": "e2b5db39e429cc14df235ca5fde5e56ca18d0f85a32ed7375af0f5708f72ab85",
+  "en": "Mine the area.{br0}Hits foes and stalls ships{br0}by damaging engines."
+ },
+ "EX-082D84": {
+  "sha": "53b06deaa5a3c4c8b140efae78959ed9f84e594e7a6338ddb8b9bce992a51704",
+  "en": "Attack with a docked{br0}Aesti, then launch it{br0}after the strike."
+ },
+ "EX-082DF0": {
+  "sha": "7b9eaf91899c3d52b233e8a6ce0c073f4db24853b7ed0a8b5de2bc18bb6b06d0",
+  "en": "Aesti pilots launch{br0}a joint special attack.{br0}Costs IFS."
+ },
+ "EX-0835F4": {
+  "sha": "1b65c3f667ff865fe3bdeea2693e45dd11e9749316b2beefc720f321cf0dcacd",
+  "en": "Omoikane"
+ }
+}

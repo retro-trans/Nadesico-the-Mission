@@ -1,0 +1,32 @@
+press A 5
+advance 220
+shot
+press A 5
+advance 220
+shot
+press A 5
+advance 220
+shot
+press A 5
+advance 220
+shot
+press A 5
+advance 220
+shot
+press A 5
+advance 220
+shot
+press A 5
+advance 450
+shot
+save 1
+press B 5
+advance 45
+shot
+press UP 5
+advance 40
+shot
+press A 5
+advance 350
+shot
+save 2

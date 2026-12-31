@@ -1,0 +1,4306 @@
+{
+ "EX-08015C": {
+  "sha": "29309813b26e59359d2a4d66992525b95d5ccf928533f31ab0ef5bdc6b391465",
+  "en": "%s{br0}Raising Distortion Field."
+ },
+ "EX-080188": {
+  "sha": "21d52035e5e192707ba2de4067e6755b512bedce22baed99c585969afcfcb84f",
+  "en": "%s{br0}Distortion Field up."
+ },
+ "EX-0801B4": {
+  "sha": "5cb2a29b426683b5e68b8c8b872b98c13b7aaa3b6d7f0159e17c644e09802988",
+  "en": "%s{br0}HP fully restored."
+ },
+ "EX-0801CC": {
+  "sha": "437d205297e030974ca9fb5a6f35d4f2e37cbbc4c90febff5ebd41c54622940b",
+  "en": "%s{br0}Restored "
+ },
+ "EX-0801D8": {
+  "sha": "8e0389763c43689040c47fbfedbeb76c329a150e569656d049eaa18d603316b6",
+  "en": " HP."
+ },
+ "EX-0801E8": {
+  "sha": "c58ee0ec9c8f7a3ceb53e71b6e8b7457168d324686e814c269638dcd4988f545",
+  "en": "%s{br0}Repairing %s."
+ },
+ "EX-080234": {
+  "sha": "7a6126cc4bc5b851830515f59ec0cb4a38b0fb3784ed9e2cd3d981e07e5536ea",
+  "en": "We'll hit our own side.{br0}Are you sure, Captain?"
+ },
+ "EX-080270": {
+  "sha": "4e36bfb239fdc796b9177e3cdf2c034fa1a13b647148cd7cff7d980c97c9e177",
+  "en": "Captain, allies are{br0}in the Gravity Blast's path.{br0}Fire anyway?"
+ },
+ "EX-0802C4": {
+  "sha": "63804623f2775ecc2d4753d90e0da767b08e346353b427c708319def93a40f4b",
+  "en": "Allies in range.{br0}They'll take damage too."
+ },
+ "EX-080300": {
+  "sha": "994962885bf6a874bd45094f946f1b08d70759e2d7b01059ed0055ba9f9fd378",
+  "en": "Allies in range!{br0}We'll hit them too{br0}if we fire now!"
+ },
+ "EX-080350": {
+  "sha": "a6c93ea8ba651395a9f8e61a258aa46ab4635c346c256f0ff61cb02dfa7e1a10",
+  "en": "Attack anyway?"
+ },
+ "EX-080368": {
+  "sha": "f8ac19f830979cbd635d4315b9791d2b666b9df7c7d37aae180ab20c49630a3a",
+  "en": "Yes"
+ },
+ "EX-080370": {
+  "sha": "93c28c10cad7e4252ce3ac531c73bd2a53663ff85b53eb7e1cead863a9cdf150",
+  "en": "No"
+ },
+ "EX-080378": {
+  "sha": "394d6bda3fd7b9e171a9bd7cc45db871d327cafb62bd185dc92456e3d6a269ad",
+  "en": "Fire the Gravity Blast!"
+ },
+ "EX-080394": {
+  "sha": "6ea30b1981f09c5c29aa98f3315f5bcf2baf1dd6d66f86bf918abc73ba236309",
+  "en": "Firing Gravity Blast!"
+ },
+ "EX-0803B4": {
+  "sha": "fd48c77c78abb07e943070a92c32d14596d9845bc72dd96e38f8de3a8cad3c18",
+  "en": "Here comes the Gravity Blast!"
+ },
+ "EX-0803D4": {
+  "sha": "e7075349d3e06539a4bcbf50e5026252421a6d116a9fcddcf2c2d9a8dcf92631",
+  "en": "%s lost power.{br0}Distortion Field{br0}disengaged."
+ },
+ "EX-080438": {
+  "sha": "8faaa6c7a02b50fb4226109986ec4e31d0518461e02b50ba0918f91cddbe3937",
+  "en": "No counterattack command."
+ },
+ "EX-080458": {
+  "sha": "76c213a1b885e253e411caaff96a7e831b997545f8a596d84b142f49cdc1d844",
+  "en": "Distortion Field activation{br0}chance boosted."
+ },
+ "EX-080488": {
+  "sha": "5aa8afd49ddb64dc70e7f96fcf48e79356e1272554debcc8766d6f4371ac59bc",
+  "en": "Unavailable."
+ },
+ "EX-080498": {
+  "sha": "fc8be31f55e3349a99f5edd4c2023ab62d856c74ce06cf756e62607874f0d81a",
+  "en": "Battery too low."
+ },
+ "EX-0804BC": {
+  "sha": "119f658733f9149df3c02d6030906b1aa336b5369b3c9b918d82539f0eebe84a",
+  "en": "Distortion Field boost{br0}lasts one attack."
+ },
+ "EX-0804F8": {
+  "sha": "566a39f728b976d4c9931c6e3ec707170b212fbbb71d62bda8e21e7a6ac457a1",
+  "en": "Engine output too low."
+ },
+ "EX-080514": {
+  "sha": "5be2dc846e0af5b4fc79536388b80902b4b8a07debefe6e139044763d5c0ca13",
+  "en": "Out of order."
+ },
+ "EX-080520": {
+  "sha": "0abe3aca362b0fa04b98904e86fad5f860a63306835b807ba2a154d2377ee8fa",
+  "en": "Distortion Field{br0}unavailable."
+ },
+ "EX-080550": {
+  "sha": "d9cf14e9c264795997681f0a3289946dd075df0512a35d5ddc36f9e8641cd2ea",
+  "en": "No weapon for counterattack."
+ },
+ "EX-082F90": {
+  "sha": "490f811beaa765326d0804b2a3b5d3398d02e950cc0ef32e32503139d16e0ef0",
+  "en": "Bridge hit. Half your commands{br0}are unavailable.{br0}Repair at once."
+ },
+ "EX-082FEC": {
+  "sha": "140903455b27b1c4246d9ac7452fdae24d1d71c2b9a5616fb6e35ff39aa54cc6",
+  "en": "%s{br0}%s{br0}took damage."
+ },
+ "EX-08300C": {
+  "sha": "f87c6ea50866219331ae57e1c3249b814cb88d8c7d953635bee5f42ab6b8c50f",
+  "en": "Bridge disabled.{br0}Combat commands unavailable.{br0}Repair at once."
+ },
+ "EX-08305C": {
+  "sha": "67097143a4a4b160da23aad04953bdfff9e28fa3e609a67694df2da3354de052",
+  "en": "%s{br0}%s disabled."
+ },
+ "EX-083070": {
+  "sha": "46d54ed7f534c40b2c3a22a9e7754dd4b2cdfe49859be4a8cbf374c80915570e",
+  "en": "%s{br0}%s detected."
+ },
+ "EX-083084": {
+  "sha": "e7075349d3e06539a4bcbf50e5026252421a6d116a9fcddcf2c2d9a8dcf92631",
+  "en": "%s low on power.{br0}Distortion Field{br0}disengaged."
+ },
+ "EX-0830CC": {
+  "sha": "5741e09475e344f16e0799b7aa429fa539f62733f173dd307a6191f631985b83",
+  "en": "Brave Crystal{br0}Courage +1"
+ },
+ "EX-0830FC": {
+  "sha": "369666f6e842c2a64900ba0139f6b5334d267cd82efc18de694c0933d7c13c73",
+  "en": "Accuracy Crystal{br0}Accuracy +1"
+ },
+ "EX-083130": {
+  "sha": "0c84fac6f192ab7861f9bb34808b8bea43716f4f85a3a9973a51ead93d9442c3",
+  "en": "Sense Crystal{br0}Reaction +1"
+ },
+ "EX-08315C": {
+  "sha": "56348898ce600288c64a97067de745e1f0f798e7c9ddda670eea27ec1725da59",
+  "en": "OOPArt raises your stats{br0}without raising your level."
+ },
+ "EX-083194": {
+  "sha": "fc82a17c01562c2f7526acf904c7128a8259403abc22ba80cd5d86e61f624161",
+  "en": "All enemy units destroyed."
+ },
+ "EX-0831B0": {
+  "sha": "7eeb09d2e2c3d33ce55fb2750f07f13ba94c86b2f4d47d460461f03e873f730f",
+  "en": "Captain, my missile pattern{br0}is available now."
+ },
+ "EX-0831E4": {
+  "sha": "9c0d69ed6d053015b7a888baa02c5baebf1aac84c7259f3813dac40f632a6b13",
+  "en": "I added my missile pattern.{br0}Give it a try sometime!"
+ },
+ "EX-083228": {
+  "sha": "686773c7fb626ce469f1561b990890bf138510860440c21c8b8057ab0a667a0f",
+  "en": "Takasugi missile pattern ready!{br0}I'm proud of this one!"
+ },
+ "EX-08326C": {
+  "sha": "261d55486a8fc8198258543f28d25ce8b4571b9f65e150ecd606cd827bb5cb56",
+  "en": "Hey, Captain!{br0}I put in a new missile pattern!{br0}Try it out."
+ },
+ "EX-0832B0": {
+  "sha": "20be27d0b9d89c4c84da96940335e8c6d1d61330f36834131dd2a0d309e82293",
+  "en": "Hey, I thought up a new missile{br0}pattern! What do you think?"
+ },
+ "EX-0832F4": {
+  "sha": "799760800a177bf0367755481434e5f44adf0a6c0062d81ee96e918b699bc19c",
+  "en": "This is how we fire our missiles!{9875}"
+ },
+ "EX-083318": {
+  "sha": "baefdcbd5355f0a252b1a89243e466f665b748382127e292e23c365da62cbc07",
+  "en": "I used past battle data{br0}to design a new missile pattern."
+ },
+ "EX-083360": {
+  "sha": "c159aad9eeaab15de756114b50bbc68861c5248b38b4331ad62bbd7fda67a504",
+  "en": "I added my pattern, Captain.{br0}Fire efficiently{br0}and save money!"
+ },
+ "EX-0833B0": {
+  "sha": "b06e1ed6d0eef8c62731c84d41bbfa8d973a2f92c37a626488d60072d307a571",
+  "en": "My ultimate missile pattern!{br0}Raw power!{br0}Trust your mechanic!"
+ },
+ "EX-083400": {
+  "sha": "c7796464d2c4ff7ef2a1c141115a8ca38a37d646a90469ace82a84989d33dd16",
+  "en": "Order up!{br0}One new missile pattern!"
+ },
+ "EX-083430": {
+  "sha": "ffca950d2b6ff4dc74f37f0ffc1d768b9a68157a41d78bef7e8b2ffd7b155e16",
+  "en": "From the science team, Captain!{br0}I added a missile pattern."
+ },
+ "EX-08D034": {
+  "sha": "d86d0a19ba66e9e5ca8169bd180fc07104b68fd7d4c328cdc88137e51f01854b",
+  "en": "D-Field"
+ },
+ "EX-08D044": {
+  "sha": "50850c04a7eafc6385224306e288b1736608f0a02b598bb72892b1f55e06cc06",
+  "en": "Hangar"
+ },
+ "EX-08D04C": {
+  "sha": "75e3a8dda12b7e84d0f6c1365fdadd70d436452ed1bd351b22d93fe36f50576b",
+  "en": "Armor"
+ },
+ "EX-08D054": {
+  "sha": "6c26e67601c013b47c9584c5cca96ff933ee629f975a5516d592320228d7f7fb",
+  "en": "Bridge"
+ },
+ "EX-08D060": {
+  "sha": "7c6385ae1c9a509fe0630362853724fb59998a8d54879c7aa88cb591d2926bfb",
+  "en": "Phase Engine"
+ },
+ "EX-08E5B4": {
+  "sha": "738fc4548c5af8d25c616ae50bf6c0c2de51349d5ed2e12dbe6e43605909e496",
+  "en": "Gravity Blast"
+ },
+ "EX-08E5C8": {
+  "sha": "230c8add755e4ca27b3aaf61b586a7de4961c6263895f3f28d8dbd2e3f3b882d",
+  "en": "D-Field Blade"
+ },
+ "EX-08E5E4": {
+  "sha": "074b942da84e0f83e5a94401de91c3fc8eae6000139a2115c0a4788182bf63a0",
+  "en": "Aesti Hangar"
+ },
+ "EX-08E5F8": {
+  "sha": "75e3a8dda12b7e84d0f6c1365fdadd70d436452ed1bd351b22d93fe36f50576b",
+  "en": "Armor"
+ },
+ "EX-08E600": {
+  "sha": "6c26e67601c013b47c9584c5cca96ff933ee629f975a5516d592320228d7f7fb",
+  "en": "Bridge"
+ },
+ "EX-08E60C": {
+  "sha": "7c6385ae1c9a509fe0630362853724fb59998a8d54879c7aa88cb591d2926bfb",
+  "en": "Phase Engine"
+ },
+ "EX-08E61C": {
+  "sha": "e2f2f67890c4789296ba2993030376eb2043a46b6eb8319bfaa986e329332857",
+  "en": "Normal"
+ },
+ "EX-08E624": {
+  "sha": "97baecb66274ddc190594b1181de49eb71b51b33655ea1df51500ea8b11e3526",
+  "en": "Armor Dmg 1"
+ },
+ "EX-08E630": {
+  "sha": "d334125a5dabd9ce194557d35978905553e5ca0b4ab04fe4b1f5aca59f5f7f2b",
+  "en": "Armor Dmg 2"
+ },
+ "EX-08E63C": {
+  "sha": "2293040da617c2f54d9c0be88e0211afda864a62c8f97f28203d6d436e05b9b4",
+  "en": "Armor Dmg 3"
+ },
+ "EX-08E648": {
+  "sha": "a79537afebb110f6873d0f88fefbfec3d6e520260190e4b103171797cf9e0848",
+  "en": "Booster Dmg 1"
+ },
+ "EX-08E65C": {
+  "sha": "5c45026d1344a4f2f58ad14fd1ca2ce58339c1da624a8e7ec15750dc8fa30231",
+  "en": "Booster Dmg 2"
+ },
+ "EX-08E670": {
+  "sha": "845055e1e6243508a9e74387c820d068995cf547f8126d0ff495034cd1ca99e8",
+  "en": "Booster Dmg 3"
+ },
+ "EX-08E684": {
+  "sha": "89bcf3efe8f3a6549f85714b0e204e3cb6d1f89460875b261c311a92638f3a86",
+  "en": "Field Offline"
+ },
+ "EX-082E48": {
+  "sha": "fd8016b0982a519548918702542806ee41ad15089397df133692d16f1840dc51",
+  "en": "Hit"
+ },
+ "EX-082E54": {
+  "sha": "bd15c177b7959a7fbceacbc01996359571798eb46ab313370880254cb6e6a645",
+  "en": "Power"
+ },
+ "EX-082E5C": {
+  "sha": "a0387a3cb6f7d2611d5e1884fa7743d599910e16af8bc388fa3ede5bfe485df4",
+  "en": "Evade"
+ },
+ "EX-082E64": {
+  "sha": "b1f692e4b4a52a818af0f79998bcad510117664bad6fc39f786044b6157ef6f4",
+  "en": "Barrier"
+ },
+ "EX-082EA8": {
+  "sha": "54d50a24aef033fded826f57a1c461a63c991cf5534fd9cc1fede921f3785b53",
+  "en": "Aim 1"
+ },
+ "EX-082EB4": {
+  "sha": "b3c98792c008c58db8aeffbce19b47254057a43d93f14a76a43285d5acfb7aca",
+  "en": "Aim 2"
+ },
+ "EX-082EC0": {
+  "sha": "dd76c8579cf8cc51816849e4f4b697cc3e909d06f4453d4bb16056cc2c93e21e",
+  "en": "Aim 3"
+ },
+ "EX-082ECC": {
+  "sha": "22d1746ebc10c1294de92430a0498b9fccd156b8fb7d6b5302157bea51add30a",
+  "en": "Dodge 1"
+ },
+ "EX-082ED8": {
+  "sha": "eb23a249b90862e1f35b6b5c0d1b40e7ab63f819a8e4fe95547048ef4cb1ff7a",
+  "en": "Dodge 2"
+ },
+ "EX-082EE4": {
+  "sha": "ce44bbc6eec459cd17f55dcaa96c7fc5819b3e58f2894104584f2d2cd080559c",
+  "en": "Dodge 3"
+ },
+ "EX-082EF0": {
+  "sha": "63bfe45a8cca9d2abd4507f18cfe01dcca74b0a212029778c35e0bc9824f12aa",
+  "en": "Shield 1"
+ },
+ "EX-082EFC": {
+  "sha": "41734459cde54460eb297ec021b84af64814541c37feeb0f74667466958e8b23",
+  "en": "Shield 2"
+ },
+ "EX-082F08": {
+  "sha": "5dd5d1c4e7ed99208af6f9157f5a811544bbaec42c871d1524e8de208706fe9a",
+  "en": "Shield 3"
+ },
+ "EX-082F14": {
+  "sha": "b8e5a26b5ad4a31a0e401c61163305f8c22be1b5c0181a73570fb7d72c65a2d2",
+  "en": "Hot Fix"
+ },
+ "EX-082F20": {
+  "sha": "e049cbf0931937d316d2b96a394873d5ed99f54bf3650f8910277a1cf40717a8",
+  "en": "Repair Unit"
+ },
+ "EX-082F2C": {
+  "sha": "24575b60690c2144fdb34d9555a20664265a02393add06bcc69a0b16cebd1913",
+  "en": "Judgment"
+ },
+ "EX-082F34": {
+  "sha": "3a211caec72af665170b5de701e6710f6778525a1eb3f6c232483f30830b64d5",
+  "en": "Full Power"
+ },
+ "EX-082F40": {
+  "sha": "dd075140ff1ae82cee0d52a7f580efb32e525c94aa9e5c00794011589c142163",
+  "en": "Rescue"
+ },
+ "EX-082F4C": {
+  "sha": "5badab0dc928b8359568e5afb26764c7382637f3167d5386a32edd82c8da5103",
+  "en": "Ram"
+ },
+ "EX-082F54": {
+  "sha": "88a6b2e0a3d3786915dbf05e154b05866c7a73ba08293e05fce8a2576c47bdf0",
+  "en": "Kamikaze"
+ },
+ "EX-082F5C": {
+  "sha": "823ad5aee52ba0fac7564f943b4c38bc45a7e66b77f39f7ed6020bbcdf65624a",
+  "en": "Lay Mines"
+ },
+ "EX-082F68": {
+  "sha": "415a9038a03bedec1c29a61de7d2585aac8e0969ebe0e9975d431842ff5d12fc",
+  "en": "Cover Fire"
+ },
+ "EX-082F74": {
+  "sha": "5f7bda3104f1a1b1d2d768aba1071a3164a24d87f30574fb49678bdef28e1c66",
+  "en": "Combo"
+ },
+ "EX-083AE4": {
+  "sha": "b2982ecf51785c22704e354f879c0249449a043a19ef0670dc349e52f76bb2ed",
+  "en": "Drone"
+ },
+ "EX-083AF8": {
+  "sha": "519a78efa1e63e3dc67e298b44b323f34f38e3829fa22a284f170378b200def5",
+  "en": "Assault AI"
+ },
+ "EX-083B10": {
+  "sha": "cf0296e79f14d71b137b4c6f9daaa7999b334a290831cd36c537f8ba96f81262",
+  "en": "Hermit Crab"
+ },
+ "EX-083B28": {
+  "sha": "e7c5eb0bf15301b4901a5062479ae21ba749efbdad921528f04afa8a739bd45a",
+  "en": "Sniper AI"
+ },
+ "EX-083B40": {
+  "sha": "500e92e9224d8dfd58259b586443249e799aa4eac1dfd201c19fe394fcc79b60",
+  "en": "M. Successors"
+ },
+ "EX-083B58": {
+  "sha": "d90788676ecaaf7bd828476538fceaa72dad6d05895761a4fd4849547773619f",
+  "en": "Defense AI"
+ },
+ "EX-083B70": {
+  "sha": "8a42b6b85c0e00f137edf69f6d30eee447648954f933964fc987b53814a5f12d",
+  "en": "Honor Guard"
+ },
+ "EX-083B80": {
+  "sha": "d6211fdf7665339639ef2641512d867eb3f4e69a2e0a264325643dec4f320d69",
+  "en": "Unknown Drone"
+ },
+ "EX-083B98": {
+  "sha": "c1baa24bc1db12dcd63045a63d90d5385e3b80c2e55c46b8c5005819cc299c42",
+  "en": "Nagumo"
+ },
+ "EX-083BA8": {
+  "sha": "890cd33ae8e99af8cf4fa4021b2da3ca46f29519e8753df8e6ef7f858aa595dd",
+  "en": "Sharon"
+ },
+ "EX-083BBC": {
+  "sha": "0c0e911ed440eab2f166ffc4bb1a93731bf6b2d4d0306467d4945e8cfe944593",
+  "en": "Hokushin A"
+ },
+ "EX-083BD8": {
+  "sha": "e66b4347ea7c5e2f1f1f04a7316556e562ae2d7034f1fe3d9b62b8eac0d81979",
+  "en": "Hokushin B"
+ },
+ "EX-083BF4": {
+  "sha": "2e713705658c14b19008e1819145fa0971e7984ae969a620e01daf53ae8144bb",
+  "en": "Hokushin C"
+ },
+ "EX-083C10": {
+  "sha": "9c46e4b01a2f613cceecfba8a550dbd8a5ff8bb42210c27861de818a67789c3b",
+  "en": "Hokushin E"
+ },
+ "EX-083C2C": {
+  "sha": "778cac3cce613171776b36f8929356b77cd9605de695093e06e1270d50568fce",
+  "en": "Space Force"
+ },
+ "EX-083C44": {
+  "sha": "c059fc71f37154c895dc01e7d30db809147c62a641e93264cb3ec722d0b8a271",
+  "en": "Space Officer"
+ },
+ "EX-083C58": {
+  "sha": "810f448e0a9d1c46bbc96fcc7c48b3fa49b23496460f0bbc234da4172f810c6f",
+  "en": "SF Captain"
+ },
+ "EX-083C6C": {
+  "sha": "b693cab9668adcb5c0088e499d48d5683385196280208ec04563c2a2479794bc",
+  "en": "JF Soldier"
+ },
+ "EX-083C84": {
+  "sha": "593f6ae1c0925512ad799f192cd322eee63a62bcc0a565b477857c239ab5e569",
+  "en": "JF Officer"
+ },
+ "EX-083C98": {
+  "sha": "e685b6be1ea59dee6bd609668becc95ea81f1daf4d47a9bab431775e72087ccd",
+  "en": "JF Captain"
+ },
+ "EX-083CAC": {
+  "sha": "3e665803dc2cdcb9fbcbd46c4609f9d97f20785347f329fbe5ed16e39a358c4f",
+  "en": "Soldier"
+ },
+ "EX-083CC8": {
+  "sha": "6d08b35c533cc066a70bbea71f31c01e4b6a754a20ffffb1b4abfe176b48e5aa",
+  "en": "Unknown"
+ },
+ "EX-083CDC": {
+  "sha": "ef292034bcdb06492babdae6682f0c8d6b02ed4f5ed44a2aaec541899c43532a",
+  "en": "Berserk AI"
+ },
+ "EX-083CF4": {
+  "sha": "b50a442540b92c2b0197bfe16977af2d479c2330dd4853335a4b2326bbf213f0",
+  "en": "Speed AI"
+ },
+ "EX-083D0C": {
+  "sha": "54f4a73b5b793d716c89628ce9299448ae241ec6a4e8f20c3052f50b8ee7072d",
+  "en": "Ko-Batta"
+ },
+ "EX-083D20": {
+  "sha": "9dc3fad6199fd980fbc4f5f570e65f8665b48f058423e0e5f82318dabecf4c53",
+  "en": "Shock Trooper"
+ },
+ "EX-083D34": {
+  "sha": "25a8950f9baa03a692939403582c24f5b46fa7d8af3de9fc35d94082f09b9092",
+  "en": "Sniper"
+ },
+ "EX-083D48": {
+  "sha": "1f05dc9ec99c931536afefa042e094166ea29efb79d258eeaff927dd4a633856",
+  "en": "Guard"
+ },
+ "EX-083D58": {
+  "sha": "e0e49373ae68d43a520dc7d26c5e522eb063c964ff4d3b0b4be55a1faff886f1",
+  "en": "Assassin"
+ },
+ "EX-083D68": {
+  "sha": "e129f8553fe67f064277c70b4ed139ba30aefd24f1bfd89a9959b21f25ca9efb",
+  "en": "Reflexes"
+ },
+ "EX-083D70": {
+  "sha": "95e241dab8301f03117d6deb955cbc44490ad0e039bd79763ea1f0cd3c5c4a91",
+  "en": "Focus"
+ },
+ "EX-083D78": {
+  "sha": "c4bf3bbdfc9dcfe2b2b0d4d1e02ddcf0c424404710c6bbb1353f2ed616cab86b",
+  "en": "Weak Point"
+ },
+ "EX-083D84": {
+  "sha": "3b1b5f111f109ac2b3b1274e9b7001daad9a7a999e17a73d7160e8dda1ff70e4",
+  "en": "Fatal Blow"
+ },
+ "EX-083D90": {
+  "sha": "4824b1b607811dfbfaca49895e491247fd7087bcbf92f2a82141ff6579983e6d",
+  "en": "Mind Shield"
+ },
+ "EX-083D9C": {
+  "sha": "e4609b46def0768f23a6811d4dddcbe9d1bd28f2391d61907e7573867340e0ed",
+  "en": "Endurance"
+ },
+ "EX-083DA4": {
+  "sha": "77e6530cda507cbd1a66db5642173eb525cdbf7a24e8680f8d24378a4942e850",
+  "en": "High Speed"
+ },
+ "EX-083DB0": {
+  "sha": "a9088a738182d7f5648dbbe359d9cef15a1263ed9fef0b38856d80a05977a069",
+  "en": "Move Up"
+ },
+ "EX-083DBC": {
+  "sha": "0b96f3a2c805af520c805b550b6af2f5b4ec1b7f8f79cba055397bd714675c42",
+  "en": "First Strike"
+ },
+ "EX-083DC8": {
+  "sha": "27bd0f27d45ec7aaf60d1600820dc1606cc5db48fcebb11f8e936cdd67963d9e",
+  "en": "Aim Up"
+ },
+ "EX-083DD4": {
+  "sha": "0826f7f04de279d2ccef3b9b867d7e8d04920d34d85f538274e7f0aac403c48b",
+  "en": "Evade Up"
+ },
+ "EX-083DE0": {
+  "sha": "915271b77cb4b0cb6a5576c751e1264c27879939c0ff725c95e3393d9f72cae1",
+  "en": "Backup Power"
+ },
+ "EX-083DF0": {
+  "sha": "39506460cae9eb093641d76fb91e988dd75a59245ea4427059129cdb124ce284",
+  "en": "Ruri"
+ },
+ "EX-083DF8": {
+  "sha": "155190d8e8c35b7990aabda9f58f7936401cb22a1a97f391c3178bf74ed890e9",
+  "en": "Hari"
+ },
+ "EX-083E04": {
+  "sha": "00e1527781d0ef41c454795b152b96838a9445d4444aed387cc06b522a2d3ebb",
+  "en": "Saburota"
+ },
+ "EX-083E10": {
+  "sha": "1c2adbcaf923d66ed2b29b52570c3122a96f7c53dd7daa31df710b03d47b64fe",
+  "en": "Ryoko"
+ },
+ "EX-083E1C": {
+  "sha": "af718244d45efed5a248457734488d6a7dda3a9bde7d39084fb8a4eb4ad50afe",
+  "en": "Hikaru"
+ },
+ "EX-083E24": {
+  "sha": "f8f1a30989527a3f9e60a60aeb88600aab39ec52e8be366f80d8ef17506b6dc5",
+  "en": "Izumi"
+ },
+ "EX-083E2C": {
+  "sha": "906a98f144639c5d0e9edca34fea07364326be1534e695904f1f317f37355413",
+  "en": "Goat"
+ },
+ "EX-083E34": {
+  "sha": "198d2f980d97d4d4f49bd0e0058bc60c35194c057de9ffe8c7e40bf6e0eb7119",
+  "en": "Uribatake"
+ },
+ "EX-083E40": {
+  "sha": "6697b25ae6328f7b2048631bfdf08dd66a5d2799aab7e38b1aa1fe4b68d9cdc8",
+  "en": "Inez"
+ },
+ "EX-083E48": {
+  "sha": "8d2ad0260fd282377f644185f859dbefcb092d5d5ab8962f09a2c36c38e05cb9",
+  "en": "Haruka"
+ },
+ "EX-083E50": {
+  "sha": "12031dfa059046487173f144f9cd5ab066bdd7332cd1ff1bcefe2ec092940fba",
+  "en": "Yukina"
+ },
+ "EX-083E58": {
+  "sha": "797ad236c21bb6496eaabc0906bc6dff8b1fc685e5561abc9d8cd4f8b44081bb",
+  "en": "Jun"
+ },
+ "EX-083E60": {
+  "sha": "9729222d44f4a2488b8ba6e540812d6b39e2e04555edb3f808dfa8787e5f46c0",
+  "en": "Yurika"
+ },
+ "EX-083E68": {
+  "sha": "f36d925df3082bf00e763672fa749435c62a32b33a1efbc0abd8c353568fae9d",
+  "en": "Erina"
+ },
+ "EX-08D00C": {
+  "sha": "24bc64083745216440db1c099ef3f5915c5fea897bfc5401d5ff012217c7ced8",
+  "en": "HP"
+ },
+ "EX-08D014": {
+  "sha": "77bcbe5069fd322bcf3b106bc157535950fff696a3dcdb592333689ef32b123d",
+  "en": "Missile"
+ },
+ "EX-08D020": {
+  "sha": "738fc4548c5af8d25c616ae50bf6c0c2de51349d5ed2e12dbe6e43605909e496",
+  "en": "Gravity Blast"
+ },
+ "EX-08E6AC": {
+  "sha": "4d28f6501a755aad7347aae34afbfa5d1f74a43118844d21d0ad4311d313f3d2",
+  "en": "Weapon Down 1"
+ },
+ "EX-08E6BC": {
+  "sha": "09bf0aa02ff398fbf54dfad95362088d422c69b9f8ff699ff9e26a7782ec8217",
+  "en": "Weapon Down 2"
+ },
+ "EX-08E6CC": {
+  "sha": "e553eb7e045fbd2088ac1b94ef5fc16dad9b8d0cf389afafce1bca6a0bf4decd",
+  "en": "Weapon Down 3"
+ },
+ "EX-08E6DC": {
+  "sha": "3d1799cb37a7504112ffef333a7ec1ae99ef6c2fa2ed580174bc97fafc86ed4e",
+  "en": "Engine Down"
+ },
+ "EX-08E6F0": {
+  "sha": "77bcbe5069fd322bcf3b106bc157535950fff696a3dcdb592333689ef32b123d",
+  "en": "Missile"
+ },
+ "EX-08E704": {
+  "sha": "26aca101b14133cfbda00e1d7cbe9ba102506e42114a537192f2f792bfb2f81b",
+  "en": "Spread Shot"
+ },
+ "EX-08E71C": {
+  "sha": "3d8ebc862cecb7ae48f9ad5e646169e4c7f98ff0800d5a73e8abde230354bb84",
+  "en": "Focus Fire 1"
+ },
+ "EX-08E738": {
+  "sha": "80fed18064c68b028ce28c5a6fae2c6f207cf2f7bf9390196fa230514610a789",
+  "en": "Barrage 1"
+ },
+ "EX-08E754": {
+  "sha": "5d18436a94bf6846a732e4d226639361070d8b58e7314d1dd6936716c9f57495",
+  "en": "Interceptor"
+ },
+ "EX-08E77C": {
+  "sha": "da65cd2400de457f9f30415474d59609edbe2391dec98bf83b7651274eb6aa3e",
+  "en": "Precision 1"
+ },
+ "EX-08E798": {
+  "sha": "3498261a416ec88bc75dc23d4a25b67fd96d91711c3eb901d49ece0b026acda1",
+  "en": "Engine Shot"
+ },
+ "EX-08E7B0": {
+  "sha": "f7e292eb3f5f2becd8c1f35c25adc260d69b7ef1016ab1150cc35704735bc0e9",
+  "en": "Area Fire 1"
+ },
+ "EX-08E7E4": {
+  "sha": "7d2a9d9ec0fc189ee44d5b4db50cae4eec2c63c55ea08aad10374015c91f55e6",
+  "en": "Focus Fire 2"
+ },
+ "EX-08E800": {
+  "sha": "c37917a0e098944668a96390ef258f693491f04dce82b6d504bc5b6743311037",
+  "en": "Barrage 2"
+ },
+ "EX-08E81C": {
+  "sha": "d4532dcc1c179e7ca3ed68c299ba94e7f2c0246480e61379a12600f907310a76",
+  "en": "Area Fire 2"
+ },
+ "EX-08E850": {
+  "sha": "07ec07e9fed69a29cea33317161e064dca6baab79fb6be625a2db95789b3b214",
+  "en": "Bridge Shot"
+ },
+ "EX-08E868": {
+  "sha": "28d842728da18fb7af196193ef1eecccadc31fae3fc7bc118b0c283c65bdddbd",
+  "en": "Precision 2"
+ },
+ "EX-08E884": {
+  "sha": "fe5ce86eb7619533cbcc304b604640ec5465f2dd336857bfbf7696de38c7dfa1",
+  "en": "Area Fire 3"
+ },
+ "EX-08E8B8": {
+  "sha": "3895a0d88569857a91dde983b51fe051d4e15575e90777085ccd305dcd2d374b",
+  "en": "Focus Fire 3"
+ },
+ "EX-08E8D4": {
+  "sha": "29f96d719317843ac20a450255284519ee60f940037e8b801e833bdc09db5239",
+  "en": "Barrage 3"
+ },
+ "EX-08E8F0": {
+  "sha": "3e202b1d27a9df532c894da875856c15ad199fe3f5550908d63da6bcc552fb29",
+  "en": "Full Salvo"
+ },
+ "EX-08E920": {
+  "sha": "56513a36d3481f7af7028dad724e8c520971902d906873465a42cba2b94ed894",
+  "en": "Triple AA Gun"
+ },
+ "EX-08E940": {
+  "sha": "cdeb092e147ac1102da520092deceba7943e35ef92a8c6fc8382be690bdb654c",
+  "en": "Missile Launcher"
+ },
+ "EX-08E964": {
+  "sha": "1aaf0150c1b7ad07ab7c37178a67f8ecab581ca5ab97dbb2b9e1ad3d0a46409b",
+  "en": "Med. Gravity Blast"
+ },
+ "EX-08E994": {
+  "sha": "d344f6f65142283696414012509e02389d814785d1c79caf0beaaa1b038f874e",
+  "en": "Twin Gravity Blast"
+ },
+ "EX-08E9BC": {
+  "sha": "b48fc3a3968fc4aac7a0d500dc836633f1956bb2b9b839768402b2c5754b89ff",
+  "en": "Impact Laser"
+ },
+ "EX-08E9E0": {
+  "sha": "1e28196f2c2e0e0b19c021f655ea2eb6a09b7efa6d8486497976e55f32dd0522",
+  "en": "Linear Cannon"
+ },
+ "EX-08EA00": {
+  "sha": "1e8ff116f25bfc867bff22a8a00e57c3c0d910c23556c87744e07c0dd5c9e11a",
+  "en": "Heavy Laser"
+ },
+ "EX-08EA1C": {
+  "sha": "cfc6fc4db7e1190bf8c7477a95e1581b800cb7fe90c936baa9830aee5acba279",
+  "en": "Infinity Gun"
+ },
+ "EX-08EA2C": {
+  "sha": "73a70a4f2709e0b07efc591242bdecf7b428b9e32644d807677f0212cbbc396c",
+  "en": "Launch Units"
+ },
+ "EX-08EA40": {
+  "sha": "f6ba2dd9b81ecfd2aa2c0e644653b048ca1e40a855dd9b66601f283c6940cc54",
+  "en": "Med. Linear Gun"
+ },
+ "EX-08EA68": {
+  "sha": "68515c408bb9dceaa60400ad63120cd614cf3ee254bfb2f07720cdd7899f9c2b",
+  "en": "Boson Cannon"
+ },
+ "EX-08EA84": {
+  "sha": "165107371f8e2772e6d496282b62967207199618c9a9e367bfc51b9999f16e61",
+  "en": "Heavy Missile"
+ },
+ "EX-08EAA0": {
+  "sha": "9df8d287ed8cae41dcf9c9242f1cff9db836fcbc005459f5fe8c02b5dc5db1a9",
+  "en": "Machine Gun"
+ },
+ "EX-08EAB0": {
+  "sha": "e331c87a708eddb981214fd2e4a11cc41db79b73f95653b8de2df974d233bd8f",
+  "en": "Ram"
+ },
+ "EX-08EAC8": {
+  "sha": "d887669d238d5e78dcfe34aa9d4aa6965bc3aca9c1145e05fac374165a8eb465",
+  "en": "Distortion Tackle"
+ },
+ "EX-08EAF0": {
+  "sha": "e038e00f3e73c1d95eb4dcaf48791ee73b068997dd35c0279b9fa5b321223b8d",
+  "en": "Vulcan"
+ },
+ "EX-08EB04": {
+  "sha": "f0a305511c95b4a59968d76af6cc161b6dbe2b03a4fe696b1df1294932cd0dc8",
+  "en": "Unused"
+ },
+ "EX-08EB24": {
+  "sha": "60e7367538d5a5526fb45c33b0f084a7fd14d5af89268d6782ff7e2e412226fb",
+  "en": "Hand Railgun"
+ },
+ "EX-08EB48": {
+  "sha": "9295d3fb94b011db8bd725c2060d9ffa698368d4a74435607c18fd491ab71ded",
+  "en": "HF Cutter"
+ },
+ "EX-08EB64": {
+  "sha": "6ae9dea88f86a044b7f52aae1af7853bc3aeec028b18247f334147d959e34ee1",
+  "en": "Claw"
+ },
+ "EX-08EB74": {
+  "sha": "3bd0d9048024789ebf6c9e711cb8777d942697395c88cc3c3888543ac4110515",
+  "en": "Drill"
+ },
+ "EX-08EB90": {
+  "sha": "c432576958c7ef5aeaf68ec6a7aa2975843f5763785e331451a8f2e1f89d4f90",
+  "en": "Staff"
+ },
+ "EX-08EBA0": {
+  "sha": "46e0408517f28d4b7b330778582e4428ec30bf213b5c48616d642835ccee6276",
+  "en": "Arm Missile"
+ },
+ "EX-08EBBC": {
+  "sha": "36ae27d35d38387392e86ceadd06cf7df2f1b4190e8c57a566a33369b6a063da",
+  "en": "Arm Punch"
+ },
+ "EX-08EBCC": {
+  "sha": "5b5fb8f6b731584671223a8064b1ba658dbc565666c30f611488cc760cae5932",
+  "en": "Puppet Dance"
+ },
+ "EX-08EBE0": {
+  "sha": "7000bbfe4c0a00a1a7e59f55edb23ca02ae571957ccdc205c3452bb60e6fe790",
+  "en": "Multi-Missile"
+ },
+ "EX-08EC00": {
+  "sha": "54ad38396d2f97cb554278bc1c48502de98588ed97cfa30ffa7815184b35fd95",
+  "en": "Handgun"
+ },
+ "EX-08EC18": {
+  "sha": "ccc8c30bb7e566095f1cdfecd06b10c8b552a2fa0d2fb3fa7768a89fbcb35345",
+  "en": "Anti-Ship Missile"
+ },
+ "EX-08EC38": {
+  "sha": "d26567a37d072dc42cf9fe9bbd3bea6c9f58e9525a71a58ec3249dbd77d90a4a",
+  "en": "Rocket Punch"
+ },
+ "EX-08EC58": {
+  "sha": "19f891ccf1e0b0b9fe06721149e78db4ea81d5fa16b28165b1e64bfd016d64d9",
+  "en": "Rocket Missile"
+ },
+ "EX-08EC7C": {
+  "sha": "af9dd3e5ed95ee189e0f1cddecb42c77a1dae8a22abae35139e70e015769f81e",
+  "en": "Field Claw"
+ },
+ "EX-08EC9C": {
+  "sha": "b704a5e356ea61b768ef7a330330fd42c14576214a89fb9e8174a20f81d49051",
+  "en": "Twin MG"
+ },
+ "EX-08ECB8": {
+  "sha": "f14f0e1a12949d0895504d59e7463f7906c8eaa416320d3bab109e304f7f8c71",
+  "en": "Self-Destruct"
+ },
+ "EX-08ECC8": {
+  "sha": "da7c3ac52d760a752d6fd1fb226d25bb70b081ec06257e84172e4e9c6f61fcb9",
+  "en": "Rapid Rifle"
+ },
+ "EX-08ECDC": {
+  "sha": "2ef62a0b43ea661e5d2aecb5e1ce5511eb910e4974e6dfa23c5290eb82a28206",
+  "en": "Immediate Knife"
+ },
+ "EX-08ECFC": {
+  "sha": "15ca71b10556d4672151469c1f859524014cef5c00ef13080df8c4efa8e59b3b",
+  "en": "Sticky Mine"
+ },
+ "EX-08ED1C": {
+  "sha": "e89dc09ea12be17c119d9df89dceaf2f525811a050aa9374b4c84c4f4ae45a29",
+  "en": "Field Lancer"
+ },
+ "EX-08ED40": {
+  "sha": "a9a4599060f3b9ae80cd80be47f1b929217edb18283837518f1208fb50c12e40",
+  "en": "Rail Cannon"
+ },
+ "EX-08ED5C": {
+  "sha": "ea5ffa164f823b00d217e9f31ee0863ffda7a81899278ff431baab8d5dcdcb5b",
+  "en": "Heavy Rail Cannon"
+ },
+ "EX-08ED80": {
+  "sha": "cc5177d853a14c78d40bbcfbe3bcb4d97ddc24b82975be63835ee428e86a9b5b",
+  "en": "120 mm Cannon"
+ },
+ "EX-08EDA4": {
+  "sha": "53bec63926ccc659b898a0d465671c0e8d758eacb8d9ed21928df47ea2370b7a",
+  "en": "Twin Particle Gun"
+ },
+ "EX-08EDC4": {
+  "sha": "f7542034d159d4abc0df477b6169e3dd45ce41443a90ad57849342eb7c21a4e9",
+  "en": "Triple Rocket Pod"
+ },
+ "EX-08EDF4": {
+  "sha": "74915dfa1a8b0c56458f8b9886b89ed233fdd5b3a06832daffb2b5a557f4f062",
+  "en": "Grenade Launcher"
+ },
+ "EX-08EE14": {
+  "sha": "610be353a587ebb787a880bff63347dc414e38652ddc4f5909fda48805abcd78",
+  "en": "Hard Knuckle"
+ },
+ "EX-08EE30": {
+  "sha": "22401245fdf98b6f64c5b4d9e7eed82069b1082b92626b288b85b852ffbdbd82",
+  "en": "Wired Fist"
+ },
+ "EX-08EE50": {
+  "sha": "930883c65e84b861a7dceeec725948eac7083d90902d208564882b37010fb6ff",
+  "en": "Shoulder Missile"
+ },
+ "EX-08EE70": {
+  "sha": "1c3d8f027f42204e929fc1bf7e4f30bc081fc70610cee13ec196163f1b8513d3",
+  "en": "Super Gatling Gun"
+ },
+ "EX-08EE98": {
+  "sha": "a008ce58ad7abeebf0b379beacaf99e20417b6c4bb68c715b303bc3c43502233",
+  "en": "Twin AA Gun"
+ },
+ "EX-08EEB4": {
+  "sha": "e06bbfbc45a4a12431a7c48aa10c115c0fbc47027eba0e415b2695cbd02f748b",
+  "en": "Missile Pod"
+ },
+ "EX-08EED0": {
+  "sha": "175cd9f0e8ce1bfd93831794c2a18e99ca327dd1547bc67da21842f03e2301ff",
+  "en": "Flamethrower"
+ },
+ "EX-08EEE8": {
+  "sha": "c82501e86fa4f2abcb90d55900c7b2fb7a89cac22cdc83fa0e299c520f38e95b",
+  "en": "Rapid-Fire Cannon"
+ },
+ "EX-08EF0C": {
+  "sha": "e9c238fae1c01e8bd4e97e7c631d77e5a48bdcf97111a8e99c327922f6c721bd",
+  "en": "Gekigan Flare"
+ },
+ "EX-08EF20": {
+  "sha": "811de2a3b0160605f320658564909cb28f6b0a20008b3dc5343a53ee555cc187",
+  "en": "Gekigan Punch"
+ },
+ "EX-08EF34": {
+  "sha": "875f3aaac5ea4ebe83413fd7630a738e47a8ba452ab4ced39206aea49415b6b1",
+  "en": "Gekigan Shoot"
+ },
+ "EX-08EF4C": {
+  "sha": "05c4b6252a65c70cea1f006f67f50f6c7f77e78f16faa726d4bdff34e6e9bedd",
+  "en": "Hot-Blood Slash"
+ },
+ "EX-08EF5C": {
+  "sha": "506e44427b45639a0767e87aeecc16f8b7a7a289ec85ff752d178083c56f8864",
+  "en": "Super Hot Slash"
+ },
+ "EX-08EFAC": {
+  "sha": "5badab0dc928b8359568e5afb26764c7382637f3167d5386a32edd82c8da5103",
+  "en": "Ram"
+ },
+ "EX-08EFBC": {
+  "sha": "88a6b2e0a3d3786915dbf05e154b05866c7a73ba08293e05fce8a2576c47bdf0",
+  "en": "Kamikaze"
+ },
+ "EX-08EFD0": {
+  "sha": "823ad5aee52ba0fac7564f943b4c38bc45a7e66b77f39f7ed6020bbcdf65624a",
+  "en": "Lay Mines"
+ },
+ "EX-08EFE8": {
+  "sha": "415a9038a03bedec1c29a61de7d2585aac8e0969ebe0e9975d431842ff5d12fc",
+  "en": "Cover Fire"
+ },
+ "EX-08F004": {
+  "sha": "ebe4ed95905228c7653a42c92fb3e80daf54e6d1b06c4d62f628d4d70e9b6698",
+  "en": "Double Attack x2"
+ },
+ "EX-08F01C": {
+  "sha": "c3d86cc52e8d224c61133ae55264ae3088422acd2d4c67b6efbdfc4882e0c09c",
+  "en": "Buttercup x3"
+ },
+ "EX-08F034": {
+  "sha": "5ddcf10be50ff6b6a63617d6633bbbbd4c19fb18f0c5692629bed827cb590653",
+  "en": "Balsam x5"
+ },
+ "EX-08F04C": {
+  "sha": "41def9a8d1fdbdd0e0e215055973eb8d7328790e45ecf0c4136260e78c6c089b",
+  "en": "Defense Missile"
+ },
+ "EX-08F05C": {
+  "sha": "521a75caabc5fbadecc5e20848496532ff6cbb610ec667fceac8fb9da9d2e870",
+  "en": "Crimson Missile"
+ },
+ "EX-08F070": {
+  "sha": "ccac3cb8befc5fc85afb6c3665da0dd82fd632c36bbb0aa16da6e93ef3260cf3",
+  "en": "Triple Laser"
+ },
+ "EX-08F08C": {
+  "sha": "a4449b1955a604ea6aa4e5d4901d0f7f901c8c7d21ed26ec26523e9e21b49698",
+  "en": "Particle Cannon"
+ },
+ "EX-080C44": {
+  "sha": "e56fe7adcdc938dbb7221ad819b33f7dd12825e21c10171d5128df0ab5ac1ff6",
+  "en": "External Battery"
+ },
+ "EX-080C54": {
+  "sha": "c887484821208564bc03600a971d85455ff77a1bf9aab4665f2e21c9bdab9b2b",
+  "en": "Power-Saving Battery"
+ },
+ "EX-080C64": {
+  "sha": "0e3ee8df70c785b188724c742848105f72562fc017a67a536d1299cbf17547e6",
+  "en": "Energy Pack"
+ },
+ "EX-080C78": {
+  "sha": "77a00888e8f953a195ccc4fca7c72da66b683640e3ee9c867578ef2a6cae8e6f",
+  "en": "Pilot Training Brace"
+ },
+ "EX-080C90": {
+  "sha": "1b2c4a0630f3309c7023d28d1dd1b24d5e1d109fcd0711a2498a616d9d6bbf1f",
+  "en": "Snow Kit"
+ },
+ "EX-080C9C": {
+  "sha": "8f02e39008af4f28144ed95fe9b0b0d5b9d26870ce5d4b4f2748f7138d32009c",
+  "en": "Desert Kit"
+ },
+ "EX-080CA8": {
+  "sha": "f0ce55aa6a54108bdd538f642dbcedccd809871b3baa7f025dc14275f6d6b8ce",
+  "en": "Solar Sail"
+ },
+ "EX-080CB8": {
+  "sha": "cf0296e79f14d71b137b4c6f9daaa7999b334a290831cd36c537f8ba96f81262",
+  "en": "Hermit Crab"
+ },
+ "EX-080CC4": {
+  "sha": "765a0969d31d9cbdc913cb2d287a3595a2bec00585a589f4d46b45542770d823",
+  "en": "Crystal Dust"
+ },
+ "EX-080CD8": {
+  "sha": "546eaa18caf8922ecedd1f9fa6de195e1235fc3b38ae0075987a80546f20e362",
+  "en": "Tulip Crystal"
+ },
+ "EX-080CF0": {
+  "sha": "a999d63a8318f8d343b80de36230e1e13a198100a5102883d6b86c1608584a90",
+  "en": "Gekiganger Plush"
+ },
+ "EX-080D08": {
+  "sha": "ca2b092fad938e394154846d8139a6ff977268b38dd64b7f01cb0160d9e0ec04",
+  "en": "Die-Cast Gekiganger"
+ },
+ "EX-080D1C": {
+  "sha": "d471d6f333bb9908e3bb5a35c23af7588d70752879467da286f262c30095ab79",
+  "en": "Missile Jammer"
+ },
+ "EX-080D30": {
+  "sha": "baf98a77d2249ab875e6538b27aa7f4cf592117cb16ead5b331d1640874ca2b7",
+  "en": "Beam Jammer"
+ },
+ "EX-080D40": {
+  "sha": "9528bb96e9784d783d411f25156ad48f9e65300759f1924e60bba6234402db89",
+  "en": "Auxiliary Thruster"
+ },
+ "EX-080D50": {
+  "sha": "93039f05663e4654db63d6d5a37f25748b14f4dff1b785331c2f10d6356f4f4f",
+  "en": "Auto Aim"
+ },
+ "EX-080D60": {
+  "sha": "4b1bb431d8277a9480341f634f8088d521badc1fea1d001b0d66cd411dc6ad25",
+  "en": "IFS Interface"
+ },
+ "EX-080D78": {
+  "sha": "1a51a341d7b443e3b53d44d797f2cd0adea523973efa8b9f15481f4615aefc84",
+  "en": "Reinforced Armor"
+ },
+ "EX-080D84": {
+  "sha": "6fc00b6e4f07dfd531d764955f64268f72bc335d718a011d1a74387bd3d9e9ab",
+  "en": "Optical Barrier"
+ },
+ "EX-080D90": {
+  "sha": "149b8c161fc97103df19c3e6e6ff75d7f0d8877ff4fa8f636ac8df464d2057ab",
+  "en": "Reinforced Chassis"
+ },
+ "EX-080D9C": {
+  "sha": "d90a23f8f7269254854a45b62b8568f7652e50d87a4fb5caa4ac77fb7e60c5b1",
+  "en": "Enhanced Generator"
+ },
+ "EX-080DB0": {
+  "sha": "20a445d94e6862942e2cbcb144a4ecaa4704199520e02dc826215b55c46488d0",
+  "en": "Repair Kit"
+ },
+ "EX-080DC4": {
+  "sha": "f595ae7b10f946b517028e170cd461eaf2374af051094c9a2dd1ee09975c44da",
+  "en": "OOPArt"
+ },
+ "EX-080DD0": {
+  "sha": "057cb3671c630c052a51b124c649f13c2e5ed6eda5c9ce49069644a724dce0f3",
+  "en": "Brave Crystal"
+ },
+ "EX-080DE4": {
+  "sha": "7a8e946c50632a0d048cc84cd79133145d2c983d6f8809d38abdb910b30b8ee8",
+  "en": "Accuracy Crystal"
+ },
+ "EX-080DFC": {
+  "sha": "d037bda3fd491573d1be9bcab8960b577eb705c3c5e7087cd89bada6798d9728",
+  "en": "Sense Crystal"
+ },
+ "EX-080E10": {
+  "sha": "4dc5bc661a5a284c8941286ad98b23ac436dfc1c0e1f77c3fe5401c0d551d319",
+  "en": "Distortion Block"
+ },
+ "EX-080E2C": {
+  "sha": "cf5b006485c60a7fe96a234b63c3334f2edb96be8c19ecfd23abdb2f430717c1",
+  "en": "Move Boost"
+ },
+ "EX-080E38": {
+  "sha": "3cbea1fc92ccae0fde2efbea8e61bbd1fba2242dfcbc4bfd9360ebac321bbc04",
+  "en": "Maneuver Boost"
+ },
+ "EX-080E44": {
+  "sha": "7453836c2a47df631c2bf6a27680d11a87404dacfbca45d690792034707ab6b9",
+  "en": "Ballistic Def. Up"
+ },
+ "EX-080E54": {
+  "sha": "8e9ae5d5a67fa4adc6739db2744f99d4d611e06cd3e6cb94455624f5b3e9abc4",
+  "en": "Optical Def. Up"
+ },
+ "EX-080E64": {
+  "sha": "fc16cc7b794d856a3195cbc36f23914138e914eafe8eb17d492f742ebfd99d89",
+  "en": "Impact Def. Up"
+ },
+ "EX-080E74": {
+  "sha": "9dfd67986b3a24cf5746f768c0d3d760511367a756a48066275adb7ad2ab2201",
+  "en": "Weapon Parts"
+ },
+ "EX-080E80": {
+  "sha": "4d134d785b68975b9c7124f161b8b3fb48553c6c8aa5382ad72ae24dafa20e4a",
+  "en": "Structural Parts"
+ },
+ "EX-080E8C": {
+  "sha": "2f1870b4da17095ea1781c86f170331ac25d0b1c1318bddd4a7d1abbf368fdea",
+  "en": "Electronic Parts"
+ },
+ "EX-080E98": {
+  "sha": "36ac5df79ce336aa6e5aca55b27fa3cbaa710005f6c9b57b3d04046aaa16037e",
+  "en": "Ruins Parts"
+ },
+ "EX-080C24": {
+  "sha": "0cb4a578da5f84f103fdbe04ae1a5761ebfb447c97242591788a722b07356acb",
+  "en": "%s{br0}item used."
+ },
+ "EX-081134": {
+  "sha": "596263fe1a6b09e0a608b28414b594c3230374a4477a4279ab276aac99f6d835",
+  "en": "Battery empty. Unit immobilized."
+ },
+ "EX-081160": {
+  "sha": "6fbf9a4857af3f26393d4682c0308abe6e917bb9ea17f35ad420e6d08c49ff8d",
+  "en": "Outside gravity wave range."
+ },
+ "EX-08117C": {
+  "sha": "c277ecf41d05a45b4ee3e4c1e9b97c171719afdb40560470632be8ebecb79d49",
+  "en": "Battery recharged."
+ },
+ "EX-081198": {
+  "sha": "2b8a44dfc8e34bd81ae926de69df601841912b3f4be826a20cdd606e327221dd",
+  "en": "%s{br0}%s{br0}repaired one stage."
+ },
+ "EX-0811B4": {
+  "sha": "d1d8c5d1d6948bbd71e088782357837b6c502e155e2eee55a64c7e7ae1b3920c",
+  "en": "%s{br0}%s{br0}repaired."
+ },
+ "EX-0811CC": {
+  "sha": "f4e11ea9aa054c0e677842e042328996c7c65859a87d149abe59c74b81e67e99",
+  "en": "%s{br0}%s repaired."
+ },
+ "EX-0811E0": {
+  "sha": "6d275901c6a967fdc8880f7b0770937de4cb5227d698f70d44a1a6d7f821f926",
+  "en": "Aim Link Skill expired."
+ },
+ "EX-081208": {
+  "sha": "535c33c118e7519ae0970e2540a7b26eeaaf1a4122b632b3ca7da7cd2aa30347",
+  "en": "Dodge Link Skill expired."
+ },
+ "EX-081230": {
+  "sha": "f179aa998ac28ed4c3ad4ed85fc8c1d5d3c54d2f925677c1a75b19349322fcbf",
+  "en": "Shield Link Skill expired."
+ },
+ "EX-081280": {
+  "sha": "4f2448799f29876a11b8fc4767e4e977eb071e736ca60dd4e976db00247a6875",
+  "en": "Accuracy temporarily doubled."
+ },
+ "EX-0812A0": {
+  "sha": "c9976c9a281950bcea1821860809305aee638dbebc7bf45db7ca6c5705b68940",
+  "en": "Evasion temporarily doubled."
+ },
+ "EX-0812C0": {
+  "sha": "c32f44e1692ea924d270eec30e901a5fc372e6675d2672e804f3b945f8997eaf",
+  "en": "Temporarily immune to damage."
+ },
+ "EX-0812E0": {
+  "sha": "69a3f79a3c4dbb3c1607292b76bcc84db9ca34f685bcd74062fe89e5626f9a58",
+  "en": "Wait time until next turn{br0}cut in half."
+ },
+ "EX-08130C": {
+  "sha": "503916be4b552546a058af9481febc9f51ebb18321ad3f219c9af7469f4faf35",
+  "en": "Current movement +2."
+ },
+ "EX-08132C": {
+  "sha": "b5ad949de7bb67521413df0103df2c66a4b7da6a0814e041f87122af45a08e06",
+  "en": "This ends your active Link Skill.{br0}Change anyway?"
+ },
+ "EX-081364": {
+  "sha": "2d97308c3bc3355cff59f3c7395dc0bc022bc3a4fd3c0643b6b8e7da36e5636f",
+  "en": "Commands changed."
+ },
+ "EX-08137C": {
+  "sha": "0894c6ae31d8ceac9babb48c5ef147638f188d12d11fdf88bd39e70168255451",
+  "en": "Commands unchanged."
+ },
+ "EX-08139C": {
+  "sha": "568a10fe62fded7bd94c1daac958bd39f4c917127f585acb9afca7d64c31dec5",
+  "en": "Command change canceled."
+ },
+ "EX-0813C0": {
+  "sha": "7e57492752392682b68963202a29a01811b93a0a778ef294cee9f9538a4bc1cc",
+  "en": "Engine output too low."
+ },
+ "EX-0813D8": {
+  "sha": "5be2dc846e0af5b4fc79536388b80902b4b8a07debefe6e139044763d5c0ca13",
+  "en": "Out of order."
+ },
+ "EX-08144C": {
+  "sha": "e7075349d3e06539a4bcbf50e5026252421a6d116a9fcddcf2c2d9a8dcf92631",
+  "en": "%s low on power.{br0}Distortion Field{br0}disengaged."
+ },
+ "EX-081494": {
+  "sha": "d973593837a1e0ddee2020151d1023f518b2a28aa0736d997604b1652638ce45",
+  "en": "Entering combat zone."
+ },
+ "EX-0814B0": {
+  "sha": "c62ac7a610e1d3c0fcc64034d4b1ad7c0fda63cefb3a83a9c7f64fba1a18c7d8",
+  "en": "Enemy near! Entering combat zone!"
+ },
+ "EX-0814D4": {
+  "sha": "0f88d3b4c718b3546d6f3849e76966375ad9dd71824448216131c4af50c17a5a",
+  "en": "No targets in range."
+ },
+ "EX-0814F0": {
+  "sha": "a9ef9c9d7399ba04dcf2e38fd669de57e550ecae29b29052aaa5845ae16c745d",
+  "en": "No usable weapons."
+ },
+ "EX-08150C": {
+  "sha": "0abe3aca362b0fa04b98904e86fad5f860a63306835b807ba2a154d2377ee8fa",
+  "en": "Distortion Field{br0}currently unavailable."
+ },
+ "EX-08153C": {
+  "sha": "8eee9cc773b860f7509d8722e9bc3ecafbe64d66bdc08f3ff4e72267f77ba0ec",
+  "en": "Raise D-Field?"
+ },
+ "EX-081554": {
+  "sha": "f8ac19f830979cbd635d4315b9791d2b666b9df7c7d37aae180ab20c49630a3a",
+  "en": "Yes"
+ },
+ "EX-08155C": {
+  "sha": "93c28c10cad7e4252ce3ac531c73bd2a53663ff85b53eb7e1cead863a9cdf150",
+  "en": "No"
+ },
+ "EX-081564": {
+  "sha": "086f427c799497ab4857ebad6f821ff89d0d4f775afee76d0705fe95f160954f",
+  "en": "Lower D-Field?"
+ },
+ "EX-08157C": {
+  "sha": "8e3f7d374de161eb5151b824f4d2132c4f0efeb505ffddbea74d6ceef3643870",
+  "en": "D-Field raised."
+ },
+ "EX-081598": {
+  "sha": "3f6bcd67fe17061ee6a072cd812dcd1233ab4408989a34f6fedcee11da2d5aa7",
+  "en": "D-Field lowered."
+ },
+ "EX-0815B4": {
+  "sha": "5aa8afd49ddb64dc70e7f96fcf48e79356e1272554debcc8766d6f4371ac59bc",
+  "en": "Unavailable."
+ },
+ "EX-0815C4": {
+  "sha": "fc8be31f55e3349a99f5edd4c2023ab62d856c74ce06cf756e62607874f0d81a",
+  "en": "Not enough battery power."
+ },
+ "EX-0815E8": {
+  "sha": "76c213a1b885e253e411caaff96a7e831b997545f8a596d84b142f49cdc1d844",
+  "en": "Distortion Field activation{br0}chance boosted."
+ },
+ "EX-081618": {
+  "sha": "b225d271f52aad1ffc94a5a2464e64638b9b8a82fb7abb372ee237d4ede93ae2",
+  "en": "Boost D-Field chance?"
+ },
+ "EX-081634": {
+  "sha": "119f658733f9149df3c02d6030906b1aa336b5369b3c9b918d82539f0eebe84a",
+  "en": "Distortion Field boost{br0}lasts one attack."
+ },
+ "EX-081670": {
+  "sha": "f074a86b26782d8f69361407ce18e36bb292ee4bed715ff4c2a8c84460105147",
+  "en": "Distortion Field{br0}under repair."
+ },
+ "EX-0816A0": {
+  "sha": "03d9499854b592b08ea448886f38a26ff22e96e05160a6899432edff7c0cfd9d",
+  "en": "No repairs needed."
+ },
+ "EX-0816B8": {
+  "sha": "5cb2a29b426683b5e68b8c8b872b98c13b7aaa3b6d7f0159e17c644e09802988",
+  "en": "%s{br0}HP fully restored."
+ },
+ "EX-0816D0": {
+  "sha": "437d205297e030974ca9fb5a6f35d4f2e37cbbc4c90febff5ebd41c54622940b",
+  "en": "%s{br0}Restored "
+ },
+ "EX-0816DC": {
+  "sha": "8e0389763c43689040c47fbfedbeb76c329a150e569656d049eaa18d603316b6",
+  "en": " HP."
+ },
+ "EX-0816EC": {
+  "sha": "c58ee0ec9c8f7a3ceb53e71b6e8b7457168d324686e814c269638dcd4988f545",
+  "en": "%s{br0}Repairing %s."
+ },
+ "EX-081700": {
+  "sha": "2a6b1cae5ac19fbffa45dff6d15f5b27720db9a23f3541f0deb7e7dd182e6394",
+  "en": "%s{br0}%s repaired."
+ },
+ "EX-081714": {
+  "sha": "d8e63f4acc628f5d3e1cb0d8bd29bdf884e0e5dc57b87d168ffab8f0926e0fa8",
+  "en": "No Aestivalis in hangar."
+ },
+ "EX-081738": {
+  "sha": "613e909206301149e0225eabedda703d32d634a816bf4ab05558d073ff979348",
+  "en": "No Aestivalis to repair."
+ },
+ "EX-08175C": {
+  "sha": "a24310a57de1cbf32f1b519719627870a1902d9431ba30d9e8dc09b267551914",
+  "en": "Aestivalis HP fully restored."
+ },
+ "EX-081780": {
+  "sha": "ccafcce279e97b3f09a7398018135e18ee858f9e6d3e8a78446967438689ff1c",
+  "en": "Aestivalis restored "
+ },
+ "EX-081798": {
+  "sha": "76868967548694a5b0d491c5754c0816bf203d87b13a4d782ebbe6dc7a843344",
+  "en": "HP full"
+ },
+ "EX-0817A4": {
+  "sha": "ca2405a5d42216169c7a6a9e0ab79a04cb9e7b92f39f7bcd065d89f450f29dd6",
+  "en": "Not enough HP."
+ },
+ "EX-0817B8": {
+  "sha": "7a46ee86de49c5d0c9d25042a01416e78b06b98292777f8280d5edfa8f5f03f9",
+  "en": "Aestivalis launch failed."
+ },
+ "EX-0817DC": {
+  "sha": "8b891e1018fb97040e14011065180db30e41d4ddad86ce20b78d2a37d80ea600",
+  "en": "Too few Aestivalis deployed{br0}to use this command."
+ },
+ "EX-08180C": {
+  "sha": "a8bf19926fc509c61e2f7e64ad499f43d7f1c9fc86ee921238922e8309604d70",
+  "en": "No targets within Aestivalis range."
+ },
+ "EX-081834": {
+  "sha": "8b170e8f9aa473a78153e064b24f30097ad5f7f4ae2fb9ae2276425af9920ffc",
+  "en": "No mobile weapons."
+ },
+ "EX-08184C": {
+  "sha": "53c733d10193a5a4c8c669139762c1f0009ce7469645430b471e686c00fb6a7e",
+  "en": "Launch"
+ },
+ "EX-081854": {
+  "sha": "6ef216f363bb8f4171da7a053bd4a45da09314f1307cfa4708bb2d1ada5e9140",
+  "en": "Service"
+ },
+ "EX-08185C": {
+  "sha": "3173d874b0502e5201e793edb4c761e944c0feb0446397eb045ecab3186fda65",
+  "en": "Nadesico only."
+ },
+ "EX-0818B0": {
+  "sha": "4301d45fc07d3c65bb8d6e62f9f49b458c08a43e8889ae518830032b1a61b82b",
+  "en": "Confirm?"
+ },
+ "EX-0818C4": {
+  "sha": "8a33c311a24288725a3d3539ade089266daf58b6a773aeeabbc3df1367a28071",
+  "en": "Nadesico-B"
+ },
+ "EX-0818D0": {
+  "sha": "4a89bf317c802c6335d0d368caab2d826584588c70710f1e20457149d8ef7501",
+  "en": "Aestivalis"
+ },
+ "EX-0818E0": {
+  "sha": "e8d47c8520053f598892141c33b46ea722d05e47efabd95bb39e51dc9edf5d1f",
+  "en": "%s isn't deployed."
+ },
+ "EX-0818FC": {
+  "sha": "7e0b497c11ba7e4df1d23d82e9bf5895098be392d7f6db834f2807bdf028a8b5",
+  "en": "Aestivalis unavailable."
+ },
+ "EX-081934": {
+  "sha": "de20376a4590b627c65b14b457a1420d8d2c023ed75160fc65b3ffa21e330610",
+  "en": "Missile system damaged.{br0}Power and accuracy reduced."
+ },
+ "EX-081964": {
+  "sha": "01b47082c08a2c7340362c55e201d568ac7f34f731366c7b6a59a5a39ebb3344",
+  "en": "Missile system damaged.{br0}Attack unavailable."
+ },
+ "EX-081990": {
+  "sha": "daad9b402ce0cc67c872fadfc0ed577256ea9dc5105ab5461c7e1e98ae71beae",
+  "en": "Gravity Blast damaged.{br0}Power and accuracy reduced."
+ },
+ "EX-0819C8": {
+  "sha": "24323cd5928691d6c75a4321204d7331028c3f288716eb4e6796c816a657690f",
+  "en": "Gravity Blast damaged.{br0}Special unavailable."
+ },
+ "EX-081A00": {
+  "sha": "97cfbb07d05d12e1ac0d7e109a8765ec6693a373d4ec8e060862f79726c73ccf",
+  "en": "Distortion Field damaged.{br0}Field use now drains{br0}the engine gauge."
+ },
+ "EX-081A64": {
+  "sha": "5a59cb6aee0102072325dd8a3a01b21e810f57353d799ac3ca3f751d8cd76261",
+  "en": "Distortion Field damaged.{br0}Barrier unavailable."
+ },
+ "EX-081AA4": {
+  "sha": "accacab4eadc802e125efea2e25ee449005fb4e3175ef1a4961a4f63385aced3",
+  "en": "Hangar damaged.{br0}Aestivalis cannot recover HP."
+ },
+ "EX-081AD8": {
+  "sha": "bf2ca8720d75d0adf8cc88612746299169e9f141334ed9747d252ad8e618730d",
+  "en": "Hangar damaged.{br0}Launch unavailable."
+ },
+ "EX-081B04": {
+  "sha": "d6a06ca8240a88665ce6aa87eab2b05e9999202d8d23f8081119fd6b14dbb8bc",
+  "en": "Armor damaged.{br0}Armor reduced to 75%."
+ },
+ "EX-081B30": {
+  "sha": "8b95d99e929f6c2a2b68e0cf223fec5014a014bef0b0cd9151a2133733f7d9d5",
+  "en": "Armor damaged.{br0}Armor reduced to 50%."
+ },
+ "EX-081B5C": {
+  "sha": "e042186a6df23e0f37b360ad3107c56f5f0f54d341b884ba5906ebbaead83a96",
+  "en": "Bridge damaged.{br0}Plate count halved."
+ },
+ "EX-081B8C": {
+  "sha": "0718a0baff7851aea1932f689bdb401b7dd6e0c7e445b78eecb88270109bb5cb",
+  "en": "Bridge damaged.{br0}Only Repair and Launch available."
+ },
+ "EX-081BC4": {
+  "sha": "09b2dfbe13dd4ab7e1aac4cd151ae4add1222c7ec4312d7e15298cb3a4b0dafd",
+  "en": "Phase engine damaged.{br0}Engine gauge draining."
+ },
+ "EX-081BF8": {
+  "sha": "3fd1c128f93f4e455dd2eec35928e3da7b3501f658a7340b50ecc8599dfbd175",
+  "en": "Missile tubes out of order."
+ },
+ "EX-081C1C": {
+  "sha": "c1fc8a9009f288c9298abbf77f141cbf14034014e799ec754041aad584905dd6",
+  "en": "Distortion Field{br0}malfunction detected."
+ },
+ "EX-081C54": {
+  "sha": "31a7bcd102333b756817b6c100d8e116c122846b195599853a73325d74366288",
+  "en": "Can't repair %s now."
+ },
+ "EX-081C70": {
+  "sha": "f9a0b5fc884d456419bc59c2461c8103e1d1b3700a8c01fca437bc3aac48e591",
+  "en": "Gravity Blast currently unavailable."
+ },
+ "EX-081C9C": {
+  "sha": "a05b1d654ffe7e39196baec369655a12d8e1c2fd54f7a9202bf249ec56aadbbf",
+  "en": "Can't move %s now."
+ },
+ "EX-081CB8": {
+  "sha": "0d72200037caa00cec67450ce481ddf2cccf3fe5d61ced72d508bbefadfc0d31",
+  "en": "Critical phase engine damage!{br0}%s can't move."
+ },
+ "EX-081CEC": {
+  "sha": "77a1dad54967334e4359bd24536a22204b18d2f143872456a574fd5f8a146429",
+  "en": "%s is fine."
+ },
+ "EX-081D20": {
+  "sha": "33644f2a48556cf35e6e0a278d22976f68d62346650501dcd5ca85c412eb0d92",
+  "en": "Texture error. Unable to launch."
+ },
+ "EX-081D48": {
+  "sha": "441af11d6a50bc9d3cf9a1d7941b5051d67f872c2fb9f06ecf619dd1816d0932",
+  "en": "%s appeared."
+ },
+ "EX-081D64": {
+  "sha": "86fdc764155c8ad5fd833e06891132f4d98a5c01487863e98cae88648d84c545",
+  "en": "Enable Auto?"
+ },
+ "EX-081D7C": {
+  "sha": "341f53115324a1f1676d5062bc11c8d084ce106e7d0d487bf8d386aaa7b60366",
+  "en": "Stay in Captain Mode?"
+ },
+ "EX-081DA8": {
+  "sha": "ffe40cd479ab6d380ff20988bed1e596680f8847be635207f8835bc47bb7d3cb",
+  "en": "Select Frame"
+ },
+ "EX-081DB8": {
+  "sha": "576fb88a9d3acd68b83c76ede0b1f117f05793ec62017a318ba3cadb5126a077",
+  "en": "Equip Weapons"
+ },
+ "EX-081DC4": {
+  "sha": "e927dc83fa58dc74c1a122aad428bbe3b963c265c8521f8049ab78f1c6a872d2",
+  "en": "Finish"
+ },
+ "EX-081DCC": {
+  "sha": "8cce52ef38003efe27cc97428be5b7d3335432820704e0edf8ea87e05dc0eb9d",
+  "en": "Some units can't launch.{br0}Please select{br0}flight-ready units."
+ },
+ "EX-081E1C": {
+  "sha": "521bb5b3276bea3ed7801a76a3ca52908a81c8823b441e305bc886e2f38b927d",
+  "en": "Piloting %s{br0}at present."
+ },
+ "EX-081E34": {
+  "sha": "88fd4c962e360be5fce8ac513003d859bf456d53d6e776f16a72284aaee6a221",
+  "en": "Aestivalis already deployed."
+ },
+ "EX-081E58": {
+  "sha": "e51114d1bcb0c5e2a8c9a3697ccd999114ce309d34cd8639d67fe5701400d0d0",
+  "en": "No free Aestivalis.{br0}Choose a pilot{br0}to swap units with."
+ },
+ "EX-08E598": {
+  "sha": "6c167ba9398824de52043248063198bfb411767787b4046dc8dac312228aff70",
+  "en": "Hull HP"
+ },
+ "EX-08E5A4": {
+  "sha": "9d51aec6fcc9f3d3c1d5ae601dd13fcecdf5152408d6429b2c12844487d553ca",
+  "en": "Missile Tube"
+ },
+ "EX-0842E0": {
+  "sha": "f8ac19f830979cbd635d4315b9791d2b666b9df7c7d37aae180ab20c49630a3a",
+  "en": "Yes"
+ },
+ "EX-0842E8": {
+  "sha": "93c28c10cad7e4252ce3ac531c73bd2a53663ff85b53eb7e1cead863a9cdf150",
+  "en": "No"
+ },
+ "EX-085CEC": {
+  "sha": "f8ac19f830979cbd635d4315b9791d2b666b9df7c7d37aae180ab20c49630a3a",
+  "en": "Yes"
+ },
+ "EX-085CF4": {
+  "sha": "93c28c10cad7e4252ce3ac531c73bd2a53663ff85b53eb7e1cead863a9cdf150",
+  "en": "No"
+ },
+ "EX-08CEF4": {
+  "sha": "24db4debdadfd220362136d47ffe6950bb6e0c3eea33ebcb7de20a0ebb99044b",
+  "en": "Captain"
+ },
+ "EX-08CF30": {
+  "sha": "4301d45fc07d3c65bb8d6e62f9f49b458c08a43e8889ae518830032b1a61b82b",
+  "en": "Confirm repair?"
+ },
+ "EX-08CF44": {
+  "sha": "f8ac19f830979cbd635d4315b9791d2b666b9df7c7d37aae180ab20c49630a3a",
+  "en": "Yes"
+ },
+ "EX-08CF4C": {
+  "sha": "93c28c10cad7e4252ce3ac531c73bd2a53663ff85b53eb7e1cead863a9cdf150",
+  "en": "No"
+ },
+ "EX-08CF54": {
+  "sha": "198d2f980d97d4d4f49bd0e0058bc60c35194c057de9ffe8c7e40bf6e0eb7119",
+  "en": "Uribatake"
+ },
+ "EX-08CF94": {
+  "sha": "48988eb12351f15174cdb39cb61410301c651390aae1b035fc6c230d3c38c5f6",
+  "en": "{star} restored!{br0}Don't break it again!"
+ },
+ "EX-08CFC8": {
+  "sha": "31162f52f4a07d09766f693c9e14ce4edbc82316b9fb2abc21da5ce2f78f4312",
+  "en": "Maintenance to Bridge!{br0}{star} restored!{br0}Do you copy?"
+ },
+ "EX-08D278": {
+  "sha": "f7ab3fa905fbc554fcf17a537a2b2d8ab589693a7b1261d00932adb3c699cae7",
+  "en": "{br0} Memory card{br0} access failed. {br0}"
+ },
+ "EX-08D2D0": {
+  "sha": "a783920656f1643cd18acf9aee43cb3f3893b4592714301a03992674c432a078",
+  "en": "Capt."
+ },
+ "EX-08D2D8": {
+  "sha": "283a33df485e1111fede2cac9dc3168496ab55f3f03dd60ebf1326f0ff14b780",
+  "en": "No save data."
+ },
+ "EX-08D2F4": {
+  "sha": "d0e0d25fbc544f1e1092d3d04692d89da82837986e2ce4cefe2a3c85c7d0866c",
+  "en": "{br0} To save, insert{br0} a memory card with{br0} 17 free blocks. {br0}"
+ },
+ "EX-08D344": {
+  "sha": "2c6e7befe72d315326640c7c0342ecd0a481f3119c001e8cdea461f17a5eb6f8",
+  "en": "Cancel saving?"
+ },
+ "EX-08D35C": {
+  "sha": "f8ac19f830979cbd635d4315b9791d2b666b9df7c7d37aae180ab20c49630a3a",
+  "en": "Yes"
+ },
+ "EX-08D364": {
+  "sha": "93c28c10cad7e4252ce3ac531c73bd2a53663ff85b53eb7e1cead863a9cdf150",
+  "en": "No"
+ },
+ "EX-08D36C": {
+  "sha": "81b6cd4a569b637297203b83617040f3b55f6958625f9e3ccfe2ab96f384e3ed",
+  "en": "Overwrite save?"
+ },
+ "EX-08D380": {
+  "sha": "ea0c331b804a968e47b4451b9b05a3f218f0bc5e13439ba4e0d6427fbb0604ff",
+  "en": "Save here?"
+ },
+ "EX-08D3A8": {
+  "sha": "adbe99a9622bc58749bdf38641a36c1a2f50afabbc1100abcf7466baabeb7bd6",
+  "en": "{br0} Saving...{br0} Do not turn off power. {br0}"
+ },
+ "EX-08D400": {
+  "sha": "10bae1fe208114bb0cc8c62c6be43d6bd550fb1a51a3d36251e4c9b9702801dc",
+  "en": "Save failed."
+ },
+ "EX-08D418": {
+  "sha": "f3816e867e2d6758f5bca77347a7b8390d1db30c482aefe794610cd78ee8cbc5",
+  "en": "OK"
+ },
+ "EX-08D420": {
+  "sha": "f55191d979cab3d82d64cc562f81525b3838fdc5950ea886e26215c33687d071",
+  "en": "Game saved."
+ },
+ "EX-08D430": {
+  "sha": "47ac9951fccbab47e801b1fb3a7ac41d3b5309bf3a7272e3b846c598fe08d6ce",
+  "en": "Load game?"
+ },
+ "EX-08D444": {
+  "sha": "940bf50921438ac4cc4e28b6429f8de5e13157041a0d88270b74ebd41555a36f",
+  "en": "{br0} Loading...{br0} Do not turn off power. {br0}"
+ },
+ "EX-08D478": {
+  "sha": "ad069db12aada23ab61e83bf756e0e72ea967a4f50d336d85df9ccd8d54739d2",
+  "en": "Load failed."
+ },
+ "EX-08D490": {
+  "sha": "e0281af244e551e197ea022b5aeec43decef789a530f6fbe31e6d2f41af0d842",
+  "en": "{br0} Insert a memory card{br0} with save data. {br0}"
+ },
+ "EX-08D4D0": {
+  "sha": "c59192e3b8d11e98d2c964ac1571bf4f3f293576e664251f14977822b46cc234",
+  "en": "Earth"
+ },
+ "EX-08D4D8": {
+  "sha": "fcd297747da653abe0b9e77e4ae2d220350f1ccb2607076e1a6c2c8d512063d8",
+  "en": "Near Moon"
+ },
+ "EX-08D4E0": {
+  "sha": "32bb15cd49beda853158f323fc000b8612258745768e6908b789e4b9ad8b938c",
+  "en": "Uzume"
+ },
+ "EX-08D4E8": {
+  "sha": "1cf0b34ba2f7771cb12fde6c504dfc41e2372bbf3a0a2e44b4de5541b960107c",
+  "en": "Mars"
+ },
+ "EX-08D4F0": {
+  "sha": "909b954332be43e6dfd2ef86598a7c7eeb4f1bc97cf4f23e8721f74f7372de90",
+  "en": "Polar Cap"
+ },
+ "EX-08D4FC": {
+  "sha": "ec604a740260748f3334c0939d81fdd4cbffda074103e35ca5e5b290c09f8dfa",
+  "en": "Asteroid Belt"
+ },
+ "EX-08D508": {
+  "sha": "33d2614f108db0efe9ebb8e16f3aa0738ec4aa1b5bbc6d6d9c282df928889fd5",
+  "en": "Jupiter"
+ },
+ "EX-08D510": {
+  "sha": "283217ea2f80f7957379d6d065295dc7155bcb584ac287ecb34d40385a87af2f",
+  "en": "Mars Space"
+ },
+ "EX-08D51C": {
+  "sha": "1ec15862b128b64837963a288b22348c1db17154a73f22b985beb3c8cbff304f",
+  "en": "Final Stage"
+ },
+ "EX-091514": {
+  "sha": "f8ac19f830979cbd635d4315b9791d2b666b9df7c7d37aae180ab20c49630a3a",
+  "en": "Yes"
+ },
+ "EX-09151C": {
+  "sha": "93c28c10cad7e4252ce3ac531c73bd2a53663ff85b53eb7e1cead863a9cdf150",
+  "en": "No"
+ },
+ "EX-09173C": {
+  "sha": "bd5074b92bdb5a6c3357a0a9cd2392d6811ac1ee32559c2af2a50981d06c4b09",
+  "en": "Accuracy"
+ },
+ "EX-091744": {
+  "sha": "7fff13f2062940100e8488cbc9ea5cb264622c24fe336d4b073600afd2faa405",
+  "en": "Evasion"
+ },
+ "EX-09174C": {
+  "sha": "4d1e6603c414411f9f99dcfc7a0f30c902958c324b4fb677ffe8c4b9df6d88d1",
+  "en": "Not enough skill points."
+ },
+ "EX-091768": {
+  "sha": "f3816e867e2d6758f5bca77347a7b8390d1db30c482aefe794610cd78ee8cbc5",
+  "en": "OK"
+ },
+ "EX-091770": {
+  "sha": "4301d45fc07d3c65bb8d6e62f9f49b458c08a43e8889ae518830032b1a61b82b",
+  "en": "Confirm?"
+ },
+ "EX-091784": {
+  "sha": "f8ac19f830979cbd635d4315b9791d2b666b9df7c7d37aae180ab20c49630a3a",
+  "en": "Yes"
+ },
+ "EX-09178C": {
+  "sha": "93c28c10cad7e4252ce3ac531c73bd2a53663ff85b53eb7e1cead863a9cdf150",
+  "en": "No"
+ },
+ "EX-0927A4": {
+  "sha": "f8ac19f830979cbd635d4315b9791d2b666b9df7c7d37aae180ab20c49630a3a",
+  "en": "Yes"
+ },
+ "EX-0927AC": {
+  "sha": "93c28c10cad7e4252ce3ac531c73bd2a53663ff85b53eb7e1cead863a9cdf150",
+  "en": "No"
+ },
+ "EX-091794": {
+  "sha": "ef67531c3fad06e6a37c9b36d89db593f9f0e7683dba10720f5750a1dc3c3eca",
+  "en": "Standard shot."
+ },
+ "EX-0917B0": {
+  "sha": "7c53b4189ab348bc361e7c63b6823647c617209b3f5e785a32d5d7e1530ae332",
+  "en": "Balanced and inexpensive."
+ },
+ "EX-0917DC": {
+  "sha": "2df3c9e53a4571a6e891461a23d07f6ac1f8f1cb760b95e6053eb956de59593c",
+  "en": "Prioritizes accuracy."
+ },
+ "EX-0917F0": {
+  "sha": "e247bef0ecf43ac34b4ed51f4e483be94216eb4ce7a140d740521ee03f6afb52",
+  "en": "High critical rate, low power."
+ },
+ "EX-091814": {
+  "sha": "503261cd92416d24c9966d2a3c0a2125a88d4e8808167d153fe0a5cbd6866cc9",
+  "en": "Counterattacks only."
+ },
+ "EX-091824": {
+  "sha": "6afb2928e4a69e0974341b85aa795f4d55432d365b490b6baf28de5cdd14e7c4",
+  "en": "Shoots down incoming missiles."
+ },
+ "EX-091844": {
+  "sha": "dd48332353cb1c3ccf7a1b64cd5bc191fc580cedd01731dfee3b539f79049721",
+  "en": "Improves with level. Mid cost."
+ },
+ "EX-09186C": {
+  "sha": "c12d86c7312e90a3ef07d5fd7130bfc885cfc99cfcab6834dbcf36c3358f050a",
+  "en": "Targets enemy armor"
+ },
+ "EX-091884": {
+  "sha": "917a7d97486436e5eee5e33efc01254842836548b8df687abe34233524c6d1fa",
+  "en": "to inflict Armor Damage."
+ },
+ "EX-0918A4": {
+  "sha": "b43cc82fe8ebe49e44179fe3aa6d8c664068914fd8fddd716ff9d095276fadd4",
+  "en": "No effect on mechs."
+ },
+ "EX-0918C4": {
+  "sha": "dcfc1c85ee91b0eea339f0f1c50bd76435a42cc76850122df3860d55262f0782",
+  "en": "Targets the enemy's engines"
+ },
+ "EX-0918E0": {
+  "sha": "e8a41e247454ca59884b7ba1564c072f56dd473f46e844d4978a0d1736166566",
+  "en": "to inflict Booster Damage."
+ },
+ "EX-091908": {
+  "sha": "c0ae077dc86711f86a40f4cf14d8610d06047d9096a75e77a6ce483c6c1aaa61",
+  "en": "A bridge hit sinks a ship."
+ },
+ "EX-091930": {
+  "sha": "e0df502172fda973fa6e6a63527c7b5f9ef485056b411e8e8a078117efed1961",
+  "en": "Accuracy is generally low."
+ },
+ "EX-091950": {
+  "sha": "7cf9f5bcbaae1583dc992cfe4e5b64cbe3361e24e8b75820bcc099d6225f891b",
+  "en": "No special effect on mechs."
+ },
+ "EX-09196C": {
+  "sha": "42d7412460db480e983d3673d249b0789ca0bb6718d89e924bb6543196183611",
+  "en": "Focuses missiles on one target."
+ },
+ "EX-091990": {
+  "sha": "fe4399986c1e021223e6aef93ae8628c77524e2ec0aaa1b2f6166ddae87a6681",
+  "en": "High power and critical rate."
+ },
+ "EX-0919B4": {
+  "sha": "2c91fbcb9c7b1ab9a1aa943d0529a016a1c45249a0cc6c40eabea3794030c315",
+  "en": "Costly due to salvo size."
+ },
+ "EX-0919DC": {
+  "sha": "0b3255e503d4801997b11a434c981854f38f546c1b5a3cb862b8ea0164e1fca1",
+  "en": "Wide-area missile spread."
+ },
+ "EX-091A04": {
+  "sha": "87fdb11917549a9eccd4785dbe295640c2ab5e3d83269416edc5f3eeb5180669",
+  "en": "Weak and inaccurate per target."
+ },
+ "EX-091A28": {
+  "sha": "087e49d84f57607d96f98d6bff3098c706b47d8f1c558a9818e914501f1f9796",
+  "en": "Low critical rate and high cost."
+ },
+ "EX-091A50": {
+  "sha": "d8e34c15a406dfa62248b0206a770631c5d3336fe44f39a6f82d60c56dd6fe34",
+  "en": "Wide blast radius on impact."
+ },
+ "EX-091A74": {
+  "sha": "76ffd95d9a0d56741e801fd0762a88e132029d75d0fac201d09e5107b5a22370",
+  "en": "Low accuracy, decent power."
+ },
+ "EX-091A94": {
+  "sha": "0f5d28e59b7d47a5ff0469392f99f126aa3b38b4f79512ef10102f682813c567",
+  "en": "Very expensive to fire."
+ },
+ "EX-091AB0": {
+  "sha": "2a54b9fcb7e4bc5b107ff8b10b3f2d79884907be9b3d49e20e67145aa89198b6",
+  "en": "Fires all missile tubes at once."
+ },
+ "EX-091AD8": {
+  "sha": "c23c7d750adae88ffb525807f9c5ec916133e15849a7607c577d30dc77782900",
+  "en": "Heavy damage over a wide area."
+ },
+ "EX-091AFC": {
+  "sha": "c18625a0e2500c2dcf084f823a93d5467a69066b3e92bc02f78ac1fbc1f00186",
+  "en": "Extremely costly. Use sparingly."
+ },
+ "EX-091B98": {
+  "sha": "8a75f3b27d2964d6e632fc3a1153ab303cc6a927d712ee00422305f218147fa5",
+  "en": "Breaks through the enemy's"
+ },
+ "EX-091BC4": {
+  "sha": "b54459572422ffca64ce74e88fc21775f3936ea42c41d9761992893342e8f6cf",
+  "en": "Distortion Field. Each strike"
+ },
+ "EX-091BF0": {
+  "sha": "bc9842d1c6507ecc77ff4629fbf2d1b18c3012d8e46b4df66ef7f9da64d8234a",
+  "en": "drains energy and lowers power."
+ },
+ "EX-091C1C": {
+  "sha": "79fbadf30b0473b944bc871e0641128d4e44217d900631755d0add82430d5937",
+  "en": "Standard weapon. Decent power."
+ },
+ "EX-091C30": {
+  "sha": "812ec8e9b7dc734014a0e4d8093162d8e3b525574f49ffd7f96429ff57fa71c8",
+  "en": "Fields have little effect."
+ },
+ "EX-091C5C": {
+  "sha": "200308c3ebf5d3a38d083ccd2eb05bc2d3df150d66834c95e03578f116061fd8",
+  "en": "Each burst counts as two hits."
+ },
+ "EX-091C7C": {
+  "sha": "58565a4a810b653100eee7fab9e2a1cf1e76af37ce57a9695ee49143892f1b7c",
+  "en": "Long range. Fits most frames."
+ },
+ "EX-091CA4": {
+  "sha": "9f1bc8fcd31039f4bf9340371d2e32bc799725d3fe9d9aeaebe8a8d2ddf4ab5e",
+  "en": "Fires once with a good balance"
+ },
+ "EX-091CC8": {
+  "sha": "69ef1912ef9cb158b28dc8cb22086320e3f175d616d583385b2a557b24307a66",
+  "en": "of power and accuracy."
+ },
+ "EX-091CE0": {
+  "sha": "432a47c787d07d3f8531664dad897fe1ccbe7f1a0eed076cee7094e2ea46113f",
+  "en": "Custom and Super models only."
+ },
+ "EX-091D00": {
+  "sha": "f7572c33204e9c8caea85bf1fa98a578ed6a28f3a425e617707e463f0f4e4e7f",
+  "en": "Long range. Strong but erratic."
+ },
+ "EX-091D20": {
+  "sha": "cf39692b44fa6eed95e087af864cbc222e9c1b54f6590cd9c8b88026eed31eb8",
+  "en": "High critical rate."
+ },
+ "EX-091D38": {
+  "sha": "eebb95292b57182715c051a68ac943135401b02667aadb3805e8c716613a6cc9",
+  "en": "Exceptional range."
+ },
+ "EX-091D54": {
+  "sha": "1f01f7bbe91be5f2ab4b8dc15a71f314cf1696022c937e232d20c58814ba2dbb",
+  "en": "Two powerful attacks."
+ },
+ "EX-091D70": {
+  "sha": "1fc2bed64204d326c077e58eb87a81fda753068ac920dc26afe01319ffaf342e",
+  "en": "Sternkugel only."
+ },
+ "EX-091D98": {
+  "sha": "e1569e9a9a945abaa5c1dc002785854b0c2585491d1bfc69c20913f4ad52102b",
+  "en": "Artillery Frame only."
+ },
+ "EX-091DB0": {
+  "sha": "5f1c184e11279e4e579c8d5e70c3a1e79f15d2017987ea0fe583f301ee087032",
+  "en": "High power and fair accuracy."
+ },
+ "EX-091DD8": {
+  "sha": "9f0f726419ad04dfb6b0307f54fd975fb8df6ddff73b17f1584a99dc460f9190",
+  "en": "Solid rounds resist field effects."
+ },
+ "EX-091E00": {
+  "sha": "8cbdef0a53deb4fd1ef3cf2008f7d5bd58b80044a6381eafd6069cca6e09f2ba",
+  "en": "Small knife stored in the leg."
+ },
+ "EX-091E18": {
+  "sha": "16bb139499d180ed0dc46503aeafe9e6257f34c2dffd0412632d3de2d65f7591",
+  "en": "High accuracy and critical rate."
+ },
+ "EX-091E40": {
+  "sha": "585b2d1e09be52fad9d2ce1c7afbf63b7e6448043a93a7d470279aade70eaf80",
+  "en": "Limited striking power."
+ },
+ "EX-091E5C": {
+  "sha": "738fb35066c02051cebd5102c4895bd2384a40dad50790e1ce51c2fb78d36e64",
+  "en": "Sticky bomb stored in the leg."
+ },
+ "EX-091E74": {
+  "sha": "9f92b6f224e1314b2c8f8b651e53e059947a4744404a68a57bfcaeeb738f8dab",
+  "en": "Can be thrown after moving."
+ },
+ "EX-091E94": {
+  "sha": "0ff6188fb8f37e8a7eb0d90349e9a603ab9152918ad149b15f7ff191f7de4938",
+  "en": "Low accuracy and power."
+ },
+ "EX-091EA8": {
+  "sha": "2f237de90296928f4392afa57845a79feef5384d9cf0bcbe812af5c0b57ef12e",
+  "en": "Folding shoulder cannon."
+ },
+ "EX-091ECC": {
+  "sha": "763b3fb01e1316ca294043489eff19dd4c8cc4d39a158853b859c6a9e6013ed0",
+  "en": "Two powerful long-range shots."
+ },
+ "EX-091EF0": {
+  "sha": "be7e76270d7c2117dcb9cea21e49fc3ec5b280dbe55fa82ad1b1dee5b8b119dd",
+  "en": "Poor accuracy."
+ },
+ "EX-091F04": {
+  "sha": "802abe9eadf284cacb358d632634b2fe73ba098ae0cb35e1ff54ac85e971fda6",
+  "en": "Arm-mounted rocket launcher."
+ },
+ "EX-091F24": {
+  "sha": "334e2ab80b3f09a052e1563b894b1b0ce84f9b84684fb678b6a6fccb6ef70447",
+  "en": "Three shots with decent power"
+ },
+ "EX-091F44": {
+  "sha": "938c35dcba1304d3d51fd523eec958dacac4812fa5990cb21dceb1773c1e344c",
+  "en": "but fairly short range."
+ },
+ "EX-091F54": {
+  "sha": "06045ff21f4b8ebeaf49f95a998d07ccd1ea9ef2794892122c8aae7a309f48e9",
+  "en": "Shoulder-mounted grenades."
+ },
+ "EX-091F70": {
+  "sha": "b055ed3c0481350a363fb8b71dec6cb5be21694f7df80d20bf0c3da95acfdd02",
+  "en": "High accuracy and power."
+ },
+ "EX-091F8C": {
+  "sha": "fc5b3fd18ebd97d4d14e0fec787da24910638b7bce16eddb639ee22685c434cd",
+  "en": "Limited range."
+ },
+ "EX-091FA0": {
+  "sha": "d12a61cb7272b5598184a3716ddddbc1b63ede951ec5d1af848aac4508762ad9",
+  "en": "A punch from a mech."
+ },
+ "EX-091FB8": {
+  "sha": "f814b5d7e1751cf0755c9fdf77c10b9537ff115ceeb0573cc33e231591624eea",
+  "en": "Decent power."
+ },
+ "EX-091FCC": {
+  "sha": "f47568274fdff013b5968ef87390c8c85ef4641c04ceffe294bc2fded4df2785",
+  "en": "Close combat only."
+ },
+ "EX-091FE8": {
+  "sha": "3b9a967c3ff8b2da51fb520b45917a4ac6ea1ce625f6c836903ea3582606b831",
+  "en": "Excellent accuracy."
+ },
+ "EX-091FFC": {
+  "sha": "bb18667d27fe05e2be2e58e4dc9c878a55f3e9a24f3fa8cc93e6dd231e19444b",
+  "en": "Launches a fist at the enemy."
+ },
+ "EX-092018": {
+  "sha": "3e98b72d890dc90ed3296d8513899b16a8897ddea49b471396a529f579eb1c86",
+  "en": "Can fire at range after moving."
+ },
+ "EX-092034": {
+  "sha": "451d89dd3ec67fda5daf4cdad7a3520cfcf09bffe487074fba3328a793344fe8",
+  "en": "Somewhat inaccurate."
+ },
+ "EX-092050": {
+  "sha": "9c136f719367f54b6a15592e6bee6276334013fb749ac69bcff8856d2fcc1b98",
+  "en": "Fires two shoulder missiles."
+ },
+ "EX-092070": {
+  "sha": "f34140df9498e54e5fac9c0fb1f18c58839f5e7209d32727801c8a0a22d9d0f7",
+  "en": "Like most missiles, these are"
+ },
+ "EX-092098": {
+  "sha": "badf94de0f7a096b0062191132ea7c5ab0464891ec025e95718dd78702e18e2b",
+  "en": "barely affected by fields."
+ },
+ "EX-0920C0": {
+  "sha": "e1ec36c714aefba313b62c8ea79b4d668085ff6ba0996b49d953437c7b553fe5",
+  "en": "High aim, power and crit rate."
+ },
+ "EX-0920E4": {
+  "sha": "b6403b4db45c71f12e03c4fd34a56996bc0dbb24add36e36b98361582da8dbe6",
+  "en": "Can fire after moving."
+ },
+ "EX-092104": {
+  "sha": "c84f3cee2c400cfd8642c0503d5d27a95f118641d5a09654e8dae05dfe47386f",
+  "en": "Four attacks, two per side."
+ },
+ "EX-092124": {
+  "sha": "5a65524d42ccf084686ed71781cdac47ea16de45089cdcb1be7643065f75f6ce",
+  "en": "Large pods on both shoulders."
+ },
+ "EX-092148": {
+  "sha": "a3d4207cbcaf675f8a78816f71298b7ec10c57ea7e72a097406f20be8c404605",
+  "en": "Four weak missile attacks."
+ },
+ "EX-092168": {
+  "sha": "1d80dd31da59107930dea2337c33aa6049a970798121196fee0a0d74a9b6c13d",
+  "en": "Poor against heavy armor."
+ },
+ "EX-092184": {
+  "sha": "4035b9f542980f9b5726c8755ec2ca54f26f39389d40b9839914a66251ec96c6",
+  "en": "Looks like fire, but a heat ray"
+ },
+ "EX-092198": {
+  "sha": "c1892b6324816236814c2f3535a88234ff775eb8a6c8faf410c9be53d79de8d7",
+  "en": "actually melts the target."
+ },
+ "EX-0921BC": {
+  "sha": "9f2cc8d5dfb19f548163ec1057d06ea446daf8ec31ec1c400e2160d735c7cd6e",
+  "en": "Low power. Negates fields."
+ },
+ "EX-0921E4": {
+  "sha": "2490012284f4c6c0fe97811cfeded4b8962670382819d0957127f3d1cb57f310",
+  "en": "Super Aestivalis only."
+ },
+ "EX-092204": {
+  "sha": "35731b1c221e758720087b7bb26717f79cb73b39eecf2d1301305f85e056cbc8",
+  "en": "Two shots with good range."
+ },
+ "EX-092228": {
+  "sha": "77708e39b9c8d52c37d5076a84b2412e88b4b05640b1a4a05f4c33d72646b940",
+  "en": "Beware of low accuracy."
+ },
+ "EX-092248": {
+  "sha": "b3f6ef5a4e0db0f42207856f8be66cbc2b73fa722fc2d49f644f97a6960b5ad9",
+  "en": "Lightning reflexes improve"
+ },
+ "EX-092260": {
+  "sha": "96075063e1ed79cb8e25a0a5466df9fe5d16c2b0461bf9a77a4cee483ba03773",
+  "en": "close combat performance."
+ },
+ "EX-09227C": {
+  "sha": "c38cdf4288c084c2fb2c00208b6a38cdbae94ce6c00807794f00c36c4080130a",
+  "en": "Raises accuracy and evasion."
+ },
+ "EX-09229C": {
+  "sha": "e119c57a85e606057b32cb1c617198c47c3442dc75583b755a0e5f2f79276865",
+  "en": "Intense focus improves"
+ },
+ "EX-0922B0": {
+  "sha": "b6d33387bd84c8f517246f1cfc3f9d60099a3fd1421583f04b3efccc841839ca",
+  "en": "ranged combat performance."
+ },
+ "EX-0922CC": {
+  "sha": "e0254ea861ce7bd2709e0c593443f140c70237b797cfbf006ec276e8cb5ed0f2",
+  "en": "Targets weak points on ships"
+ },
+ "EX-0922E8": {
+  "sha": "11ac9ecaf5b831bcb695fdaefc929ecd889fc2bf630499f102738d001f6b81fc",
+  "en": "to raise status effect odds."
+ },
+ "EX-092304": {
+  "sha": "ed6eb949a5d36e0a63d0c88428025477c5bea7fc076b3af65cbc50714a3e6a0a",
+  "en": "No effect on mechs."
+ },
+ "EX-09231C": {
+  "sha": "bdc10c42f134de668e985c7e7e0499986c2b938ff9f50f5cca6e71c66ee19315",
+  "en": "Focus for a lethal blow."
+ },
+ "EX-092344": {
+  "sha": "10269764ffdd42a2f6e997cf5ce8f54927fc820f06515fab77eb53c1bf90b58b",
+  "en": "Raises critical hit chance."
+ },
+ "EX-09236C": {
+  "sha": "8ec4ffcf447f0f35c4d44f328114eeffcf1f3046742e65e53c1fea06fd02ba27",
+  "en": "When attacked, you may deploy"
+ },
+ "EX-09238C": {
+  "sha": "090747acdacb617ac2b47f244ef5f28935be3b8bc3cc49ffef8dcfa37268388b",
+  "en": "a Distortion Field to help"
+ },
+ "EX-0923B0": {
+  "sha": "e5048b348d9a6313a3bed623fd45439a215e50dadd934a125a0fc1e5cc7df6b4",
+  "en": "evade the incoming attack."
+ },
+ "EX-0923C8": {
+  "sha": "6f583b24669af2f7dda03fe854c51e9a91c3a81e010513c167f89762c4f08448",
+  "en": "Survive a fatal hit through"
+ },
+ "EX-0923E8": {
+  "sha": "6ca67733926ea38411c524becb07426ee44ac9832415e7b04de5a8c78c67e1e8",
+  "en": "sheer will once per battle."
+ },
+ "EX-09240C": {
+  "sha": "e42b35d7f6ed3e9f6b32750f482507d287422e3a0e85531cc271bc2b92aa2848",
+  "en": "Links pilot resolve to the IFS"
+ },
+ "EX-092430": {
+  "sha": "d492a01ec87b1a097c74f5277afae52f2bccc15bddc03fdb2133402911c016f2",
+  "en": "for a chance to boost your"
+ },
+ "EX-092448": {
+  "sha": "486fd649007370c5b85f48df8f513dbe974aead973ef6d1995849d533e25012b",
+  "en": "mech's speed temporarily."
+ },
+ "EX-092468": {
+  "sha": "ca7cfe1861a307ad52501b0585e2a078123b7eca1a45cc4b9d4edab3f7c5f02e",
+  "en": "Base mech movement +1 to +3."
+ },
+ "EX-09248C": {
+  "sha": "b0876d0ed4b7726c9f70e605d6a3768141e2054bc25330eec683f67eb297173c",
+  "en": "When counterattacking,"
+ },
+ "EX-0924B0": {
+  "sha": "be96acf15a23bcd3201ca5b4e139a4e782c86e84b7bbb8ff7c7817dc58309a2a",
+  "en": "strike first, before"
+ },
+ "EX-0924C8": {
+  "sha": "1de30a5005d49471016cc7989aad9a8e805a5f2d2851a46886801156154e164c",
+  "en": "the enemy can act."
+ },
+ "EX-0924E4": {
+  "sha": "670604c3bca382537efccd73c3632cac0c350b71220659d158b26a169a062574",
+  "en": "Focus on offense for a chance"
+ },
+ "EX-092500": {
+  "sha": "b12da327976b5080bd7f0e1331a4817c05dce907c48c7ca03fe86848955f10ab",
+  "en": "to greatly boost accuracy."
+ },
+ "EX-09251C": {
+  "sha": "e295dcbbbe3f1890b720c9a17ea479ef91fd211a9d3e58d716634491e70cce91",
+  "en": "Focus on defense for a chance"
+ },
+ "EX-092538": {
+  "sha": "cacf36ce59cccb6d2fe719d67effea2e1be5fbbf7504cc04a0e14abeed66253b",
+  "en": "to greatly boost evasion."
+ },
+ "EX-092554": {
+  "sha": "167b0195eca0bde6325cb6aa6042a6e2c8f52bbcbc10414367d4e9132f166c0e",
+  "en": "Once per battle, an empty"
+ },
+ "EX-092580": {
+  "sha": "a63821ad075187b497fe912227bd0e1f3d76987fee0119e2427c7c2669d4ac0e",
+  "en": "battery recharges automatically."
+ },
+ "EX-08346C": {
+  "sha": "7182f20f8cdb5574ec44dcd1a660e2173e80804df973b1310ceddd5919400ce3",
+  "en": "You've worked hard too, Captain.{br0}Here. You've earned this."
+ },
+ "EX-08349C": {
+  "sha": "82ca76bcae2c1cd284a40f75f7ad0c75f819225039ba45ceaaedb2d89847f90c",
+  "en": "I make missile patterns too!{br0}Call it...{br0}the Yukina Special!"
+ },
+ "EX-0834E8": {
+  "sha": "3082577c070764dbcedc567bbf7b5808f48659794c9f15e52c8512309ba008fb",
+  "en": "Captain, try the Space Force's{br0}standard missile{br0}launch pattern."
+ },
+ "EX-083538": {
+  "sha": "c8a6199d3f1f7cad0379cc751cacce7d0924aeffe6abaf2f06557b6475b4f650",
+  "en": "Captain!{br0}Try my missile pattern too,{br0}okay?"
+ },
+ "EX-083570": {
+  "sha": "4d367fb2324010333a4076ca07fa32d38fa352eafd97b9c72d91937ce57d06ae",
+  "en": "New missile pattern added.{br0}Nergal R&D's finest work!"
+ },
+ "EX-083618": {
+  "sha": "11bc011d8c5e06371f0e5dca754c8c3de69a21bcdf90648ac407e3ea5817c8f7",
+  "en": "Judgment combo expired."
+ },
+ "EX-08363C": {
+  "sha": "a99cf1c3da8ded0fbc58bc0e4539dfaff8edd8cbf40d77006dfe877a21bfe800",
+  "en": "Full Power combo expired."
+ },
+ "EX-083664": {
+  "sha": "6d275901c6a967fdc8880f7b0770937de4cb5227d698f70d44a1a6d7f821f926",
+  "en": "Aim combo expired."
+ },
+ "EX-08368C": {
+  "sha": "535c33c118e7519ae0970e2540a7b26eeaaf1a4122b632b3ca7da7cd2aa30347",
+  "en": "Dodge combo expired."
+ },
+ "EX-0836B4": {
+  "sha": "f179aa998ac28ed4c3ad4ed85fc8c1d5d3c54d2f925677c1a75b19349322fcbf",
+  "en": "Shield combo expired."
+ },
+ "EX-083718": {
+  "sha": "d972d317352b7fe9a4974c50fffa34e2aaa50f8aaa0dbf46c62add7a67d3f512",
+  "en": "Choose how your stats grow{br0}when you level up."
+ },
+ "EX-083744": {
+  "sha": "deec8e51923c4c136f7d440ad5636d1064fac2cbfde96c3b99afc0d9404b60c8",
+  "en": "Growth types{br0}Ranged favors rifles.{br0}Melee favors punches."
+ },
+ "EX-0837B8": {
+  "sha": "e6eb1811c14bb967baab3c8a7b70e27580b0296617fc70ae740ec010d80ea919",
+  "en": "You can change your growth type{br0}later on the Status screen."
+ },
+ "EX-083830": {
+  "sha": "bd5074b92bdb5a6c3357a0a9cd2392d6811ac1ee32559c2af2a50981d06c4b09",
+  "en": "Accuracy"
+ },
+ "EX-083838": {
+  "sha": "7fff13f2062940100e8488cbc9ea5cb264622c24fe336d4b073600afd2faa405",
+  "en": "Evasion"
+ },
+ "EX-083934": {
+  "sha": "84cd1aeb149885cb9bb79fb04dee04c7964e88316beafdae5e097e5230eac25d",
+  "en": "Player"
+ },
+ "EX-083944": {
+  "sha": "869dbc40fa6ab8a111aa2dca4ecda609d82de7c251750fdc81954e64767ef717",
+  "en": "Ruri Hoshino"
+ },
+ "EX-08395C": {
+  "sha": "ebdfc1a42abc0bb68da3e3b4993e2e14ee98b89d68f2fe6ae5879399cef93761",
+  "en": "Hari Makibi"
+ },
+ "EX-083974": {
+  "sha": "afe1c21536845cf5ba4cd2a1f5ca41fa3bd2496a78f96b5f2c55f895f0b709a1",
+  "en": "Saburota Takasugi"
+ },
+ "EX-083994": {
+  "sha": "366582b62e9e46502a9570080c39031eca8e7832140d7bcbbbbc57f6f6f2600e",
+  "en": "Ryoko Subaru"
+ },
+ "EX-0839B0": {
+  "sha": "33d36b5efa8ba3a4e2715a1d5f4aed56a09d1373241c4f2c2558febd839e9303",
+  "en": "Hikaru Amano"
+ },
+ "EX-0839C8": {
+  "sha": "c984423c8ea3d0ed8e384f258351679ae217954a938ad6ca0a9200ac34612877",
+  "en": "Izumi Maki"
+ },
+ "EX-0839E0": {
+  "sha": "047005874e7850bb7dab74481e9a047c28b7487d6ca879ec3a95b1304c81a793",
+  "en": "Goat Hoary"
+ },
+ "EX-0839FC": {
+  "sha": "35fed20bbd027c9e8759470f80a65aa08f436af64e76b48c929ab366d7985730",
+  "en": "Prospector"
+ },
+ "EX-083A14": {
+  "sha": "5e8ad757236a84a2a681ecd20f90371788f4ae49df33a2613c5576106ae829b4",
+  "en": "Seiya Uribatake"
+ },
+ "EX-083A30": {
+  "sha": "b36d7128d1d7aa0b28e9bc7c989392fd1610911c680570985ef66f9978a135bf",
+  "en": "Howmei"
+ },
+ "EX-083A44": {
+  "sha": "2f56152b148d3eff460a9aa38215e27c1faf748ca91338b2d429653b7dd564b1",
+  "en": "Inez Fressange"
+ },
+ "EX-083A64": {
+  "sha": "bcfaa378c66b37555b39f945a74618fbf6a74a4073bb4d8151452a3988bc699f",
+  "en": "Minato Haruka"
+ },
+ "EX-083A7C": {
+  "sha": "7125fc59e6a88aebe4f4d32ca9832f81726b3705377b25c9c39186ea5c95bde6",
+  "en": "Yukina Shiratori"
+ },
+ "EX-083A90": {
+  "sha": "e7ba02c9270ec9e2d2ae94305f0ec42693ac38100dd213bdbde152fcc315c287",
+  "en": "Jun Aoi"
+ },
+ "EX-083AA4": {
+  "sha": "cf8b3f6b728e907c9c4acace1d3201d0dc547536843c2d4778db00a64230278e",
+  "en": "Yurika Misumaru"
+ },
+ "EX-083AC0": {
+  "sha": "4bf806ed2f0f061319eb2a4448d4279e6c8bcf1651eb13813b8652444b6c86b3",
+  "en": "Erina Kinjo Won"
+ },
+ "EX-08427C": {
+  "sha": "1222e6a860b340f628022a49e5f336bd405b8a08a57ed00223ff80807d35217c",
+  "en": "Unequipped"
+ },
+ "EX-0842D8": {
+  "sha": "9a0a9ff42464f68ff91eb0958825607765df86a3d46dd0494f029b2a7265569e",
+  "en": "In progress"
+ },
+ "EX-084404": {
+  "sha": "257d648d0bdce428315db4338fcf8d8e9e5fb6d9e1f19bc65a72e9b8db3adcfb",
+  "en": "Back Missiles"
+ },
+ "EX-084458": {
+  "sha": "b2f664af7a15965bf1981605216ed3a422a7cb81294aab19609b376a9fab43d8",
+  "en": "Defense"
+ },
+ "EX-084460": {
+  "sha": "25b6e24222e17ef4df0c98b6764edb1f29ce6ae128ada1193724b71bc228d379",
+  "en": "Mobility"
+ },
+ "EX-084468": {
+  "sha": "ecdbd99f208531600b4cf4f8dea0b04ad8c490d132836049a29d8bf977530966",
+  "en": "Speed"
+ },
+ "EX-084204": {
+  "sha": "fd8016b0982a519548918702542806ee41ad15089397df133692d16f1840dc51",
+  "en": "Hit"
+ },
+ "EX-08420C": {
+  "sha": "bd15c177b7959a7fbceacbc01996359571798eb46ab313370880254cb6e6a645",
+  "en": "Power"
+ },
+ "EX-0842F0": {
+  "sha": "610be353a587ebb787a880bff63347dc414e38652ddc4f5909fda48805abcd78",
+  "en": "Hard Knuckle"
+ },
+ "EX-084300": {
+  "sha": "36ae27d35d38387392e86ceadd06cf7df2f1b4190e8c57a566a33369b6a063da",
+  "en": "Arm Punch"
+ },
+ "EX-084310": {
+  "sha": "2ef62a0b43ea661e5d2aecb5e1ce5511eb910e4974e6dfa23c5290eb82a28206",
+  "en": "Immediate Knife"
+ },
+ "EX-084328": {
+  "sha": "e89dc09ea12be17c119d9df89dceaf2f525811a050aa9374b4c84c4f4ae45a29",
+  "en": "Field Lancer"
+ },
+ "EX-08433C": {
+  "sha": "22401245fdf98b6f64c5b4d9e7eed82069b1082b92626b288b85b852ffbdbd82",
+  "en": "Wired Fist"
+ },
+ "EX-084350": {
+  "sha": "da7c3ac52d760a752d6fd1fb226d25bb70b081ec06257e84172e4e9c6f61fcb9",
+  "en": "Rapid Rifle"
+ },
+ "EX-084364": {
+  "sha": "a9a4599060f3b9ae80cd80be47f1b929217edb18283837518f1208fb50c12e40",
+  "en": "Rail Cannon"
+ },
+ "EX-084374": {
+  "sha": "ea5ffa164f823b00d217e9f31ee0863ffda7a81899278ff431baab8d5dcdcb5b",
+  "en": "Heavy Rail Cannon"
+ },
+ "EX-084388": {
+  "sha": "cc5177d853a14c78d40bbcfbe3bcb4d97ddc24b82975be63835ee428e86a9b5b",
+  "en": "120 mm Cannon"
+ },
+ "EX-08439C": {
+  "sha": "a008ce58ad7abeebf0b379beacaf99e20417b6c4bb68c715b303bc3c43502233",
+  "en": "Twin AA Gun"
+ },
+ "EX-0843AC": {
+  "sha": "53bec63926ccc659b898a0d465671c0e8d758eacb8d9ed21928df47ea2370b7a",
+  "en": "Twin Particle Gun"
+ },
+ "EX-0843BC": {
+  "sha": "c82501e86fa4f2abcb90d55900c7b2fb7a89cac22cdc83fa0e299c520f38e95b",
+  "en": "Rapid-Fire Cannon"
+ },
+ "EX-0843D0": {
+  "sha": "175cd9f0e8ce1bfd93831794c2a18e99ca327dd1547bc67da21842f03e2301ff",
+  "en": "Flamethrower"
+ },
+ "EX-0843DC": {
+  "sha": "1c3d8f027f42204e929fc1bf7e4f30bc081fc70610cee13ec196163f1b8513d3",
+  "en": "Super Gatling Gun"
+ },
+ "EX-0843F4": {
+  "sha": "e06bbfbc45a4a12431a7c48aa10c115c0fbc47027eba0e415b2695cbd02f748b",
+  "en": "Missile Pod"
+ },
+ "EX-084414": {
+  "sha": "f7542034d159d4abc0df477b6169e3dd45ce41443a90ad57849342eb7c21a4e9",
+  "en": "Triple Rocket Pod"
+ },
+ "EX-08442C": {
+  "sha": "74915dfa1a8b0c56458f8b9886b89ed233fdd5b3a06832daffb2b5a557f4f062",
+  "en": "Grenade Launcher"
+ },
+ "EX-084444": {
+  "sha": "15ca71b10556d4672151469c1f859524014cef5c00ef13080df8c4efa8e59b3b",
+  "en": "Sticky Mine"
+ },
+ "EX-084450": {
+  "sha": "24bc64083745216440db1c099ef3f5915c5fea897bfc5401d5ff012217c7ced8",
+  "en": "HP"
+ },
+ "EX-0859DC": {
+  "sha": "45cb243afb28457ed7fbcb8f71c1f42d42339268a972e9bd6d2bf5849b48c4c9",
+  "en": "Pts"
+ },
+ "EX-085A60": {
+  "sha": "39506460cae9eb093641d76fb91e988dd75a59245ea4427059129cdb124ce284",
+  "en": "Ruri"
+ },
+ "EX-085A74": {
+  "sha": "50ad6c4dc278c3758cf77d3a05b7a31a673ec704d6f347eba2d044a46ecceee6",
+  "en": "Coordinates locked.{br0}Moving the Nadesico."
+ },
+ "EX-085A9C": {
+  "sha": "155190d8e8c35b7990aabda9f58f7936401cb22a1a97f391c3178bf74ed890e9",
+  "en": "Hari"
+ },
+ "EX-085AB4": {
+  "sha": "fb770d242a0183d9d11b1b2256d689759ff2c0a64acd04a168966621ca71817c",
+  "en": "Moving the Nadesico to the target."
+ },
+ "EX-085AD8": {
+  "sha": "42fdf36d22ebd4494bf6b559289759a7d0571cdb2cf1bb47455a8df1fee54d74",
+  "en": "Minato"
+ },
+ "EX-085AEC": {
+  "sha": "bdd5c850905dba10b02453fcda0bc3ec4872a0f9474346840b145892193cf9ca",
+  "en": "Well then, let's go!"
+ },
+ "EX-085B14": {
+  "sha": "fa1eda451350266ad9e0fef165298e85040077851f82145753c8968e1369bae3",
+  "en": "Phase transition engine output{br0}too low to move."
+ },
+ "EX-085B48": {
+  "sha": "198d2f980d97d4d4f49bd0e0058bc60c35194c057de9ffe8c7e40bf6e0eb7119",
+  "en": "Uribatake"
+ },
+ "EX-085B60": {
+  "sha": "bbf062d6aa9cecd71afe27c70d5beac6d7c1dfd213f518bb167c27eb268857a7",
+  "en": "Huh?{br0}There's nothing to fix!"
+ },
+ "EX-085B8C": {
+  "sha": "f63b840eee4f7f9205f81f62d1ffbf1d57e7f19cd682b9bd9f682250e35f0d5d",
+  "en": "All right! Leave it to us!"
+ },
+ "EX-085BB0": {
+  "sha": "8a33c311a24288725a3d3539ade089266daf58b6a773aeeabbc3df1367a28071",
+  "en": "Nadesico-B"
+ },
+ "EX-085BBC": {
+  "sha": "e0eb63a1368b2087c8b79cd16a18e50ab4a67be5df3b67c5c21314d6c4eb2cdc",
+  "en": "Nadesico-C"
+ },
+ "EX-085BC8": {
+  "sha": "4a89bf317c802c6335d0d368caab2d826584588c70710f1e20457149d8ef7501",
+  "en": "Aestivalis"
+ },
+ "EX-085BE4": {
+  "sha": "3fd1c128f93f4e455dd2eec35928e3da7b3501f658a7340b50ecc8599dfbd175",
+  "en": "Missile tubes out of order."
+ },
+ "EX-085C08": {
+  "sha": "08160cc8ae3b16dc56ae3fb0495f49fae7fadea3407112caf0c03abbbf043e42",
+  "en": "All systems normal."
+ },
+ "EX-085C28": {
+  "sha": "c70207f4ebfdfa26f2195102b6d07f09be5746d0c0659d6095705a5f05d6a9b0",
+  "en": "Still sorting enemy data.{br0}No analysis yet.{br0}Sorry."
+ },
+ "EX-085C7C": {
+  "sha": "2ef479047cbf7bf13a8bb36046fac3d2a419bbee5815cec103d428757f9fb67e",
+  "en": "Select a unit to analyze{br0}and press Confirm."
+ },
+ "EX-085CB4": {
+  "sha": "fe64e2629ff5994363849c9d59b4d761b61dcca6c8c200f38a43116bcdd55401",
+  "en": "Press Cancel{br0}to end analysis."
+ },
+ "EX-085D08": {
+  "sha": "a3325df26ae26e2a1f7e81c9f66deb49006c739165def9971c8920fc01b04c42",
+  "en": "Captain, this is hardly the time{br0}to take leave!"
+ },
+ "EX-085D34": {
+  "sha": "da77cce20d3bfada7fc4408a23a94527179a64fd450ffb17d0e58b4eecf2c8e3",
+  "en": "Move the Nadesico on the map."
+ },
+ "EX-085D54": {
+  "sha": "64a2c105ed71d11f84f49eaf966285b9ee4b3b62a188f346976008f1283d2afd",
+  "en": "Longer trips use more power."
+ },
+ "EX-085D80": {
+  "sha": "b2d404c00ecd3b9b30acb7aaeed9d2fb01a7c050d865b621f0e82c4897b23a09",
+  "en": "Radar reveals enemies in range."
+ },
+ "EX-085DA8": {
+  "sha": "c59d25701e2a5bace239a1fafbb6ae8dc63f21d8cfcd99a8f1f8187010670201",
+  "en": "Repair battle damage or fix"
+ },
+ "EX-085DD4": {
+  "sha": "43a011719a8eb6b053a846137d1d05c3f96196b9809c2370b950c038f86c301c",
+  "en": "systems such as the engine."
+ },
+ "EX-085DE8": {
+  "sha": "00c654a2829b7f7b892e2eb5d522d11474bea27b50479a1a05465787b5c9b22f",
+  "en": "Repair one area at a time."
+ },
+ "EX-085E0C": {
+  "sha": "00d0b1bbf023fa252867413252b7cb8bc130dd85d4dc2e323d4a8f5c705596f5",
+  "en": "Change Aestivalis frames"
+ },
+ "EX-085E28": {
+  "sha": "1be8255e276f14f4da0b44a07c430e7adf3b143ff8138311d25d91cf2b58b255",
+  "en": "and equipment."
+ },
+ "EX-085E40": {
+  "sha": "9addea3e861ddf532f7aff5d526971fd9d8480c9231a2b50394c667c8712eefa",
+  "en": "List all units currently"
+ },
+ "EX-085E60": {
+  "sha": "043d7abbb358ad19519ceeaa6a0abb85cdac009e18abe5207e7ee45c088e80bc",
+  "en": "on the map."
+ },
+ "EX-085E70": {
+  "sha": "5181fc67b441f6e7ce878abdafecdb1829d6e313c1db3a1206b9715915d958bd",
+  "en": "Check the status of the"
+ },
+ "EX-085E90": {
+  "sha": "b83226f8a304d0d449ddb3325f3d9570723967dd7abf49aa8262f04860a874c5",
+  "en": "Nadesico or an Aestivalis."
+ },
+ "EX-085EAC": {
+  "sha": "607e9011057cbec3d42a28eeec709babb00cababf84fb271a1f9c56f1473bc47",
+  "en": "Get a report on the Nadesico"
+ },
+ "EX-085ED4": {
+  "sha": "6329883c23837f76e51c1a527b3e7628625281d77fc204e2448333108d50efe1",
+  "en": "and its damaged systems."
+ },
+ "EX-085F00": {
+  "sha": "9b6f4572908223844148dd3242a5acd56bcc10db10f2bb267bcf7cd35645116b",
+  "en": "Have Hari analyze an enemy"
+ },
+ "EX-085F1C": {
+  "sha": "249027d49570b776930d0d0c915642bab6d0a0f9cd845efcd35a45512406fa86",
+  "en": "to see its stats."
+ },
+ "EX-085F40": {
+  "sha": "2c3c32306427ff5e4dd576eb194bb0d2c9e80f1fc8d19e773bc6bc1f160c91aa",
+  "en": "Save your game."
+ },
+ "EX-085F5C": {
+  "sha": "94a37be2dae85a77c1e6cde67fe3b7a9241726514362473dc228f542978b9ad3",
+  "en": "Take leave once every 7 turns"
+ },
+ "EX-085F84": {
+  "sha": "f935a1eb227f5bce82068186b4c7d14b233aa02e9e5d5e3814cf28e81267009e",
+  "en": "to spend time with the crew."
+ },
+ "EX-085FAC": {
+  "sha": "f3c297c769e03239a82f07d78bb5975918291a0662bd45de7816aa58182351de",
+  "en": "No enemies may be present."
+ },
+ "EX-085FD0": {
+  "sha": "c07f755b351b270f88cf0639ceeaa032447dd5be3863ab7357d1ae8152df1646",
+  "en": "Show Repair and Equip."
+ },
+ "EX-085FF8": {
+  "sha": "610db0a8c66b40702c07abdffae37c908b6d7ec7504cfe5e029279bdf834d21c",
+  "en": "Show Status, Analyze,"
+ },
+ "EX-08601C": {
+  "sha": "2acb0ba47cb27ea21a3d1c061367a03cee1bd90772689cef0721e3fa492fe895",
+  "en": "List and Report."
+ },
+ "EX-08603C": {
+  "sha": "7be5deb1fcd8741a8eabb979c0929fce492b6505a8a3ced60ebb390eb4bddfda",
+  "en": "Leave it to me!{br0}Maintenance crew, sound off!"
+ },
+ "EX-08606C": {
+  "sha": "d516cfa5df1856980476a9d4a496a477a5cb1853db8817fec3d4b1a83daa837f",
+  "en": "More work for us, huh?{br0}Relax, we've got this!"
+ },
+ "EX-0860AC": {
+  "sha": "b3957b0040814880619089f64eaf100956e97ec6211a539eb1a48784c33b86cd",
+  "en": "You're taking time off...?"
+ },
+ "EX-0860D8": {
+  "sha": "35fed20bbd027c9e8759470f80a65aa08f436af64e76b48c929ab366d7985730",
+  "en": "Prospector"
+ },
+ "EX-0860E8": {
+  "sha": "0d53e96d9011eea931702da4017f9feeec41e152b04e01c11cd55b4fad37b48e",
+  "en": "Perhaps it's time for some leave?"
+ },
+ "EX-086118": {
+  "sha": "687474a173c9cf6fcce5ecde5303995458d8725fe08cf4e3a0549d5fb6f14de0",
+  "en": "Good work, Captain."
+ },
+ "EX-086130": {
+  "sha": "660b90e887067da8405c7ccb028de0444d6ce4791b81e1124f741bea1c04fdd0",
+  "en": "Get some rest, Captain."
+ },
+ "EX-08D574": {
+  "sha": "d26aa441061a9b5f6141c96f863ad49573e194b470d20284fd84028fec5a5cd7",
+  "en": "Shall we withdraw, Captain?"
+ },
+ "EX-08D59C": {
+  "sha": "a0e5f38392fbe1af8017f212a7ee00f4183a8d9bc0501bd1d4f13534cc83246c",
+  "en": "Withdraw"
+ },
+ "EX-08D5A8": {
+  "sha": "efc6a29a4ec9d38faf5e1f5a6d6e88c1e0deda44b7bf6abad36b8ee74b188536",
+  "en": "Stay"
+ },
+ "EX-08D5B4": {
+  "sha": "d93b228decbb1657daf6d80a4ab1f68ae9cd72d5d214bf86d5ba82a1c8086589",
+  "en": "Recall the Aestivalis units{br0}to the Nadesico?"
+ },
+ "EX-08D5E0": {
+  "sha": "f8c51c24149b6a122c37e956eff64c124fc7bf4b209c2c369a6594cc6c521ff8",
+  "en": "Recall"
+ },
+ "EX-08D5EC": {
+  "sha": "bdd8cdf643a9403c95d7b27a762bdcf0a04dae1dc68c960b51cdfc9ef192a1a1",
+  "en": "Stay out"
+ },
+ "EX-08D5F8": {
+  "sha": "ea7af94cd672dc9a673d67b03cec17f480f1b7e4b762d2a7cee42fe3a3f6a2da",
+  "en": "Nadesico disabled... Damage critical."
+ },
+ "EX-08D61C": {
+  "sha": "69537ee214719452cbcc247ec6f331ca7dac188d671670b35a0fca7b15effa88",
+  "en": "The Nadesico's out of action!{br0}We're in bad shape!"
+ },
+ "EX-08D648": {
+  "sha": "7a2065f15f84115f689cc4d54cc7a62c5628b5f9a6fc612bf6cb68a6ad57861e",
+  "en": "An ally was caught in the blast."
+ },
+ "EX-08D660": {
+  "sha": "1765b7604870ef3fab9fef064aaff47b3a6d061852a7ee5f5e1025578c0c694a",
+  "en": "Uh... We hit one of our own."
+ },
+ "EX-08D684": {
+  "sha": "f3ad07347ff9905409f65413e99d07eafac2dc0c1b111cea535dde2e4931dca7",
+  "en": "Too easy..."
+ },
+ "EX-08D69C": {
+  "sha": "93e2be408251ca807970b2f19a5d3bb472b3fb635fd70aa6ec22988c39edc51d",
+  "en": "Okay, folks, step aside... There!"
+ },
+ "EX-08D6BC": {
+  "sha": "239b38865ba1cbe92f90fe8ac33394e1da08f0e761c0f0a66faf028efcd3bc4a",
+  "en": "Let's clear 'em out!"
+ },
+ "EX-08D6E0": {
+  "sha": "1c264c347c4e47efe412c95cf7419d524086cf14f308dc740ff65701c36e58b4",
+  "en": "I'll show you!"
+ },
+ "EX-08D6F4": {
+  "sha": "fbac2e3ad0869895c52a2513a3e1e391ca3685e738a71a5cd0b9d8541d054443",
+  "en": "You're wide open!"
+ },
+ "EX-08D710": {
+  "sha": "f4c86e92865b5637598771d7c0581e995453cf6f4043ff4c3c1fa292b7b15701",
+  "en": "Don't mess with me!"
+ },
+ "EX-08D720": {
+  "sha": "0e2131b785aa73bca6d5ea1a096f83b4679ae9e2e3e369ad3015a5f1ea759e7d",
+  "en": "Here I come!"
+ },
+ "EX-08D730": {
+  "sha": "aa264d3f7d1930fe9919f57bddd027ea2f93e8091d60ae318126306254fde1a9",
+  "en": "Full of pep!"
+ },
+ "EX-08D740": {
+  "sha": "96fc0dbd2bb2a7d4d0f647f06b3679123565042c29366ae32e0b51fc88c1ad17",
+  "en": "I won't lose!"
+ },
+ "EX-08D750": {
+  "sha": "1e82bf3fdb1431e9210c74225c71f1ac2367e2118cdc8b2826c4d82902e85145",
+  "en": "Here I gooo!"
+ },
+ "EX-08D764": {
+  "sha": "944f9f802ee2541c846bc8f63339d5ee2fc1bd98a4594aad062ca0258efef18d",
+  "en": "Gotcha!"
+ },
+ "EX-08D778": {
+  "sha": "3a507c46d9bfc2db302efaf605541dbc3054156396392a1312dc9117292a5e87",
+  "en": "...Back to work."
+ },
+ "EX-08D78C": {
+  "sha": "80585d1090a92b27fffeca484f5e060f562d354547f5c6985d7c9e3337d2cbf8",
+  "en": "Get them... before they get me!"
+ },
+ "EX-08D7A8": {
+  "sha": "8e87c97b14ac39b07fb2bccfd5d18e3502eae2c719c92c8ad5d61ddcef6620fa",
+  "en": "I won't lose{9873}"
+ },
+ "EX-08D7C0": {
+  "sha": "d98035f18f1c8591c5d3926c761b7d562c1226148433b32f7b088dcdec2bb19c",
+  "en": "I can do this too{9873}"
+ },
+ "EX-08D7DC": {
+  "sha": "0bc0e931b162c4fe271e6f57ddc2dbd9ba1233abc7f6b3399deebb7aca75fb12",
+  "en": "Whoa! That was close..."
+ },
+ "EX-08D800": {
+  "sha": "8bee4489f80ea0f8f038c3b74a986e8a01ab668fc29dc6fa3e65bda23035312a",
+  "en": "Watch it, you idiot!"
+ },
+ "EX-08D81C": {
+  "sha": "17f801f00c1b1ce545dc173132a2e74208f7314882f541f7c01e1664e64fe41f",
+  "en": "Coming through!"
+ },
+ "EX-08D82C": {
+  "sha": "db703e3736be58a968237ad1288229691cf3ff470517e9f15e055cf786dd63a3",
+  "en": "Heaven help me..."
+ },
+ "EX-08D844": {
+  "sha": "38e25e12d7abd6a8473f2100b68beb14582d618974bf798ecbeef6b501ee14d5",
+  "en": "Whew! That was way too close!"
+ },
+ "EX-08D864": {
+  "sha": "c70efeb106402fdb2ec9890a98c03fec9fded400cf29ca47625a2057586f5b3b",
+  "en": "You can't hit me!"
+ },
+ "EX-08D874": {
+  "sha": "a0b56dd36b529f9ad93026d31e15ddd1474d0f935fa066cbd4cae0f2a0e137f9",
+  "en": "{9873}...Trouble{9873}"
+ },
+ "EX-08D888": {
+  "sha": "ebea02d4dd562fc2fcb701349c184d352f52869a3caff239aefab643f35c5e5e",
+  "en": "Whoa{9874}"
+ },
+ "EX-08D894": {
+  "sha": "a2ef12a49b902fc0218e09a5707567b12ea7ea3dc9de695564b9fb412650bd35",
+  "en": "Aah{9874}"
+ },
+ "EX-08D8A0": {
+  "sha": "437b27fe5c29eddc697bfa91058d973192dd8bfc6ed307e173461428afdf92b4",
+  "en": "Ugh...!"
+ },
+ "EX-08D8B0": {
+  "sha": "9ec125857448953911b385fb54b1b9f04f8d6c9c56fce6d7aef90896e89e4a77",
+  "en": "Ah...{9873}"
+ },
+ "EX-08D8C0": {
+  "sha": "7f193c7cd2a5fc47379a6c0c98fe38e77ea2c8298acbcc851f5b77937adf2f7e",
+  "en": "Ngh... You're good!"
+ },
+ "EX-08D8D8": {
+  "sha": "8eae8254cb8dbeea8777e9f97806bf9a47d8b95a9d09da15959863f4705e4312",
+  "en": "Tch! Nice shot{9873}"
+ },
+ "EX-08D8F0": {
+  "sha": "b099ba3cb42ee65233ddcc4268a2dce1680ee325f7d4c0c75eb07b0de03957bc",
+  "en": "Damn... I'm in trouble{9873}"
+ },
+ "EX-08D904": {
+  "sha": "f7b94f1645a623158b5304f7894c55038a4c88fa9427ab4d5683928c7f902091",
+  "en": "Now you've done it!"
+ },
+ "EX-08D918": {
+  "sha": "1fc011d84787085a4f378664dbe787e44b06396bf31c24ab9931a659eb6b21d1",
+  "en": "Ow, ow, ow!"
+ },
+ "EX-08D92C": {
+  "sha": "33f6f82a1dae545c395f1a1330457d107fe9502f3567f8fd2690085aa140b0e0",
+  "en": "Ah... They got me!"
+ },
+ "EX-08D950": {
+  "sha": "085d582a8de117768a29b8d8301d11fada911ed21d52b3567a9ae596a13a76c6",
+  "en": "What{9874} No way!"
+ },
+ "EX-08D968": {
+  "sha": "77dba849665116ef6fe1142886d04de4c0dd51c385e4585ebad210fb97b9c6aa",
+  "en": "Uhh...{9873}"
+ },
+ "EX-08D978": {
+  "sha": "82481f1e990d434a91ae77cb6a3a16808c796c83974068fe8eb4122d02178542",
+  "en": "Gah...{9873}"
+ },
+ "EX-08D988": {
+  "sha": "12bbac4105eda31efd75b6fe1869ea8ac089c7d43d1601bc561ebebfc60550f5",
+  "en": "Aaagh...{9873}"
+ },
+ "EX-08D9A0": {
+  "sha": "2f2660792aa875736b544a851d3878d3b2ccc79202fc17995011d2ab3da780d0",
+  "en": "Go easy on me!"
+ },
+ "EX-08D9B8": {
+  "sha": "2a51c3c4c971c15cd06482a2e930d3395017e7db6d5f932c193ed57ed863c6bc",
+  "en": "Eek{9874}"
+ },
+ "EX-08D9C4": {
+  "sha": "ba8a0a134f0c36f617ff62b1b9da28afa29c6e9d57ba3c790f603fc0a2979521",
+  "en": "H-How cruel...{9873}"
+ },
+ "EX-08D9DC": {
+  "sha": "a9c72021c8a506dddb72cd025aaf795d2a15bd8b7b1fbf2227e3bab7d68da8dc",
+  "en": "Oh, cut it out!"
+ },
+ "EX-08D9F0": {
+  "sha": "95053c2aa788a0179480768d3199660cbd353b3ada53ae1844136fc2a10a692a",
+  "en": "...Aaaagh!"
+ },
+ "EX-08DA08": {
+  "sha": "c51ab07390cf2233e71d1fa0840bedcec90c86fc23473d7f2eba594fe8def39c",
+  "en": "Whoa! ...Aaaagh!"
+ },
+ "EX-08DA28": {
+  "sha": "51cce3606ae0c0b424130b3b577b55396270e6034e889eea6c748f7a2889a88b",
+  "en": "Damn it...!"
+ },
+ "EX-08DA38": {
+  "sha": "e782fccc8bec057c4dca02316af3da90fd6e38298b7694bcd1f3556b1fe24ba4",
+  "en": "You won't take me down!"
+ },
+ "EX-08DA48": {
+  "sha": "785132dc7b0d3ae0a07a67706b20ed19fdac8486f5b1f42019e934188b90039e",
+  "en": "Hey, watch the friendly fire!"
+ },
+ "EX-08DA6C": {
+  "sha": "0508eac5b73eba6b1360a074ca09942b828b03f24022b6059b9ebf584d835b4a",
+  "en": "You idiot! Watch where you shoot!"
+ },
+ "EX-08DA90": {
+  "sha": "2088eb4fe2673062fa2e572378d936d723188080475fcdcb908a40033fe036df",
+  "en": "Hey! Quit shooting at me too!"
+ },
+ "EX-08DAB8": {
+  "sha": "3ec1435c0dc6cf313eaf617e0167f0dec908930391f3ca3488b80a827168cd0f",
+  "en": "Friendly fire? Some friend."
+ },
+ "EX-08DAD0": {
+  "sha": "45b811bec23b29b77b292caadab68c2736fa2746d83cfc67d670b9b23f5ff2be",
+  "en": "Whoa{9874} That was a bit rough..."
+ },
+ "EX-08DAF0": {
+  "sha": "db8f9bef68d0dbbcc13dda0447c9dac3ca207d5766fe7e822a22ce4e4e367dd9",
+  "en": "Hey, what are you doing?{br0}Knock it off!"
+ },
+ "EX-08DB18": {
+  "sha": "1f1cc2a107da20504af6517afd3ce0d89cabe7384b9101bb1ae1aa087837e786",
+  "en": "Saburota here. That did me in.{br0}Returning to base."
+ },
+ "EX-08DB48": {
+  "sha": "70ccb6ee25ab0a51b937d651eedd08c958a23bfeee9c74b8f833f34bbe7727fc",
+  "en": "What the hell are you doing?{br0}I'm done. Heading back!"
+ },
+ "EX-08DB74": {
+  "sha": "f9b250f924ead2057e93323dd66868e6e96d3fd21e2de118cb232fa55c4d431a",
+  "en": "My poor Aesti's down!{br0}Why does this always happen?"
+ },
+ "EX-08DBA4": {
+  "sha": "fd30192fe894a21897bc92f0a2d74fac7f517cd47c420df7baeba9973ad95956",
+  "en": "Pulling out.{br0}Just so you know, it's not my fault."
+ },
+ "EX-08DBCC": {
+  "sha": "8db5bdd45ebeed7c7a2f6af4efb711ac9a4f8e1d117a6f0d08ba1e8ae3817193",
+  "en": "Ugh... Why me?"
+ },
+ "EX-08DBE8": {
+  "sha": "9052e1f0ec297845535874df9a7146a90f3e87311282147977501a2e974b6986",
+  "en": "Hey! How could you?!"
+ },
+ "EX-08DC08": {
+  "sha": "497b5ab5286d7b9de0d987cc39f7234602d4d68bd35df868deb96a3d8e402d11",
+  "en": "This looks bad! Heading back!"
+ },
+ "EX-08DC30": {
+  "sha": "88c4d13fbee52304c3e4ef76a267802ee7ce8799f422cb6469b77af62b728c60",
+  "en": "I'm hit! Withdrawing!"
+ },
+ "EX-08DC50": {
+  "sha": "f6425c978a761444f10cb0df2fc4ff9d16998d3efdaf272504e7bac01f420a63",
+  "en": "Damn it! They got me!"
+ },
+ "EX-08DC6C": {
+  "sha": "e1a7b4ce946374e5c5a32c09e55b03fca2ef1910db9f5c88cc3d6b7166d3a21d",
+  "en": "Blast! How did I let that happen?"
+ },
+ "EX-08DC90": {
+  "sha": "4df0a8eaef0f2563fc0d0def88386d4fe5a338d6e64c1dd6bb00dd74e8b84869",
+  "en": "Aww, they got me!"
+ },
+ "EX-08DCAC": {
+  "sha": "47870af5610aa793035b4d16dced1e94aa107f8ebef25410a2c34f95c11c1105",
+  "en": "I'm done! Take it from here!"
+ },
+ "EX-08DCCC": {
+  "sha": "2bd6125c8d604775909236b01b99ba58e6c1ea968a11eaa973649c57faff85da",
+  "en": "Pulling out. See you back there!"
+ },
+ "EX-08DCE4": {
+  "sha": "f188eb469e38060c81b5a3e57de417db7199d5a7603bb978101ea739852c1788",
+  "en": "That's all I've got!"
+ },
+ "EX-08DD00": {
+  "sha": "6a719bc29fe70b1c1c8de540fe77f5cdc6b48c00d05c23da98101ab5a24b6ac4",
+  "en": "No way! They got me{9874}"
+ },
+ "EX-08DD20": {
+  "sha": "6032baaa3e60824e8219a54706f234fec243db2aa5dea2bc01a77a9ffb18d07b",
+  "en": "Waaah! I tried so hard!"
+ },
+ "EX-08DD3C": {
+  "sha": "7a2ebbe1f2a1c8688c91675285c6287e4a5f26aef12a7f1b11bd2e54aac63984",
+  "en": "Why am I always the fall guy?"
+ },
+ "EX-08DD50": {
+  "sha": "72b6af25210f359c602a6e6b0dfa83838cb60dc0b192e329f58d25685c0c8c58",
+  "en": "Oh, no! Eject!"
+ },
+ "EX-08DD6C": {
+  "sha": "e103c4fab0d79ba0419b4ed3715d9c07ea3856ed63715f92428d1c62540c5666",
+  "en": "None"
+ },
+ "EX-080574": {
+  "sha": "0ebb59da0ccaa5fe11a50907daca4b979e86cdabdb8c5278661bb35d4b43ef0a",
+  "en": "Dummy"
+ },
+ "EX-080584": {
+  "sha": "d9bb0c09a0bede318322b7b2d73a998023a3d7a6bdf72d1751bb4f354cce2d14",
+  "en": "Nadesico-B"
+ },
+ "EX-0805A4": {
+  "sha": "9628afad2d9e288d1076a737e7c16bf701d8f6d47c1f46a98fd213eb1e235c1a",
+  "en": "Nadesico-C"
+ },
+ "EX-0805C4": {
+  "sha": "727a631211e45b40b1edf454d5f2fe100b8856a4bc015a38a000acda598b5c4d",
+  "en": "Destroyer"
+ },
+ "EX-0805D8": {
+  "sha": "fe586af2beb23131e62051a1992ffc4f95e823f156ea9e966558c094cde25597",
+  "en": "Liatris"
+ },
+ "EX-0805EC": {
+  "sha": "986ebc3d37c793b52646a03fa858dc11ab3c2ceb98c3fb7d7d1faa8930a3d7bb",
+  "en": "Destroyer Alt"
+ },
+ "EX-08060C": {
+  "sha": "f16577534e165c1f43fa686fb2d5528e56dfde7c149ad47f0acbb0bc31a242a3",
+  "en": "Liatris Alt"
+ },
+ "EX-080630": {
+  "sha": "50a5a611de7ab2f55663f00bb1fb4bbbb25961a3dbec0595533df1978931f142",
+  "en": "Katonbo"
+ },
+ "EX-080644": {
+  "sha": "98177237adb7b30bc4a6a7c6abfc87bc5e1b76c0e676e77c471a5073a0074c61",
+  "en": "Yanma"
+ },
+ "EX-080654": {
+  "sha": "91608cf7121446a03c4f856b75f4fbc5f03f9ee35054f69ce52d96ff5dd3dcae",
+  "en": "Yumemizuki"
+ },
+ "EX-08066C": {
+  "sha": "bb8b9243cdfd6e8a16adc13a2e41e71d100d2aa84fd6abf7bd4f8abb85df78dd",
+  "en": "Yumemizuki BB"
+ },
+ "EX-080690": {
+  "sha": "a7b534387cfc2634b4c9ec6962bf4dce6e056ef87fdd5aacc439bce0140b3ba3",
+  "en": "Quad Gun BB"
+ },
+ "EX-0806B0": {
+  "sha": "ddb9b0e20dc37a1391a0d49a58b60bbf124a712d9cde109e2cb6803d0ae3f9c8",
+  "en": "Jovian DD"
+ },
+ "EX-0806C8": {
+  "sha": "5b847cbf697a3781be347192b65ea644ddc9d7bb523e16ffb92c67d6f402df86",
+  "en": "Kannazuki"
+ },
+ "EX-0806E0": {
+  "sha": "5206be6605cb596a5ef7f14b415370dbd9e10368536b0a742cc3ba25005e7f51",
+  "en": "Batta"
+ },
+ "EX-0806F0": {
+  "sha": "73262e90ac17bbc2b2fe3c8da50211469302b97d0b3d5b0c17f6f26850e33071",
+  "en": "New Batta"
+ },
+ "EX-080708": {
+  "sha": "deb500bdd6463a94e4009433898e9e85869f274aa8941b40c26d2f7cf74efccc",
+  "en": "Devil Aesti"
+ },
+ "EX-080728": {
+  "sha": "24a621d7b81884235d2c2c411d3b1ecc2f1bdb8738a66bb331e815e290793fbe",
+  "en": "Joro"
+ },
+ "EX-080738": {
+  "sha": "c310df8f2a27aa60c147e5cd333ac214e021fc33f1624da257997953d44c9cf4",
+  "en": "Giant Joro"
+ },
+ "EX-080750": {
+  "sha": "a225efb842f76aa82a7cb5af6fd4cb0e8d240ae375ace3aee2e703da9b8d31a5",
+  "en": "Okera"
+ },
+ "EX-080760": {
+  "sha": "0fcb6801989922248b6171051ca2be3b7fc7592e475c32862c015ca0258d9cfe",
+  "en": "Yatenko"
+ },
+ "EX-080774": {
+  "sha": "b8c631b4af05505b3b1785a458d21bb6d015547feee988c24e88c420070660f8",
+  "en": "Rokuren"
+ },
+ "EX-080784": {
+  "sha": "2aab0909012a9bfdc2dd85f0cb958e1a77ea2b6796d22a0058872167be6930e8",
+  "en": "Sekishiki"
+ },
+ "EX-080794": {
+  "sha": "0d6b476b2b1e4f48406ad10e74edef6b1b6ed5d6d2316659a28aeeb565688d70",
+  "en": "Tetsujin"
+ },
+ "EX-0807A8": {
+  "sha": "2e01fd84dbfaa20951652a2cdc1eb717930d69bc4fda20973dd057d1dfc6ca27",
+  "en": "Majin"
+ },
+ "EX-0807B8": {
+  "sha": "002aaed4ba1abbff6c549361b4817389800335583ed45a3ceb9dbbac16b37920",
+  "en": "Denjin"
+ },
+ "EX-0807CC": {
+  "sha": "4b2b243c95c7ce4e9b83e3b89d265d3a69f25c455a81dd8c09bf652310d35e93",
+  "en": "Joro & Batta"
+ },
+ "EX-0807E8": {
+  "sha": "85e2614660bcaa5bcb7026cd08bd1f590593677b4392fe1eeda9784ee262704f",
+  "en": "Joro & Batta+"
+ },
+ "EX-08080C": {
+  "sha": "1d411193d173d03ca1a949c2b7d74d1d3d28f81d2313d3fe2717508f5f09a1da",
+  "en": "Ground Frame"
+ },
+ "EX-08088C": {
+  "sha": "e0c8bf781801795557656646563d979ded632bb6b38e885c7078246f63589d64",
+  "en": "Air Frame"
+ },
+ "EX-08090C": {
+  "sha": "c7203880fb90b79a97e461011545e41ade591f9b878562d1d2be08ce02bc6b87",
+  "en": "Arty Frame"
+ },
+ "EX-08099C": {
+  "sha": "9173e3120f9d2a65b6d54940adfdd0a6465a12c4019d13eed088f303da29299a",
+  "en": "Heavy Frame"
+ },
+ "EX-080A2C": {
+  "sha": "4739d74e51a90924ae0056dd727f830e2e3d9e1696a7f052aea3fb3492321f19",
+  "en": "Super Aesti"
+ },
+ "EX-080AAC": {
+  "sha": "c7ea8db45c49d0a6c70c55853b7fa949672964248d65dc562e60dc551eefbba7",
+  "en": "Stock Aesti"
+ },
+ "EX-080AD4": {
+  "sha": "29a3e5721afbaf8e782ac94386308bb950effb33ce04d97ac39185e136838a09",
+  "en": "Custom Aesti"
+ },
+ "EX-080B88": {
+  "sha": "4a720dbbd391cf1d06a4328517e55f813a53d30a4e6d8d6c1940f9577f6cf624",
+  "en": "Missile Sat"
+ },
+ "EX-080BA0": {
+  "sha": "fe340c83ce7eb295f40f0224bcb156a8710c3e51a0e4c4d86229b09bdf99284f",
+  "en": "Crimson BB"
+ },
+ "EX-080BB4": {
+  "sha": "29e345baf1175ad69bbfe41790696ea35867c4c238fc5e988d4ff46f986af630",
+  "en": "Bit"
+ },
+ "EX-080BBC": {
+  "sha": "93015b3ca2f1be25df3a94fb27072b74cc7a0ad7f6b295d2ecdb51827f220945",
+  "en": "Pillar"
+ },
+ "EX-080BC8": {
+  "sha": "860ee1f5c4efc521001688f2d989c01f3b5d844fa700cf18477eb92cbc181279",
+  "en": "Rock"
+ },
+ "EX-080BCC": {
+  "sha": "d1484da298c3fee8acd720f17cb32d232f9bb9f7f474319645a6302b1d068495",
+  "en": "Cliff"
+ },
+ "EX-080BD0": {
+  "sha": "25d2c2892dac28cbb6d7515cefd930f8ccb47b10be5fe8a8523493bba761a654",
+  "en": "Tulip"
+ },
+ "EX-080BE8": {
+  "sha": "4555206486ab666dbb3bf39d69644d5e700cec2faef84545ec36c6a2e997eb71",
+  "en": "Meteor"
+ },
+ "EX-080BF8": {
+  "sha": "9798e89c85152488739ca00bb1c6a3224414f76deeb3c19b0add7c58fd1961cd",
+  "en": "Debris"
+ },
+ "EX-080C00": {
+  "sha": "86a58f6efd2445a9d35165a9667e71ab168e2963d98d1004bfa2691c7366279b",
+  "en": "Container"
+ },
+ "EX-080C0C": {
+  "sha": "69541c75f49e14e6ed74ca5860a3f66b43bf25f6eb9b9d1b016d97d8f05379b3",
+  "en": "Red Pillar"
+ },
+ "EX-080C18": {
+  "sha": "89840492c5e086c2c4c2a3d00647a981a43124ecde2e197f2ed606fc9a9fc4e3",
+  "en": "Ice Pillar"
+ },
+ "EX-08E184": {
+  "sha": "e59bea32f1b366937fee72ed270768e029e058911e048768b35ac82bdada1aa5",
+  "en": "Turret Frame"
+ },
+ "EX-08E2AC": {
+  "sha": "bc75570f9d50a987acf8482ec7aec731a107610b6afe77d65c0bf7e4d0daeb67",
+  "en": "Super Aesti"
+ },
+ "EX-08E3D8": {
+  "sha": "d1ddd41f9912075e5869200966e98e6bb4b55b74c39595faadbb3673c9fe5db4",
+  "en": "Sternkugel"
+ },
+ "EX-08E4E8": {
+  "sha": "2254a6730afe5508f795e9456d73e7a09aa32003cc2f5a3028ce5185699652f3",
+  "en": "Hyper Meteor"
+ },
+ "EX-08E520": {
+  "sha": "84486dcf6cbe3922ec54d11fa75a2236b8f8404587b74c42c2e18bb96364110c",
+  "en": "Door"
+ },
+ "EX-08E698": {
+  "sha": "93d8862bf79ad7cdcb95c77780ad6813d735a6488ed9ff751398160dc857efc7",
+  "en": "Mechs offline"
+ },
+ "EX-08DF38": {
+  "sha": "0fcb6801989922248b6171051ca2be3b7fc7592e475c32862c015ca0258d9cfe",
+  "en": "Yatenko"
+ },
+ "EX-08DF4C": {
+  "sha": "b8c631b4af05505b3b1785a458d21bb6d015547feee988c24e88c420070660f8",
+  "en": "Rokuren"
+ },
+ "EX-08DF5C": {
+  "sha": "2aab0909012a9bfdc2dd85f0cb958e1a77ea2b6796d22a0058872167be6930e8",
+  "en": "Sekishiki"
+ },
+ "EX-08DF6C": {
+  "sha": "0d6b476b2b1e4f48406ad10e74edef6b1b6ed5d6d2316659a28aeeb565688d70",
+  "en": "Tetsujin"
+ },
+ "EX-08DF80": {
+  "sha": "2e01fd84dbfaa20951652a2cdc1eb717930d69bc4fda20973dd057d1dfc6ca27",
+  "en": "Majin"
+ },
+ "EX-08DF90": {
+  "sha": "002aaed4ba1abbff6c549361b4817389800335583ed45a3ceb9dbbac16b37920",
+  "en": "Denjin"
+ },
+ "EX-08DFA4": {
+  "sha": "4b2b243c95c7ce4e9b83e3b89d265d3a69f25c455a81dd8c09bf652310d35e93",
+  "en": "Joro & Batta"
+ },
+ "EX-08DFC0": {
+  "sha": "85e2614660bcaa5bcb7026cd08bd1f590593677b4392fe1eeda9784ee262704f",
+  "en": "Joro & Batta+"
+ },
+ "EX-08DFF4": {
+  "sha": "1d411193d173d03ca1a949c2b7d74d1d3d28f81d2313d3fe2717508f5f09a1da",
+  "en": "Ground Frame"
+ },
+ "EX-08E074": {
+  "sha": "e0c8bf781801795557656646563d979ded632bb6b38e885c7078246f63589d64",
+  "en": "Air Frame"
+ },
+ "EX-08E0F4": {
+  "sha": "c7203880fb90b79a97e461011545e41ade591f9b878562d1d2be08ce02bc6b87",
+  "en": "Arty Frame"
+ },
+ "EX-08E220": {
+  "sha": "9173e3120f9d2a65b6d54940adfdd0a6465a12c4019d13eed088f303da29299a",
+  "en": "Heavy Frame"
+ },
+ "EX-08E340": {
+  "sha": "29a3e5721afbaf8e782ac94386308bb950effb33ce04d97ac39185e136838a09",
+  "en": "Custom Aesti"
+ },
+ "EX-08E450": {
+  "sha": "c7ea8db45c49d0a6c70c55853b7fa949672964248d65dc562e60dc551eefbba7",
+  "en": "Stock Aesti"
+ },
+ "EX-08E470": {
+  "sha": "fe340c83ce7eb295f40f0224bcb156a8710c3e51a0e4c4d86229b09bdf99284f",
+  "en": "Crimson BB"
+ },
+ "EX-08E510": {
+  "sha": "9798e89c85152488739ca00bb1c6a3224414f76deeb3c19b0add7c58fd1961cd",
+  "en": "Debris"
+ },
+ "EX-08E52C": {
+  "sha": "86a58f6efd2445a9d35165a9667e71ab168e2963d98d1004bfa2691c7366279b",
+  "en": "Container"
+ },
+ "EX-08E540": {
+  "sha": "4a720dbbd391cf1d06a4328517e55f813a53d30a4e6d8d6c1940f9577f6cf624",
+  "en": "Missile Sat"
+ },
+ "EX-08E564": {
+  "sha": "29e345baf1175ad69bbfe41790696ea35867c4c238fc5e988d4ff46f986af630",
+  "en": "Bit"
+ },
+ "EX-09269C": {
+  "sha": "24db4debdadfd220362136d47ffe6950bb6e0c3eea33ebcb7de20a0ebb99044b",
+  "en": "Captain's name"
+ },
+ "EX-092748": {
+  "sha": "383fb7fc0d3a04f786c0a71072f5cdb27ca7a9f11e52ec7d71d4396f520cf7f0",
+  "en": "Restart"
+ },
+ "EX-092754": {
+  "sha": "e927dc83fa58dc74c1a122aad428bbe3b963c265c8521f8049ab78f1c6a872d2",
+  "en": "Quit"
+ },
+ "EX-092784": {
+  "sha": "18a8f6e00e4d5017b1082bb2ae292f5983030e4283f5ab080b807248794e7601",
+  "en": "Yanma attack"
+ },
+ "EX-092794": {
+  "sha": "66a698a33bee4aff854e1193019cf1a0078497bdcd0dd6a72190014643de2c1c",
+  "en": "Start?"
+ },
+ "EX-0927B4": {
+  "sha": "e341f6f24317ce6ab75282165d2c29b68da94723df4e40159c90f7246e8a6ba5",
+  "en": "Camera test"
+ },
+ "EX-0927C4": {
+  "sha": "d0759ec181d9888fa4a3ef0a0caf8ef73b5b218294c071475df7902f8deae0c3",
+  "en": "Gravity Blast fired."
+ },
+ "EX-0927E8": {
+  "sha": "40ffbc740b218754f0418da39d6d282c363e6a56371259c6f00dc791e08da211",
+  "en": "Moved."
+ },
+ "EX-0927F8": {
+  "sha": "f48ddd9064afc724245cd19334aaefd2907403331f554c8b014cd011e0d37538",
+  "en": "Enemy reinforcements arrived."
+ },
+ "EX-09280C": {
+  "sha": "0619c5e0c93fc592997bf0040bba0b42130cce4433679ccf35dfc00dc004ba6a",
+  "en": "Start demo"
+ },
+ "EX-092818": {
+  "sha": "22347f8d3d47f7baf43b28bddc4a9744de2676c503a31bed56f3000c9c187568",
+  "en": "Ram failed"
+ },
+ "EX-092828": {
+  "sha": "09de9bf6798bad889971d5a4f9fbcef027c7f296fc1547d588a4a9297da4e125",
+  "en": "Explosion"
+ },
+ "EX-092830": {
+  "sha": "5c90e286c1ffe8ca0b4f7725507cd7b14b7ce7bc0501629ca2208e81a779356f",
+  "en": "Raise field"
+ },
+ "EX-092840": {
+  "sha": "cd31e1a014840f590196aac75646f80305216fea8996fa8712967023724785f4",
+  "en": "Lower field"
+ },
+ "EX-08F0A4": {
+  "sha": "bc74c2aba1d209d630b0f91825bdc3f54a4ba8fc8544589d7c350f311abbf4ef",
+  "en": "An external Aestivalis battery."
+ },
+ "EX-08F0C8": {
+  "sha": "d1262b989e39532ae7d2a585d9ed44cbf50f84b1cd5ed9de3501f7aeaac91458",
+  "en": "When your battery runs dry,"
+ },
+ "EX-08F0F0": {
+  "sha": "bf0551f815c8381dec2d81d22454ed81a1cbd836a6f4e8aca6b766f808c9ff15",
+  "en": "it recharges once."
+ },
+ "EX-08F108": {
+  "sha": "6e1dd9c45abb41ca83a7e4423aef66ea19c0e696483e794d67cd0bacc791dfdf",
+  "en": "Reduces power consumption."
+ },
+ "EX-08F12C": {
+  "sha": "322528268c64d31cd52676eee0b66be1767d00e107fae626cab918be074f6f5f",
+  "en": "Your battery lasts twice"
+ },
+ "EX-08F150": {
+  "sha": "7008ed5e0498ac7a970892f63193db3e61cccd903c91ea29306033135b0361d4",
+  "en": "as long as usual."
+ },
+ "EX-08F16C": {
+  "sha": "74bd0f3ec9d1b2adc5fbc438963b7b2c53b3ba41d19cdc6f57ace156eb748bf4",
+  "en": "Field Lancer energy pack."
+ },
+ "EX-08F194": {
+  "sha": "c96f435779e7b399d07b97762198e652653337852386fcfd75a8d1a703d30b3d",
+  "en": "Prevents power loss for 5 hits."
+ },
+ "EX-08F1B8": {
+  "sha": "786ed6b1b6338b5fdb98750312964c01b228faa4f48f1ef4e655ec5dca3eab73",
+  "en": "Refills aboard the Nadesico."
+ },
+ "EX-08F1E0": {
+  "sha": "8db22c8fb54508dbce2514d1342929dbcb87d203925bbc86bfc2623e0caec363",
+  "en": "Full-body restraints limit"
+ },
+ "EX-08F200": {
+  "sha": "4390ff523a1a757b529552a010ff2e5c3e743eff3f13244d5a279f45d88dfaf0",
+  "en": "movement. For training...?"
+ },
+ "EX-08F228": {
+  "sha": "90344d1300178fb537472927c09132ec06901931975e98ae34a664c53f02138f",
+  "en": "Hit/Evade -20. Double EXP."
+ },
+ "EX-08F250": {
+  "sha": "4a87bf06865a60e65c7cd193aa663ea62e66888a5eed10a0f5e03ed551fe584e",
+  "en": "Aestivalis snow gear."
+ },
+ "EX-08F26C": {
+  "sha": "a3c5748102e689225a8e73fa4a0b24986613d7d13b64932ec73a82430174ab1c",
+  "en": "Even in extreme cold,"
+ },
+ "EX-08F290": {
+  "sha": "162f4c8a586f8b9958eb4aa0d351435a72e9d4a68afe2672846a2482a8d159b2",
+  "en": "performance stays normal."
+ },
+ "EX-08F2B0": {
+  "sha": "b39fce43007899b8c779225115454cf4a6898ca5eca6f33f7d00c0b2cc5e850c",
+  "en": "Aestivalis desert gear."
+ },
+ "EX-08F2CC": {
+  "sha": "7fbe0bbbc864bbacd596a239caa77883e0b32d95539f532822fb01c5f55b1afd",
+  "en": "Even in desert heat,"
+ },
+ "EX-08F2F0": {
+  "sha": "0b78a16b2cba0a12e1d868a352db563cc8274f4094c25eb46ad7ee3eceb1d9ee",
+  "en": "Ride solar winds in space."
+ },
+ "EX-08F310": {
+  "sha": "fae7606f7be56979bfd3bc75e7967dfd743a92db3bcef208b87417a1784b2c3e",
+  "en": "Move -6. Until you attack,"
+ },
+ "EX-08F338": {
+  "sha": "fb948f0a330cd37000cdc185083cd75ed67c6b243130ad92fab145250a15c0df",
+  "en": "no drain beyond wave range."
+ },
+ "EX-08F360": {
+  "sha": "08e30ed0f5d649a64832e89774873152c0b0bb77500d34533ccd542c0eca14c8",
+  "en": "A Tulip Crystal fragment."
+ },
+ "EX-08F380": {
+  "sha": "e5cfd0ac2b84cdb30a8343cbb9491c7abadaa2bc1696e9c0dff5d59edf36dce8",
+  "en": "Field activation +10%."
+ },
+ "EX-08F3A4": {
+  "sha": "4fc04972295772fa94dd79729e9ca6dcd4715681ce48b2472b9613efc41888b8",
+  "en": "Lowers all defenses."
+ },
+ "EX-08F3C8": {
+  "sha": "989b5245e9f433950a21289682793165bce3657b968b1d5f2b955a15d9ba5151",
+  "en": "Known as CC in the anime."
+ },
+ "EX-08F3E4": {
+  "sha": "383cfa054c66357e20e0431a6c5876e4e32b7a41e73d103911910a59a0fced3f",
+  "en": "Field activation +20%."
+ },
+ "EX-08F408": {
+  "sha": "fe859b9a50235b5efc0485fd5589b007c97c357f246936b67db4e85d7850055f",
+  "en": "A plush toy of the anime"
+ },
+ "EX-08F42C": {
+  "sha": "7f221a45e442d07608f571e8514baca2e13b33b655886248180e7c0ccf925536",
+  "en": "robot Gekiganger. A prize!"
+ },
+ "EX-08F448": {
+  "sha": "41d2c28309621311d21cab6d2a76e70119d88c9fab9c60124d4cfb33070ad7fa",
+  "en": "Specials cost less IFS."
+ },
+ "EX-08F46C": {
+  "sha": "5165cb720e720548db327d0a815d9a883df4ca80a7eee47664a88b8c2972d92a",
+  "en": "A die-cast Gekiganger toy."
+ },
+ "EX-08F494": {
+  "sha": "c1a0aeadac81eaf317110e73d3c254922e2899e94bec576fa50c27f71cecd92d",
+  "en": "Saves even more IFS on"
+ },
+ "EX-08F4C0": {
+  "sha": "db558f79e5d1ca798ac0d2c25e55e607538235b439f49712653b988b976672c9",
+  "en": "specials than the plush toy."
+ },
+ "EX-08F4E4": {
+  "sha": "0c96757dd0e7c179e329c92b194534d19bc59169ca7cd07d399f0deb86ddc4ff",
+  "en": "Boosts evasion against"
+ },
+ "EX-08F500": {
+  "sha": "d0ab92e67bfaf78ee342604f17de6bb967f0ad6ddf13c8a1b5ae176d204d0e16",
+  "en": "projectiles such as missiles."
+ },
+ "EX-08F524": {
+  "sha": "c15c252c91f14293f91a177ab48ba1d94dae0bd1ee75406cd765d78c8f03d9f9",
+  "en": "Boosts evasion against"
+ },
+ "EX-08F540": {
+  "sha": "b301afad1bc25bdb72c41df3fc27fdbfaf23b87dfd893a1cd3e57a09ae5539e8",
+  "en": "beams such as lasers."
+ },
+ "EX-08F564": {
+  "sha": "abd7c642f24c54cabb9221ca3e5c35221a72e23012dd9242e305cd38fa4646cd",
+  "en": "Helps dodge melee attacks."
+ },
+ "EX-08F58C": {
+  "sha": "61f40a8c45771f69918574405b251de647190817e2115997a11858e2ef73dbfb",
+  "en": "Boosts impact evasion."
+ },
+ "EX-08F5B0": {
+  "sha": "1593da77be255988a784efb017890af20a15ce5eff63930e9cefdf3e195a75e1",
+  "en": "Auto-tracking predicts"
+ },
+ "EX-08F5D8": {
+  "sha": "dc676a629d1ada13607d4881fe75e65abb474baebb3daa6d6f8854c418f3a900",
+  "en": "enemy movements."
+ },
+ "EX-08F5F0": {
+  "sha": "41d91f90878a1128f11e37aad44bd311f55a4e46976a35cd35a1bda8ff7edc1c",
+  "en": "Raises ranged accuracy."
+ },
+ "EX-08F610": {
+  "sha": "191a9e2027573e56764e1dec361f0727f18f328245a7db6bebcd360fa15e946f",
+  "en": "Faster IFS transmission"
+ },
+ "EX-08F634": {
+  "sha": "2e537b677eb5d86093e6c52210a1c4f03fadae6a86d34fd33dc50d472f8e3917",
+  "en": "speeds up melee responses."
+ },
+ "EX-08F648": {
+  "sha": "94d8941858801cd4ba0fecd10e2a707e7ac2b8402fe43e4a4c0beecfa230a0b1",
+  "en": "Raises melee accuracy."
+ },
+ "EX-08F668": {
+  "sha": "171974ea0804332600cd2990bcff96df7e4c22c82fff88c3622d6bd5eb7aefd0",
+  "en": "Stronger armor plating."
+ },
+ "EX-08F68C": {
+  "sha": "fbea3f1995336c0f5009c9fed90ba85479961fe376e79c9ba355f5952043df60",
+  "en": "Projectile defense +5."
+ },
+ "EX-08F6AC": {
+  "sha": "3611317e75230c16922ccdf3fa64391fd8ceb6476dba3200cdd951ce25ad3db7",
+  "en": "Mobility -10. Move -3."
+ },
+ "EX-08F6CC": {
+  "sha": "0569e593db0b546a0da8136a672ff96bd475b698c79d724c1e6122517d3ca2e0",
+  "en": "A compact field generator."
+ },
+ "EX-08F6E8": {
+  "sha": "4023625d21fcae8fb474ac4943304faf8b4d5692c41d4471252fbae9199ba18c",
+  "en": "Beam defense +5."
+ },
+ "EX-08F708": {
+  "sha": "ebca72ec754926ce2ce0358c33b38896e8457e6a0bbee4f08b98c9f742477745",
+  "en": "Impact defense +5."
+ },
+ "EX-08F730": {
+  "sha": "429ddecf4222df862a6904d43700489847d2e452176b709aa95bb8dbc865729d",
+  "en": "Mobility -10. Move -3."
+ },
+ "EX-08F758": {
+  "sha": "773b1fc0e7b1d4219daa323f56531fe6918acc97e7ffc6ae995e448debac41d1",
+  "en": "A stronger generator"
+ },
+ "EX-08F784": {
+  "sha": "a5057a363dfa65d7280edbf9ab6f89116b97ac277d6ee0e98ef02057e2609655",
+  "en": "replaces armor. Shot DEF -5."
+ },
+ "EX-08F7B0": {
+  "sha": "88998f48f48e37bd3c12b311e95d023be0d70d6c6d27ef36950745ae4e9c8c12",
+  "en": "Mobility +10. Move +3."
+ },
+ "EX-08F7D8": {
+  "sha": "4b3fc3ae7424470aeceeff9e9181d2b792eb4c3d72a9d96a1763f082e5d868ca",
+  "en": "A mysterious relic."
+ },
+ "EX-08F7E8": {
+  "sha": "4b7d26837ab2c0150efcdc17cc54e0219abae7046c1e379b97ebea443046f4e7",
+  "en": "On leveling up with it,"
+ },
+ "EX-08F80C": {
+  "sha": "9d0a0eec46f718391298abd995a53948a01f6a5a2655f8a315ba297f2a70dc43",
+  "en": "only stats rise, not level."
+ },
+ "EX-08F834": {
+  "sha": "d862ed779b87546846a2a19671822a580a34c6a3acd5cd8de584b0f2aa9aace2",
+  "en": "A type of Tulip Crystal."
+ },
+ "EX-08F854": {
+  "sha": "2e67307dc9a03babb395e4093a58d91a731e7207e3776ebc0097c12674e5dbdf",
+  "en": "gain 1 extra Courage point."
+ },
+ "EX-08F870": {
+  "sha": "0720e512deb26de65deb52d3d22d07515c1526bf1a134eccd781a63bd1a306cb",
+  "en": "gain 1 extra Aim point."
+ },
+ "EX-08F88C": {
+  "sha": "3cffd4db996aebe3515e437723b10d8907ccc2a33445ad1654297fc6828d5a0c",
+  "en": "gain 1 extra Reflex point."
+ },
+ "EX-08F8A8": {
+  "sha": "8a75f3b27d2964d6e632fc3a1153ab303cc6a927d712ee00422305f218147fa5",
+  "en": "Breaks through the enemy's"
+ },
+ "EX-08F8D4": {
+  "sha": "b54459572422ffca64ce74e88fc21775f3936ea42c41d9761992893342e8f6cf",
+  "en": "Distortion Field. Each strike"
+ },
+ "EX-08F900": {
+  "sha": "bc9842d1c6507ecc77ff4629fbf2d1b18c3012d8e46b4df66ef7f9da64d8234a",
+  "en": "drains energy and lowers power."
+ },
+ "EX-08F92C": {
+  "sha": "79fbadf30b0473b944bc871e0641128d4e44217d900631755d0add82430d5937",
+  "en": "Standard weapon. Decent power."
+ },
+ "EX-08F940": {
+  "sha": "812ec8e9b7dc734014a0e4d8093162d8e3b525574f49ffd7f96429ff57fa71c8",
+  "en": "Fields have little effect."
+ },
+ "EX-08F96C": {
+  "sha": "200308c3ebf5d3a38d083ccd2eb05bc2d3df150d66834c95e03578f116061fd8",
+  "en": "Each burst counts as two hits."
+ },
+ "EX-08F98C": {
+  "sha": "58565a4a810b653100eee7fab9e2a1cf1e76af37ce57a9695ee49143892f1b7c",
+  "en": "Long range. Fits most frames."
+ },
+ "EX-08F9B4": {
+  "sha": "9f1bc8fcd31039f4bf9340371d2e32bc799725d3fe9d9aeaebe8a8d2ddf4ab5e",
+  "en": "Fires once with a good balance"
+ },
+ "EX-08F9D8": {
+  "sha": "69ef1912ef9cb158b28dc8cb22086320e3f175d616d583385b2a557b24307a66",
+  "en": "of power and accuracy."
+ },
+ "EX-08F9F0": {
+  "sha": "432a47c787d07d3f8531664dad897fe1ccbe7f1a0eed076cee7094e2ea46113f",
+  "en": "Custom and Super models only."
+ },
+ "EX-08FA10": {
+  "sha": "f7572c33204e9c8caea85bf1fa98a578ed6a28f3a425e617707e463f0f4e4e7f",
+  "en": "Long range. Strong but erratic."
+ },
+ "EX-08FA30": {
+  "sha": "cf39692b44fa6eed95e087af864cbc222e9c1b54f6590cd9c8b88026eed31eb8",
+  "en": "High critical rate."
+ },
+ "EX-08FA48": {
+  "sha": "eebb95292b57182715c051a68ac943135401b02667aadb3805e8c716613a6cc9",
+  "en": "Exceptional range."
+ },
+ "EX-08FA64": {
+  "sha": "1f01f7bbe91be5f2ab4b8dc15a71f314cf1696022c937e232d20c58814ba2dbb",
+  "en": "Two powerful attacks."
+ },
+ "EX-08FA80": {
+  "sha": "1fc2bed64204d326c077e58eb87a81fda753068ac920dc26afe01319ffaf342e",
+  "en": "Sternkugel only."
+ },
+ "EX-08FAA8": {
+  "sha": "e1569e9a9a945abaa5c1dc002785854b0c2585491d1bfc69c20913f4ad52102b",
+  "en": "Artillery Frame only."
+ },
+ "EX-08FAC0": {
+  "sha": "5f1c184e11279e4e579c8d5e70c3a1e79f15d2017987ea0fe583f301ee087032",
+  "en": "High power and fair accuracy."
+ },
+ "EX-08FAE8": {
+  "sha": "9f0f726419ad04dfb6b0307f54fd975fb8df6ddff73b17f1584a99dc460f9190",
+  "en": "Solid rounds resist field effects."
+ },
+ "EX-08FB10": {
+  "sha": "8cbdef0a53deb4fd1ef3cf2008f7d5bd58b80044a6381eafd6069cca6e09f2ba",
+  "en": "Small knife stored in the leg."
+ },
+ "EX-08FB28": {
+  "sha": "16bb139499d180ed0dc46503aeafe9e6257f34c2dffd0412632d3de2d65f7591",
+  "en": "High accuracy and critical rate."
+ },
+ "EX-08FB50": {
+  "sha": "585b2d1e09be52fad9d2ce1c7afbf63b7e6448043a93a7d470279aade70eaf80",
+  "en": "Limited striking power."
+ },
+ "EX-08FB6C": {
+  "sha": "738fb35066c02051cebd5102c4895bd2384a40dad50790e1ce51c2fb78d36e64",
+  "en": "Sticky bomb stored in the leg."
+ },
+ "EX-08FB84": {
+  "sha": "9f92b6f224e1314b2c8f8b651e53e059947a4744404a68a57bfcaeeb738f8dab",
+  "en": "Can be thrown after moving."
+ },
+ "EX-08FBA4": {
+  "sha": "0ff6188fb8f37e8a7eb0d90349e9a603ab9152918ad149b15f7ff191f7de4938",
+  "en": "Low accuracy and power."
+ },
+ "EX-08FBB8": {
+  "sha": "2f237de90296928f4392afa57845a79feef5384d9cf0bcbe812af5c0b57ef12e",
+  "en": "Folding shoulder cannon."
+ },
+ "EX-08FBDC": {
+  "sha": "763b3fb01e1316ca294043489eff19dd4c8cc4d39a158853b859c6a9e6013ed0",
+  "en": "Two powerful long-range shots."
+ },
+ "EX-08FC00": {
+  "sha": "be7e76270d7c2117dcb9cea21e49fc3ec5b280dbe55fa82ad1b1dee5b8b119dd",
+  "en": "Poor accuracy."
+ },
+ "EX-08FC14": {
+  "sha": "802abe9eadf284cacb358d632634b2fe73ba098ae0cb35e1ff54ac85e971fda6",
+  "en": "Arm-mounted rocket launcher."
+ },
+ "EX-08FC34": {
+  "sha": "334e2ab80b3f09a052e1563b894b1b0ce84f9b84684fb678b6a6fccb6ef70447",
+  "en": "Three shots with decent power"
+ },
+ "EX-08FC54": {
+  "sha": "938c35dcba1304d3d51fd523eec958dacac4812fa5990cb21dceb1773c1e344c",
+  "en": "but fairly short range."
+ },
+ "EX-08FC64": {
+  "sha": "06045ff21f4b8ebeaf49f95a998d07ccd1ea9ef2794892122c8aae7a309f48e9",
+  "en": "Shoulder-mounted grenades."
+ },
+ "EX-08FC80": {
+  "sha": "b055ed3c0481350a363fb8b71dec6cb5be21694f7df80d20bf0c3da95acfdd02",
+  "en": "High accuracy and power."
+ },
+ "EX-08FC9C": {
+  "sha": "fc5b3fd18ebd97d4d14e0fec787da24910638b7bce16eddb639ee22685c434cd",
+  "en": "Limited range."
+ },
+ "EX-08FCB0": {
+  "sha": "d12a61cb7272b5598184a3716ddddbc1b63ede951ec5d1af848aac4508762ad9",
+  "en": "A punch from a mech."
+ },
+ "EX-08FCC8": {
+  "sha": "f814b5d7e1751cf0755c9fdf77c10b9537ff115ceeb0573cc33e231591624eea",
+  "en": "Decent power."
+ },
+ "EX-08FCDC": {
+  "sha": "f47568274fdff013b5968ef87390c8c85ef4641c04ceffe294bc2fded4df2785",
+  "en": "Close combat only."
+ },
+ "EX-08FCF8": {
+  "sha": "3b9a967c3ff8b2da51fb520b45917a4ac6ea1ce625f6c836903ea3582606b831",
+  "en": "Excellent accuracy."
+ },
+ "EX-08FD0C": {
+  "sha": "bb18667d27fe05e2be2e58e4dc9c878a55f3e9a24f3fa8cc93e6dd231e19444b",
+  "en": "Launches a fist at the enemy."
+ },
+ "EX-08FD28": {
+  "sha": "3e98b72d890dc90ed3296d8513899b16a8897ddea49b471396a529f579eb1c86",
+  "en": "Can fire at range after moving."
+ },
+ "EX-08FD44": {
+  "sha": "451d89dd3ec67fda5daf4cdad7a3520cfcf09bffe487074fba3328a793344fe8",
+  "en": "Somewhat inaccurate."
+ },
+ "EX-08FD60": {
+  "sha": "9c136f719367f54b6a15592e6bee6276334013fb749ac69bcff8856d2fcc1b98",
+  "en": "Fires two shoulder missiles."
+ },
+ "EX-08FD80": {
+  "sha": "f34140df9498e54e5fac9c0fb1f18c58839f5e7209d32727801c8a0a22d9d0f7",
+  "en": "Like most missiles, these are"
+ },
+ "EX-08FDA8": {
+  "sha": "badf94de0f7a096b0062191132ea7c5ab0464891ec025e95718dd78702e18e2b",
+  "en": "barely affected by fields."
+ },
+ "EX-08FDD0": {
+  "sha": "e1ec36c714aefba313b62c8ea79b4d668085ff6ba0996b49d953437c7b553fe5",
+  "en": "High aim, power and crit rate."
+ },
+ "EX-08FDF4": {
+  "sha": "b6403b4db45c71f12e03c4fd34a56996bc0dbb24add36e36b98361582da8dbe6",
+  "en": "Can fire after moving."
+ },
+ "EX-08FE14": {
+  "sha": "c84f3cee2c400cfd8642c0503d5d27a95f118641d5a09654e8dae05dfe47386f",
+  "en": "Four attacks, two per side."
+ },
+ "EX-08FE34": {
+  "sha": "5a65524d42ccf084686ed71781cdac47ea16de45089cdcb1be7643065f75f6ce",
+  "en": "Large pods on both shoulders."
+ },
+ "EX-08FE58": {
+  "sha": "a3d4207cbcaf675f8a78816f71298b7ec10c57ea7e72a097406f20be8c404605",
+  "en": "Four weak missile attacks."
+ },
+ "EX-08FE78": {
+  "sha": "1d80dd31da59107930dea2337c33aa6049a970798121196fee0a0d74a9b6c13d",
+  "en": "Poor against heavy armor."
+ },
+ "EX-08FE94": {
+  "sha": "4035b9f542980f9b5726c8755ec2ca54f26f39389d40b9839914a66251ec96c6",
+  "en": "Looks like fire, but a heat ray"
+ },
+ "EX-08FEA8": {
+  "sha": "c1892b6324816236814c2f3535a88234ff775eb8a6c8faf410c9be53d79de8d7",
+  "en": "actually melts the target."
+ },
+ "EX-08FECC": {
+  "sha": "9f2cc8d5dfb19f548163ec1057d06ea446daf8ec31ec1c400e2160d735c7cd6e",
+  "en": "Low power. Negates fields."
+ },
+ "EX-08FEF4": {
+  "sha": "2490012284f4c6c0fe97811cfeded4b8962670382819d0957127f3d1cb57f310",
+  "en": "Super Aestivalis only."
+ },
+ "EX-08FF14": {
+  "sha": "35731b1c221e758720087b7bb26717f79cb73b39eecf2d1301305f85e056cbc8",
+  "en": "Two shots with good range."
+ },
+ "EX-08FF38": {
+  "sha": "77708e39b9c8d52c37d5076a84b2412e88b4b05640b1a4a05f4c33d72646b940",
+  "en": "Beware of low accuracy."
+ },
+ "EX-0901EC": {
+  "sha": "ef67531c3fad06e6a37c9b36d89db593f9f0e7683dba10720f5750a1dc3c3eca",
+  "en": "Standard shot."
+ },
+ "EX-090208": {
+  "sha": "7c53b4189ab348bc361e7c63b6823647c617209b3f5e785a32d5d7e1530ae332",
+  "en": "Balanced and inexpensive."
+ },
+ "EX-090230": {
+  "sha": "2df3c9e53a4571a6e891461a23d07f6ac1f8f1cb760b95e6053eb956de59593c",
+  "en": "Prioritizes accuracy."
+ },
+ "EX-090244": {
+  "sha": "e247bef0ecf43ac34b4ed51f4e483be94216eb4ce7a140d740521ee03f6afb52",
+  "en": "High critical rate, low power."
+ },
+ "EX-090268": {
+  "sha": "503261cd92416d24c9966d2a3c0a2125a88d4e8808167d153fe0a5cbd6866cc9",
+  "en": "Counterattacks only."
+ },
+ "EX-090278": {
+  "sha": "6afb2928e4a69e0974341b85aa795f4d55432d365b490b6baf28de5cdd14e7c4",
+  "en": "Shoots down incoming missiles."
+ },
+ "EX-090298": {
+  "sha": "dd48332353cb1c3ccf7a1b64cd5bc191fc580cedd01731dfee3b539f79049721",
+  "en": "Improves with level. Mid cost."
+ },
+ "EX-0902C0": {
+  "sha": "c12d86c7312e90a3ef07d5fd7130bfc885cfc99cfcab6834dbcf36c3358f050a",
+  "en": "Targets enemy armor"
+ },
+ "EX-0902D8": {
+  "sha": "917a7d97486436e5eee5e33efc01254842836548b8df687abe34233524c6d1fa",
+  "en": "to inflict Armor Damage."
+ },
+ "EX-0902F8": {
+  "sha": "b43cc82fe8ebe49e44179fe3aa6d8c664068914fd8fddd716ff9d095276fadd4",
+  "en": "No effect on mechs."
+ },
+ "EX-090318": {
+  "sha": "dcfc1c85ee91b0eea339f0f1c50bd76435a42cc76850122df3860d55262f0782",
+  "en": "Targets the enemy's engines"
+ },
+ "EX-090334": {
+  "sha": "e8a41e247454ca59884b7ba1564c072f56dd473f46e844d4978a0d1736166566",
+  "en": "to inflict Booster Damage."
+ },
+ "EX-09035C": {
+  "sha": "c0ae077dc86711f86a40f4cf14d8610d06047d9096a75e77a6ce483c6c1aaa61",
+  "en": "A bridge hit sinks a ship."
+ },
+ "EX-090384": {
+  "sha": "e0df502172fda973fa6e6a63527c7b5f9ef485056b411e8e8a078117efed1961",
+  "en": "Accuracy is generally low."
+ },
+ "EX-0903A4": {
+  "sha": "7cf9f5bcbaae1583dc992cfe4e5b64cbe3361e24e8b75820bcc099d6225f891b",
+  "en": "No special effect on mechs."
+ },
+ "EX-0903C0": {
+  "sha": "42d7412460db480e983d3673d249b0789ca0bb6718d89e924bb6543196183611",
+  "en": "Focuses missiles on one target."
+ },
+ "EX-0903E4": {
+  "sha": "fe4399986c1e021223e6aef93ae8628c77524e2ec0aaa1b2f6166ddae87a6681",
+  "en": "High power and critical rate."
+ },
+ "EX-090408": {
+  "sha": "2c91fbcb9c7b1ab9a1aa943d0529a016a1c45249a0cc6c40eabea3794030c315",
+  "en": "Costly due to salvo size."
+ },
+ "EX-090430": {
+  "sha": "0b3255e503d4801997b11a434c981854f38f546c1b5a3cb862b8ea0164e1fca1",
+  "en": "Wide-area missile spread."
+ },
+ "EX-090458": {
+  "sha": "87fdb11917549a9eccd4785dbe295640c2ab5e3d83269416edc5f3eeb5180669",
+  "en": "Weak and inaccurate per target."
+ },
+ "EX-09047C": {
+  "sha": "087e49d84f57607d96f98d6bff3098c706b47d8f1c558a9818e914501f1f9796",
+  "en": "Low critical rate and high cost."
+ },
+ "EX-0904A4": {
+  "sha": "d8e34c15a406dfa62248b0206a770631c5d3336fe44f39a6f82d60c56dd6fe34",
+  "en": "Wide blast radius on impact."
+ },
+ "EX-0904C8": {
+  "sha": "76ffd95d9a0d56741e801fd0762a88e132029d75d0fac201d09e5107b5a22370",
+  "en": "Low accuracy, decent power."
+ },
+ "EX-0904E8": {
+  "sha": "0f5d28e59b7d47a5ff0469392f99f126aa3b38b4f79512ef10102f682813c567",
+  "en": "Very expensive to fire."
+ },
+ "EX-090504": {
+  "sha": "2a54b9fcb7e4bc5b107ff8b10b3f2d79884907be9b3d49e20e67145aa89198b6",
+  "en": "Fires all missile tubes at once."
+ },
+ "EX-09052C": {
+  "sha": "c23c7d750adae88ffb525807f9c5ec916133e15849a7607c577d30dc77782900",
+  "en": "Heavy damage over a wide area."
+ },
+ "EX-090550": {
+  "sha": "c18625a0e2500c2dcf084f823a93d5467a69066b3e92bc02f78ac1fbc1f00186",
+  "en": "Extremely costly. Use sparingly."
+ },
+ "EX-08FF58": {
+  "sha": "96ad9ca8e17abf553523c1f0205dc29d8a6bdeeaec8101907cc9c7365b8cd1c6",
+  "en": "Wrap your mech in a"
+ },
+ "EX-08FF7C": {
+  "sha": "3ab7e9d757c5ce3cd076817c6794f88ab195083304cdac9fd9ca0520a879168f",
+  "en": "Distortion Field and ram."
+ },
+ "EX-08FF9C": {
+  "sha": "52013e1ed0775a2d73440eeabc320991c2b5e6786f14371a4f15794636efea6f",
+  "en": "Save IFS to stay effective."
+ },
+ "EX-08FFC4": {
+  "sha": "3cc02903fac4f77f066b9eb8c5008b47c5d5dcdcc5a425e0dedc5d86dd3da4e8",
+  "en": "A Gekiganger-style rocket"
+ },
+ "EX-08FFF0": {
+  "sha": "0f0ef2c0c83cdbfa2f95fc4bb4567595905e2ea48f4923eed370aef1629c75ec",
+  "en": "punch with extreme range."
+ },
+ "EX-090008": {
+  "sha": "74c4a294fcb5b947b44e6abc63e8bb87fe180aaf2955a1b3b96c4f630209a15d",
+  "en": "Fire at range after moving."
+ },
+ "EX-090024": {
+  "sha": "d0aca37e0a7ccfe6d5235f408f234580c4a57feb19a2ccac2413cb23081edb1b",
+  "en": "Focus a Distortion Field on"
+ },
+ "EX-09004C": {
+  "sha": "7022e9767f1d7b3439876e01590b2698adecf1f67ff64e8438a93ff8803a294e",
+  "en": "the blade to pierce fields."
+ },
+ "EX-090074": {
+  "sha": "939c9c6751694f74cd30cd3dc46931f131d690f9f3a3f2584dc73183318f50df",
+  "en": "Powerful. Use sparingly."
+ },
+ "EX-090094": {
+  "sha": "1885e4bcb552eac430812d60525e283a18282cf6dd106628e19439f67110b563",
+  "en": "The weapon itself"
+ },
+ "EX-0900B4": {
+  "sha": "ffac7e58298267d0f93c615234ddb2f097cec080b3af6fed76a00e2e6eb55279",
+  "en": "negates Distortion Fields."
+ },
+ "EX-0900DC": {
+  "sha": "a5ff174246c983f3d8a83a49120ad720c0233543afd6c9adece483c23e42e7d5",
+  "en": "Huge power at high IFS cost."
+ },
+ "EX-090100": {
+  "sha": "e20b8ab50a47d638fe211404a6e67fe4fa48ef3be8b4e9ad772c298ea7b16914",
+  "en": "Field Lancer secret move."
+ },
+ "EX-090120": {
+  "sha": "8d01796e183e617282553f018a65d775712a3bc987ce0eaa00b43ad297a0255e",
+  "en": "Unmatched power, but drains"
+ },
+ "EX-09014C": {
+  "sha": "9ba59e320a140665569cd924c6e271bc6860c279a60d74315ceaaeb96fd6fe2d",
+  "en": "too much IFS to fight well."
+ },
+ "EX-090174": {
+  "sha": "009f15e7e8320e8eed3b83e44c9ce51a144e258ab1d2c0676e459489c26569db",
+  "en": "Fire all Artillery Frame ammo"
+ },
+ "EX-09019C": {
+  "sha": "0458b69d9f01e73900f617ac29ee20708206221a7ab78b367a0469da1f493377",
+  "en": "at once for massive damage."
+ },
+ "EX-0901C4": {
+  "sha": "bdd2f4140130469df796e140c640643413ff5a5d6f518b6f910c5238dfc44eda",
+  "en": "Most guns stay dry until docked."
+ },
+ "EX-090574": {
+  "sha": "bc2af005e66174c22c73b21ccbf381e0c4489ff423951289bf699cee6abdf493",
+  "en": "A lethal shot, nearly useless"
+ },
+ "EX-090598": {
+  "sha": "8bef3b64b47e14079693341d0731cf4ff2eae28f4304782b60792cfb5558833a",
+  "en": "against Distortion Fields."
+ },
+ "EX-0905C0": {
+  "sha": "949f8d8ca3fd3efa77e6e99485acc2290ff213015c0074ed385abbb4deaa569f",
+  "en": "Higher levels pierce fields."
+ },
+ "EX-0905E8": {
+  "sha": "8d0e3f59fae995f185679b9d61d1ef7c501583eb414f22c1acd52cc5c98473ff",
+  "en": "A one-person control system"
+ },
+ "EX-090610": {
+  "sha": "b348cfeda8c19919ee1692b73bbf4b156ad0eec6b953d4f11157feb127be3280",
+  "en": "runs this new Space Force ship."
+ },
+ "EX-090628": {
+  "sha": "82749628d874f265c515ff1bb61961b9ddebba036ec83ef6b8553dbc597a79e3",
+  "en": "Uses Gravity Blast."
+ },
+ "EX-090648": {
+  "sha": "663aceb23af8ec80914727c7e7c4ae727b116d7aa35245304bfabe0f6beaceae",
+  "en": "Built in secret by Nergal."
+ },
+ "EX-09066C": {
+  "sha": "fbe29b150b8703868e22cd9fd6e5bb93a48aa775c9a62b96ad864e2655e8b1e3",
+  "en": "Can seize enemy fleet controls."
+ },
+ "EX-090690": {
+  "sha": "c09867689276930e7bd0b4d314cd30fe4afa5b978b69b6336ed16df4be9802e4",
+  "en": "Outclasses the B in every way."
+ },
+ "EX-0906B4": {
+  "sha": "76d74f6d2a7c94d18d1bd24d136d15bd5a79cc8bbca011e34c16a9b5c8f340e9",
+  "en": "Both forces use this destroyer."
+ },
+ "EX-0906DC": {
+  "sha": "8e91e2fe5f1593a5dc35df942c4f44332409e3e00b23cf9cc3b2b03087c0f462",
+  "en": "Nicknamed the Fountain Pen."
+ },
+ "EX-090704": {
+  "sha": "ebe4da27cb5da79da19819437ef3d24d896efa17b2a1191949c59bff15eacf8d",
+  "en": "Small, yet packs a Gravity Blast."
+ },
+ "EX-09072C": {
+  "sha": "87e9988cc77252f9b85f18af8c21a3f234c880df7d5b5bdb7b0f32aecbdf6194",
+  "en": "Named for the flagship Liatris."
+ },
+ "EX-090754": {
+  "sha": "9fd2c31cbba5aaf9b9bca92fb888340c25b8bb2417dc8336359552263716da35",
+  "en": "This Space Force design now"
+ },
+ "EX-090778": {
+  "sha": "508ce90f85897dbe4d7b0770c9b80905eef7211c35b3fc3f9722c5477b13d8f5",
+  "en": "anchors the Joint Forces too."
+ },
+ "EX-09079C": {
+  "sha": "b1ca8c8fb8355fc77b40a1f3e23ca47510524a9db672340a16b89cffe4f5d231",
+  "en": "Jovian DD. Weak to projectiles."
+ },
+ "EX-0907C4": {
+  "sha": "9f95229402aaf3726b3d274633ca10d58887e13993a335bdc2504db4d8e10704",
+  "en": "Strong forward lasers struggle"
+ },
+ "EX-0907EC": {
+  "sha": "355b7018bdbcab14d4d946f5976d90b8369cd7cdc49d06ded5ba5d2d7eefacfc",
+  "en": "against fields."
+ },
+ "EX-09080C": {
+  "sha": "0ec92d717fdcda87724efff7948da7782c6215e7187472272ac4a4a3be1d82d9",
+  "en": "DD with midsize Gravity Blast."
+ },
+ "EX-090830": {
+  "sha": "d179f984a660c551eec8ad81a79af32cd4adac927376c187ea45415dde91e4ec",
+  "en": "Many weapons. Poor mobility,"
+ },
+ "EX-090854": {
+  "sha": "086848f02d5e2ff2aeb3ddf1742db2cab9fb6183e7259d238b021aa46bbb22f1",
+  "en": "beam and impact defense."
+ },
+ "EX-09087C": {
+  "sha": "1758bcf8e12de9788fc5fcdf296cfca4202465932625dc576b40a9f2496a9616",
+  "en": "A mini Tulip lets mechs launch"
+ },
+ "EX-0908A4": {
+  "sha": "d6b23d9738dec468d1780de3f7f1edb183b5f4e650efc225deef33663f0d9dcf",
+  "en": "surprise Boson Jump attacks."
+ },
+ "EX-0908C8": {
+  "sha": "afb59a89e896cae945a7e0fca859008894000c0917e8a0f91a3699eeea68ff0a",
+  "en": "No clear weakness. Heals HP."
+ },
+ "EX-0908EC": {
+  "sha": "67c33af2107502f64517b2227c8ae217007454c7a1ff96f21615ebae4d9f5572",
+  "en": "A top mass-produced warship."
+ },
+ "EX-090914": {
+  "sha": "3211340d4c29d48b4ae41b9c555bce9db0e9951f363d1f85dda70da1606f9e60",
+  "en": "High HP and impact DEF make"
+ },
+ "EX-090938": {
+  "sha": "a1b553207ff09fc5692ade35c8589b1aff05f21fbe8b371370312e6b769f94c7",
+  "en": "melee risky. Weak to beams."
+ },
+ "EX-090960": {
+  "sha": "02b8e7bdcce2bf9bf9d32e51b7266910b7efc8101b581a8b64910868f778731c",
+  "en": "Four huge tube hangars often"
+ },
+ "EX-09098C": {
+  "sha": "96ddcbe1a2c773885e8737e8caeb9e84464d54a25ebf6cb5f76c3b333df93b74",
+  "en": "hold a large mech force."
+ },
+ "EX-0909B4": {
+  "sha": "afe62005e97bbc06c5400b102bed0621739120175ebe4ed29fb69c7b21d6806f",
+  "en": "Low beam and impact defense."
+ },
+ "EX-0909D8": {
+  "sha": "9b991f027e270d8f2c5ec6fce3d41bd9a6ce22f4ad8f9613d94907191a1d438f",
+  "en": "Agile and quick to strike."
+ },
+ "EX-0909FC": {
+  "sha": "0b414b4615f108cb602bb5bb5098cdc3d9880e9b637a70684853290200a4db90",
+  "en": "Thin armor. Hit repeatedly."
+ },
+ "EX-090A24": {
+  "sha": "c2cf5010bfe0a287427bcacc0e9482aca225c93ed076046ea5a1755578c2ea9f",
+  "en": "Rail cannon only fires forward."
+ },
+ "EX-090A4C": {
+  "sha": "7f46f1d81ed61a1a538d10a7bd210f5e903b5827535d6573b8d7159c04758e4d",
+  "en": "Gravity Blast, mechs and a"
+ },
+ "EX-090A78": {
+  "sha": "e348f6e4edf69d6ff9939062f19853db99554e7ca0f946165b81ce5e64b2b47f",
+  "en": "field-piercing Boson Cannon."
+ },
+ "EX-090AA0": {
+  "sha": "6369f860f5a864666b6eded6ccfb3a649e3ae4f41042b09058748fea9097eb49",
+  "en": "Early Jovian mainstay."
+ },
+ "EX-090AB8": {
+  "sha": "c1082747aac3e53a47104666e5afb4881a55513d0344298a0fc40ff94a07e5b6",
+  "en": "Named for its distinctive shape."
+ },
+ "EX-090ADC": {
+  "sha": "5071573cfff6a027b1782e99b8413d59edf60a8c458061a1bf69a23d3de3d0a0",
+  "en": "A Batta with a generator"
+ },
+ "EX-090B00": {
+  "sha": "aa2ed467e164f562f7d46c662ee9c24ff67f162649217934f5123220e7274e80",
+  "en": "that raises a Distortion Field."
+ },
+ "EX-090B28": {
+  "sha": "a323e6839231dc54c4dcce96c1dd0dd288ff86778c1f836cca6bea70c63ee92a",
+  "en": "Beware its high beam defense."
+ },
+ "EX-090B44": {
+  "sha": "a76f63ddf7b4443695b2a8c877badeefc9e19520488eb3b59e79ae4a04773748",
+  "en": "A Batta-infested Aestivalis."
+ },
+ "EX-090B68": {
+  "sha": "3cde6272337e6919085c3dabd90eb2c837b1dd2f0bfbd47f75515c0952db3d07",
+  "en": "Improved across the board."
+ },
+ "EX-090B84": {
+  "sha": "a52aeba98d18a8f7fbaa884b25893d7ee93b0d12f75eff54c972fe189abf7a1e",
+  "en": "Watch out for high evasion."
+ },
+ "EX-090B9C": {
+  "sha": "d91e6fc656a1f1f4e188ac33400297dadae5b66617f2112cd578d3d7243912a6",
+  "en": "Early Jovian ground mech."
+ },
+ "EX-090BBC": {
+  "sha": "a4771a9767d44e24ef0b6b82645723c5544ad7d3582910429846e2de4a6452bf",
+  "en": "Fragile but hard to hit."
+ },
+ "EX-090BDC": {
+  "sha": "76e03fd82d9865941d06efc31371f0fbd6cd8d6eb3be3ef657108636e2bcd627",
+  "en": "Melee only. Shoot from afar."
+ },
+ "EX-090C04": {
+  "sha": "c736b27e15e4ed699b64ec63ba8758cd3e326383ce937db1cfaac9bd1d755ac6",
+  "en": "A giant Joro. Less agile,"
+ },
+ "EX-090C18": {
+  "sha": "81b132659458f265e5412ceafa996b098fb37f3ff7ac8c712744404071e24036",
+  "en": "with far more armor and HP."
+ },
+ "EX-090C40": {
+  "sha": "e44318365eb3a0b61ca921c3831a58a2bffa3c5b1b5c16f9c94d611c24267ea8",
+  "en": "Also carries missiles."
+ },
+ "EX-090C64": {
+  "sha": "1a3a352f0d5ebc1d70d3071005bc121efa9ca76e633be551ee72de010fa4719e",
+  "en": "Gave Ryoko trouble on TV."
+ },
+ "EX-090C90": {
+  "sha": "3e305853155fec7da41ef9f86da2122e52d784a1cd41f451624e39d8d0c6e3ba",
+  "en": "Agile for its size and a hard"
+ },
+ "EX-090CB4": {
+  "sha": "0b371bfb61a75865097697fcd6724444196156d204d244b73fd7b0c9fae9b2ce",
+  "en": "hitter among insect mechs."
+ },
+ "EX-090CDC": {
+  "sha": "d2bcf93d533c49f607f9418999d054d55e2b7e9fc6e947a915c0737b30f2db4d",
+  "en": "Hokushin's mech in the film."
+ },
+ "EX-090D08": {
+  "sha": "7720b7be8a883cab2fb1e3a3b5427d799ad8010fc936198dd946a7534a08fc6b",
+  "en": "Agile, with many generators"
+ },
+ "EX-090D30": {
+  "sha": "eeeb2d39d335dbc82bb73e8156aa1d4715b8fd0702beaa29461b710b43406967",
+  "en": "for frequent field activation."
+ },
+ "EX-090D58": {
+  "sha": "fac78fcf8fb2d70a7fa113b8b93c4888c8a030efddabd5ae5a5a7747211e86d8",
+  "en": "Legless mech of the Six."
+ },
+ "EX-090D74": {
+  "sha": "3ef5b94c0fd35ebdbec78733860076302fcdc32e3cc390f8b9392ea4e27a787e",
+  "en": "Puppet Dance raises evasion."
+ },
+ "EX-090DA0": {
+  "sha": "1ef62b8e8a09d60007e125eee87437207750cea4908e3ce54428d5297ad5d608",
+  "en": "Tough foe. Low beam defense."
+ },
+ "EX-090DC8": {
+  "sha": "ef8e937a2c0980319a269a7d8c56d8cf3f12aa98e149306f56eef955444db02f",
+  "en": "Martian Successors' standard"
+ },
+ "EX-090DF0": {
+  "sha": "5e25fbfea21e37bcadd7f7e305aca5e2882b9d25f327823446a7f815807ecfb6",
+  "en": "general-purpose Yatenko model."
+ },
+ "EX-090E14": {
+  "sha": "891eafe2a8744efb2456c619c98c7ef96d3eae178db07d7b71e76cbb2bc1bb50",
+  "en": "Watch for anti-ship missiles."
+ },
+ "EX-090E3C": {
+  "sha": "9cdebdbcf9080a2c0ae0236330ce911d5479f3bf1338141578d1632252c066e8",
+  "en": "Deflects most projectiles."
+ },
+ "EX-090E68": {
+  "sha": "9085d1ab4b696fb2c4f5ee5c630b6bbb02102f7acc9d7c6bd3edb8a7a823fcf6",
+  "en": "Jin units use Gravity Blast."
+ },
+ "EX-090E90": {
+  "sha": "8f7bd5af83f64c34d53790780a7700b22220d6ad007f2390566a64aa357b5e92",
+  "en": "Bring a Distortion Field."
+ },
+ "EX-090EB8": {
+  "sha": "1924544530e7350f08098cb6bc2b1e884157bc5a23eb5ae08b394bfa2dbd1a27",
+  "en": "Agile even for a Jin. Can use"
+ },
+ "EX-090EE0": {
+  "sha": "acff1b1a435d16bd652f28bffb8d9070c7aebf9684fdb94474da8c2d7e4ff2d9",
+  "en": "Rocket Punch after moving."
+ },
+ "EX-090F08": {
+  "sha": "e52775fb05831d6cd315c70ba4d9505434ce39abbb0da969b426dfb4dcd1de5c",
+  "en": "Shrugs off beam attacks."
+ },
+ "EX-090F30": {
+  "sha": "b6d7e4dc0bffa08c218cff4f8cd213d5e10682d85d99030d36940df435fdfce0",
+  "en": "Largest Jin. High HP. Its Field"
+ },
+ "EX-090F58": {
+  "sha": "8d16be8aecbff64f3f807ed0dd798415c83b4c60f1b3a4dc25bad29e5031d378",
+  "en": "Claw shatters fields. Slow"
+ },
+ "EX-090F84": {
+  "sha": "954b6fd10d9a506e6ceddcc7b57712c9b86f328dfc2207e9a4ccbefb0779adcf",
+  "en": "and vulnerable to beams."
+ },
+ "EX-090FA8": {
+  "sha": "41ced425dc7f510b9f4ea8386c798113f5afe63bb5a4a8d468747ff9be6d4e4a",
+  "en": "A Joro and Batta combined."
+ },
+ "EX-090FC0": {
+  "sha": "45d98a518ab226c119664d598365c9d869d0cc5cbe2048b04cff8520fb7783fc",
+  "en": "Stronger together. Watch for"
+ },
+ "EX-090FE4": {
+  "sha": "ab36d900ffff4c7e271c903b14bf8f49937b1837af341027df775d700e26de3e",
+  "en": "simultaneous machine gun fire."
+ },
+ "EX-09100C": {
+  "sha": "8330519788331ccdc44d35e9303b20f78be6a17b190684916797307f77281f8d",
+  "en": "A Joro paired with a New Batta."
+ },
+ "EX-091030": {
+  "sha": "086d7212e77c30f47ed77b68ac9f56451abdea916dd84e9a796a72f84667c269",
+  "en": "Can raise a Distortion Field."
+ },
+ "EX-091054": {
+  "sha": "efbe72a68ca80d424feaab74a5d550611efc1a5b675a600500aed10004b23184",
+  "en": "Very high beam defense."
+ },
+ "EX-09106C": {
+  "sha": "abd2f51c4d16f3340fcb783a6e6cd3f0420f4958b54d848fc43f8350e26b6503",
+  "en": "Built in secret by Crimson."
+ },
+ "EX-091094": {
+  "sha": "4365936e7d1fb28d613a7999b18ee118f6f14df3f9650d9e41eca1dec4f565f1",
+  "en": "Blends Space Force and Jovian"
+ },
+ "EX-0910B4": {
+  "sha": "013501128701465fee3c2cb6f7237d06db1c0b9a3b646ce087ff26e44097ec4d",
+  "en": "designs. Many powerful guns."
+ },
+ "EX-0910D4": {
+  "sha": "3c2d12213adc1f523c349eb79fdd702614d9d0327063a8403832eab253f30a11",
+  "en": "A Crimson battleship weapon."
+ },
+ "EX-0910F4": {
+  "sha": "3a1ce701bcca61c4dad524ab72c487b5997213dcfb9815997757a5db8be243a8",
+  "en": "Right after launching it, the"
+ },
+ "EX-091118": {
+  "sha": "c26a7f2ff03aacde384ed9b51ed24b06d6c11a76d0d7dcce786830dd6b4adbda",
+  "en": "ship raised its field... Why?"
+ },
+ "EX-091138": {
+  "sha": "e7f27451462351d76377f48f5d889996036028a23d072d7ea33a03de3f539deb",
+  "en": "Sends troops behind enemy"
+ },
+ "EX-091158": {
+  "sha": "66797b42c3cf5dde4bedc18031eab9415c740d431d5294b240aa02faba2ce8b9",
+  "en": "lines. Named for its shape."
+ },
+ "EX-09117C": {
+  "sha": "e5ed87419e9863cd48c060a4388a4ef63bb2b3e4131f6ab95155fbf964930cec",
+  "en": "One Ram combo sinks it."
+ },
+ "EX-0911A0": {
+  "sha": "41b875592e15ba618a2fd4f8fd0b7dc8945265ad74c7f395bf0691f889928880",
+  "en": "A satellite on Earth's defense"
+ },
+ "EX-0911BC": {
+  "sha": "94b0bfd3c6855949288cddce75f2326a028b4e63da4a8d92808378c1b219999f",
+  "en": "line. Fires on invaders."
+ },
+ "EX-0911DC": {
+  "sha": "33132989c2003ac491233505b8f82aca04df2ea2054e9e33a7aafc0d8c7a97a0",
+  "en": "Will it help the Nadesico?"
+ },
+ "EX-091200": {
+  "sha": "81f8a01b686ccd55147765035a2b682c25dd40e5c0acf6340e2861805d879dd2",
+  "en": "Built for ground combat."
+ },
+ "EX-091228": {
+  "sha": "1341bd20c39c36c0896df2d13d26e88ca572043831b37cde8b270051a2c391dc",
+  "en": "Only Ground and Heavy frames"
+ },
+ "EX-09124C": {
+  "sha": "e224a8400fcc1e84189fbd887130104aa25b193f9a2d8fa86706c86891e2abbd",
+  "en": "have long battery life."
+ },
+ "EX-091268": {
+  "sha": "5442ffb8f715fa7b83e407a82fbede2d247672c5c764f5054caeb8c44d46172c",
+  "en": "Aerial Aestivalis. Agile"
+ },
+ "EX-091280": {
+  "sha": "3016db33fb9687033287aae158eb1da15f9b45ec366bbc2023327d7b9252f1cb",
+  "en": "but fragile. Shoulder missiles"
+ },
+ "EX-0912A4": {
+  "sha": "f92a7da51c133c81d594eb60286c614e25bfdb39338d76666f3680fa29213e9c",
+  "en": "miss at close range."
+ },
+ "EX-0912CC": {
+  "sha": "3b1b0866ff3bf37e33903620ddfe0b095af30e3754e04a47e05dc63227afb6c2",
+  "en": "Armored long-range support."
+ },
+ "EX-0912F4": {
+  "sha": "77e40eec1c516db0ec0c7e574c5afe1b79f226e57f5ca7bd793c3aeb858e26db",
+  "en": "Slow, with superb defense and"
+ },
+ "EX-091314": {
+  "sha": "fe99f14a88936217cac4c78e1d19b37e35e77c6f3a4aebe14c94fee7a9dcade7",
+  "en": "a devastating 120 mm cannon."
+ },
+ "EX-091334": {
+  "sha": "df0c02c9daa76069eba69e0e9b8716c110995a411263d4029b4fda3ff7fe0436",
+  "en": "Upgraded Ground Frame. Twin"
+ },
+ "EX-091358": {
+  "sha": "3524595b91a4e276888f05da08504be3b0c4f27fc7114e56f86be339408434c1",
+  "en": "Particle Gun, Wired Fist and a"
+ },
+ "EX-091380": {
+  "sha": "efaa46360f92deb6ae7b6e59ceb7beec6c931eb6f18bbe73e0513a3dd7d58529",
+  "en": "field-bypassing flamethrower."
+ },
+ "EX-0913A8": {
+  "sha": "bb8797ee78747dee0fdbca4fea449b99b27e9beff72ec87ec3fb38e8830d50e2",
+  "en": "Aestivalis successor. Balanced"
+ },
+ "EX-0913C0": {
+  "sha": "c59de9d4961e86b99e442a49b59ea513272b469f56004ac61cdd1efd2a8deb28",
+  "en": "loadout of projectile, beam"
+ },
+ "EX-0913E4": {
+  "sha": "feda194b2ca8cc929b3660f8858d6894718b58c5149fd0a9f33eba03395c6437",
+  "en": "and impact weapons."
+ },
+ "EX-091408": {
+  "sha": "5d6130f1133203e20c2a0b5f460e555f62921a069ce5bd9d84f2553b37f62042",
+  "en": "A custom-built Aestivalis."
+ },
+ "EX-09142C": {
+  "sha": "580cf3a949174553e4e53615bfc84a00b56d929fd5567880f8036139ebe0c20f",
+  "en": "Like the Super, it can use"
+ },
+ "EX-091448": {
+  "sha": "79063b0448be5302ad6d4681420c556e79b3db7999a0a16aac76b2c0a581f730",
+  "en": "the Heavy Rail Cannon."
+ },
+ "EX-091468": {
+  "sha": "718c512fce4463102c9db983e5edc63ecaad6d5e057e8758d9405298040233a0",
+  "en": "A mass-produced Aestivalis"
+ },
+ "EX-091484": {
+  "sha": "e0e48e8b40a2c9e9c5177250a2c93789afa7d816a087430d7190881bee45fc28",
+  "en": "with surprising agility"
+ },
+ "EX-0914A4": {
+  "sha": "2a9a549b08286e5f91f82ad8e31ee9ec5621bcddb7a54c7c98c463145b3581de",
+  "en": "and durability."
+ },
+ "EX-0914F4": {
+  "sha": "6c26e67601c013b47c9584c5cca96ff933ee629f975a5516d592320228d7f7fb",
+  "en": "Bridge"
+ },
+ "EX-091500": {
+  "sha": "c8d7bcce70d3cfdc7c7979e68d058cf0db60faa174e8a4be3da9143836428663",
+  "en": "Proceed?"
+ },
+ "EX-0916C4": {
+  "sha": "a0ed6887e50f3ab47a04043115633c38639b9e9f0749bab5e7b4aaa0d917e668",
+  "en": "Move"
+ },
+ "EX-0916CC": {
+  "sha": "25b6e24222e17ef4df0c98b6764edb1f29ce6ae128ada1193724b71bc228d379",
+  "en": "Mobility"
+ },
+ "EX-0916D4": {
+  "sha": "e39d28c39c72efaa81988b601ca867f8d3b3eaeb7f169dcca852581deb5824a6",
+  "en": "Shot DEF"
+ },
+ "EX-0916E0": {
+  "sha": "e565c60ef0d041b981e3a8e16053d3afb89567e422568dc87126749f78ed4ef9",
+  "en": "Beam DEF"
+ },
+ "EX-0916EC": {
+  "sha": "0ded4c5b5da90c8aadaea0407469551a32cd4952f6fd2cfc244cf5e8e07e2451",
+  "en": "Impact DEF"
+ }
+}

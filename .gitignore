@@ -1,0 +1,14 @@
+work/*
+!work/glossary/
+!work/ui/
+!work/translation/
+work/translation/**/*.json
+!work/translation/**/*.en.json
+incoming/
+__pycache__/
+
+# Local translation inputs, emulator captures and external binaries
+work/translation/**/*.txt
+work/ui/*.png
+tools/*.exe
+docs/social-preview.*

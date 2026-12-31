@@ -1,0 +1,57 @@
+advance 1020
+press START 5
+advance 600
+press START 5
+advance 180
+press START 5
+advance 60
+press A 5
+advance 240
+press START 5
+advance 2440
+press A 5
+advance 480
+press A 5
+advance 120
+press A 5
+advance 160
+shot
+advance 180
+shot
+advance 360
+shot
+press DOWN 5
+advance 20
+press DOWN 5
+advance 20
+press DOWN 5
+advance 20
+press DOWN 5
+advance 20
+press RIGHT 5
+advance 20
+press RIGHT 5
+advance 20
+press A 5
+advance 30
+press A 5
+advance 30
+press A 5
+advance 30
+press A 5
+advance 30
+press A 5
+advance 30
+press A 5
+advance 30
+shot
+read32 0x8c23e8dc
+read32 0x8c23e8f0
+press START 5
+advance 50
+shot
+press LEFT 5
+advance 25
+press A 5
+advance 600
+shot

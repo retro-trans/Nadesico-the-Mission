@@ -1,0 +1,57 @@
+read32 0x8c2813b8
+read32 0x8c019804
+press RIGHT 5
+advance 30
+press RIGHT 5
+advance 30
+press RIGHT 5
+advance 30
+press A 5
+advance 60
+press A 5
+advance 40
+press A 5
+advance 60
+press A 5
+advance 40
+press A 5
+advance 60
+shot
+press DOWN 5
+advance 20
+press A 5
+advance 160
+press DOWN 5
+advance 18
+press RIGHT 5
+advance 18
+press DOWN 5
+advance 18
+press RIGHT 5
+advance 18
+press DOWN 5
+advance 18
+press RIGHT 5
+advance 18
+press DOWN 5
+advance 18
+press DOWN 5
+advance 18
+press DOWN 5
+advance 20
+shot
+press A 5
+advance 450
+shot
+save 3
+advance 340
+shot
+press A 5
+advance 240
+shot
+press A 5
+advance 250
+shot
+press A 5
+advance 240
+shot

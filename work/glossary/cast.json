@@ -1,0 +1,140 @@
+{
+ "references": {
+  "series": "https://en.wikipedia.org/wiki/List_of_Martian_Successor_Nadesico_characters",
+  "film": "https://en.wikipedia.org/wiki/Martian_Successor_Nadesico:_The_Motion_Picture_%E2%80%93_Prince_of_Darkness",
+  "admiral": "https://www.animecharactersdatabase.com/jp/characters.php?id=55421"
+ },
+ "policy": "Use given names or established surnames in English dialogue. Omit routine honorifics, retain ranks and affectionate nicknames. Use Ryoko, Saburota and Koichiro without long vowel marks. Preserve the player's runtime name without assigning gender.",
+ "fields": [
+  "source label",
+  "English name",
+  "pronouns",
+  "nicknames",
+  "role",
+  "voice",
+  "reference",
+  "example"
+ ],
+ "people": [
+  [
+   "ルリ",
+   "Ruri Hoshino",
+   "she/her",
+   "Ruri-Ruri, Electronic Fairy",
+   "lieutenant commander and captain of the Nadesico-B",
+   "precise, dry, quietly encouraging",
+   "film",
+   "005-01B4"
+  ],
+  [
+   "ハーリー",
+   "Hari Makibi",
+   "he/him",
+   "Hari",
+   "ensign, bridge officer",
+   "eager and easily flustered",
+   "film",
+   "005-02B5"
+  ],
+  [
+   "サブロウタ",
+   "Saburota Takasugi",
+   "he/him",
+   "Saburota",
+   "lieutenant, pilot",
+   "teasing, casual, confident",
+   "film",
+   "005-026E"
+  ],
+  [
+   "プロスペクター",
+   "Prospector",
+   "he/him",
+   "Mr. Prospector",
+   "Nergal representative",
+   "courteous with a sharp eye on expenses",
+   "series",
+   "002-12C4"
+  ],
+  [
+   "ウリバタケ",
+   "Seiya Uribatake",
+   "he/him",
+   "Uri-P",
+   "chief of maintenance",
+   "blunt and proud of his work",
+   "series",
+   "005-0867"
+  ],
+  [
+   "リョーコ",
+   "Ryoko Subaru",
+   "she/her",
+   "Ryoko",
+   "Aestivalis pilot",
+   "combative and impatient",
+   "series",
+   "006-024F"
+  ],
+  [
+   "ヒカル",
+   "Hikaru Amano",
+   "she/her",
+   "Hikaru",
+   "Aestivalis pilot and manga artist",
+   "bright and theatrical",
+   "series",
+   "005-19A7"
+  ],
+  [
+   "イズミ",
+   "Izumi Maki",
+   "she/her",
+   "Izumi",
+   "Aestivalis pilot",
+   "deadpan puns and pauses",
+   "series",
+   "005-0783"
+  ],
+  [
+   "ホウメイ",
+   "Howmei",
+   "she/her",
+   "Howmei",
+   "head of the galley",
+   "warm, direct and no-nonsense",
+   "series",
+   "005-1C3C"
+  ],
+  [
+   "ゴート",
+   "Goat Hoary",
+   "he/him",
+   "Goat",
+   "ship security",
+   "measured, plainspoken",
+   "series",
+   "002-28F0"
+  ],
+  [
+   "コウイチロウ",
+   "Koichiro Misumaru",
+   "he/him",
+   "Commander Misumaru",
+   "Space Force commander",
+   "formal mission briefings",
+   "admiral",
+   "007-034A"
+  ],
+  [
+   "イネス",
+   "Inez Fressange",
+   "she/her",
+   "Inez",
+   "scientist, Class A jumper",
+   "precise technical explanations",
+   "series",
+   "026-0536"
+  ]
+ ]
+}

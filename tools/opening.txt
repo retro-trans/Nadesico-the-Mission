@@ -1,0 +1,20 @@
+advance 1020
+press START 5
+advance 600
+press START 5
+advance 180
+press START 5
+advance 60
+press A 5
+advance 240
+press START 5
+advance 2200
+shot
+advance 240
+shot
+press A 5
+advance 480
+shot
+press A 5
+advance 120
+shot

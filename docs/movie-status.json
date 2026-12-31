@@ -1,0 +1,432 @@
+{
+ "/CH01/AN_02.SFD": {
+  "sha256": "26771984895af79ab6fca964c72548fb186551e8a2fc714a81ea780490ba5ece",
+  "frames": 1421,
+  "edited": true,
+  "review": "Speech translated",
+  "cues": [
+   "AN_02-0322",
+   "AN_02-0422",
+   "AN_02-0524",
+   "AN_02-0598",
+   "AN_02-0708",
+   "AN_02-0840",
+   "AN_02-0944",
+   "AN_02-1058"
+  ]
+ },
+ "/CH01/PE01.SFD": {
+  "sha256": "73b10f7f3416b9c4f42b592b58aa859ae8dc6f34924810878f60ff2d116dce59",
+  "frames": 840,
+  "edited": true,
+  "review": "Speech translated",
+  "cues": [
+   "PE01-0010",
+   "PE01-0113",
+   "PE01-0263"
+  ]
+ },
+ "/CH01/PE02.SFD": {
+  "sha256": "023c385ba2313b3d9cc9789120edaf4559fb02e7f87086532c363df4dceb0b18",
+  "frames": 482,
+  "edited": false,
+  "review": "No dialogue identified",
+  "cues": []
+ },
+ "/CH01/PE03.SFD": {
+  "sha256": "db9ab4bacd4707d954c84447b98a12a07a28b2e0a4b7d01c457cb948fe485ddc",
+  "frames": 181,
+  "edited": true,
+  "review": "No dialogue identified",
+  "cues": []
+ },
+ "/CH02/AN_03.SFD": {
+  "sha256": "545afb0202eb9b07f007389d9504ae6ecc1f38628d880d1dd0401fa6f73daa34",
+  "frames": 1851,
+  "edited": true,
+  "review": "Speech translated",
+  "cues": [
+   "AN_03-0263",
+   "AN_03-0431",
+   "AN_03-0502",
+   "AN_03-0628",
+   "AN_03-0704",
+   "AN_03-0868",
+   "AN_03-0917",
+   "AN_03-1047",
+   "AN_03-1199",
+   "AN_03-1310",
+   "AN_03-1381",
+   "AN_03-1484",
+   "AN_03-1558",
+   "AN_03-1641",
+   "AN_03-1732"
+  ]
+ },
+ "/CH02/AN_12.SFD": {
+  "sha256": "03351de96902b8724ef7d725ebb88e35d1d68dec363e0456eee926158ede42a6",
+  "frames": 1979,
+  "edited": true,
+  "review": "Speech translated",
+  "cues": [
+   "AN_12-0029",
+   "AN_12-0286",
+   "AN_12-0632",
+   "AN_12-1160",
+   "AN_12-1776"
+  ]
+ },
+ "/CH02/AN_13.SFD": {
+  "sha256": "49cb1e132a5a61c338bdfbd0664c06dd87d01dd49a95f158418505da853637de",
+  "frames": 960,
+  "edited": true,
+  "review": "No dialogue identified",
+  "cues": []
+ },
+ "/CH02/AN_14.SFD": {
+  "sha256": "07fd0fe1dd1cffce39875dbc841940354fab0cef4280bc906d2f1365553cfc46",
+  "frames": 747,
+  "edited": true,
+  "review": "Speech translated",
+  "cues": [
+   "AN_14-0054",
+   "AN_14-0183",
+   "AN_14-0260",
+   "AN_14-0373",
+   "AN_14-0490",
+   "AN_14-0568"
+  ]
+ },
+ "/CH02/AN_15.SFD": {
+  "sha256": "d25e7c87bc2f4514945269f7ea5242b0e9a7a6cc386e92f80123c5896b905cc5",
+  "frames": 1767,
+  "edited": true,
+  "review": "Speech translated",
+  "cues": [
+   "AN_15-0216",
+   "AN_15-0302",
+   "AN_15-0379",
+   "AN_15-0455",
+   "AN_15-0534",
+   "AN_15-0578",
+   "AN_15-0607",
+   "AN_15-0675",
+   "AN_15-0743",
+   "AN_15-0800",
+   "AN_15-0915",
+   "AN_15-1076",
+   "AN_15-1150",
+   "AN_15-1224",
+   "AN_15-1337",
+   "AN_15-1398",
+   "AN_15-1545",
+   "AN_15-1638"
+  ]
+ },
+ "/CH02/PE04.SFD": {
+  "sha256": "832b187ae4634dc530412d2f22aa089cc7499ff663284d52a8e2be92be8aef77",
+  "frames": 301,
+  "edited": false,
+  "review": "No dialogue identified",
+  "cues": []
+ },
+ "/CH02/PE05.SFD": {
+  "sha256": "f705577f400db2fe6bf9d3c2de172bdd25c946dde1d0d4c69567c137797f3ba4",
+  "frames": 181,
+  "edited": true,
+  "review": "No dialogue identified",
+  "cues": []
+ },
+ "/CH02/PE07.SFD": {
+  "sha256": "406fa4bfe74462697042c16cb25d81a1338b40c777b897b867538188e260661e",
+  "frames": 215,
+  "edited": false,
+  "review": "No dialogue identified",
+  "cues": []
+ },
+ "/CH03/AN_04.SFD": {
+  "sha256": "cd1de2b4fe5fa563d07df9b616df99bc96ef957427e5338dd9e8735c029eb3a9",
+  "frames": 2528,
+  "edited": true,
+  "review": "Speech translated",
+  "cues": [
+   "AN_04-0082",
+   "AN_04-0215",
+   "AN_04-0289",
+   "AN_04-0396",
+   "AN_04-0455",
+   "AN_04-0519",
+   "AN_04-0592",
+   "AN_04-0717",
+   "AN_04-0807",
+   "AN_04-0880",
+   "AN_04-0932",
+   "AN_04-1057",
+   "AN_04-1142",
+   "AN_04-1264",
+   "AN_04-1378",
+   "AN_04-1483",
+   "AN_04-1590",
+   "AN_04-1663",
+   "AN_04-1715",
+   "AN_04-1843",
+   "AN_04-1918",
+   "AN_04-2030",
+   "AN_04-2109",
+   "AN_04-2222",
+   "AN_04-2348"
+  ]
+ },
+ "/CH03/AN_05.SFD": {
+  "sha256": "1eca27bf6e96459e62aa1c0e7192967f73466a767a6911c1e7b532134566557f",
+  "frames": 1562,
+  "edited": true,
+  "review": "Speech translated",
+  "cues": [
+   "AN_05-0122",
+   "AN_05-0416",
+   "AN_05-0632",
+   "AN_05-0720",
+   "AN_05-0812",
+   "AN_05-0854",
+   "AN_05-0980",
+   "AN_05-1036",
+   "AN_05-1092",
+   "AN_05-1180",
+   "AN_05-1262",
+   "AN_05-1363",
+   "AN_05-1410"
+  ]
+ },
+ "/CH03/AN_06.SFD": {
+  "sha256": "0d6c805caa7875280950ddd46700befa106f0818509b1f98276efd2df8c007f1",
+  "frames": 1531,
+  "edited": true,
+  "review": "Speech translated",
+  "cues": [
+   "AN_06-0251",
+   "AN_06-0382",
+   "AN_06-0460",
+   "AN_06-0552",
+   "AN_06-0678",
+   "AN_06-0816",
+   "AN_06-0866",
+   "AN_06-0995",
+   "AN_06-1130",
+   "AN_06-1433"
+  ]
+ },
+ "/CH03/PE08.SFD": {
+  "sha256": "f93fc324746e22a56cbb6caa507ce9054119a80c32c51b023bdf91292362436f",
+  "frames": 181,
+  "edited": false,
+  "review": "No dialogue identified",
+  "cues": []
+ },
+ "/CH04/AN_07.SFD": {
+  "sha256": "68f0b0b0f1c9973ffefc14ba264ccfda70ff02360965e62d17fcc0d67df0ad5f",
+  "frames": 1437,
+  "edited": true,
+  "review": "Speech translated",
+  "cues": [
+   "AN_07-0094",
+   "AN_07-0196",
+   "AN_07-0308",
+   "AN_07-0425",
+   "AN_07-0541",
+   "AN_07-0641",
+   "AN_07-0700",
+   "AN_07-0822",
+   "AN_07-0943",
+   "AN_07-1070",
+   "AN_07-1121",
+   "AN_07-1220"
+  ]
+ },
+ "/CH04/AN_08.SFD": {
+  "sha256": "897441edbe9af16857d36b875f0df84347bccee04a3a9a77c09484799f5ff324",
+  "frames": 772,
+  "edited": true,
+  "review": "Speech translated",
+  "cues": [
+   "AN_08-0137",
+   "AN_08-0186",
+   "AN_08-0295",
+   "AN_08-0432",
+   "AN_08-0500",
+   "AN_08-0566",
+   "AN_08-0596",
+   "AN_08-0650"
+  ]
+ },
+ "/CH04/AN_09.SFD": {
+  "sha256": "385967d9e6a8dd320e50daec84b153381e2e79e5509e33ef5eef0ef420acd104",
+  "frames": 1889,
+  "edited": true,
+  "review": "Speech translated",
+  "cues": [
+   "AN_09-0082",
+   "AN_09-0179",
+   "AN_09-0309",
+   "AN_09-0398",
+   "AN_09-0430",
+   "AN_09-0470",
+   "AN_09-0506",
+   "AN_09-0564",
+   "AN_09-0632",
+   "AN_09-0737",
+   "AN_09-0835",
+   "AN_09-0879",
+   "AN_09-0905",
+   "AN_09-0953",
+   "AN_09-1102",
+   "AN_09-1158",
+   "AN_09-1225",
+   "AN_09-1265",
+   "AN_09-1350",
+   "AN_09-1395"
+  ]
+ },
+ "/CH04/AN_10.SFD": {
+  "sha256": "49acdab0cc7d2597b7da349c7fa889e31032a88e6d593883e83cde256ec70836",
+  "frames": 1206,
+  "edited": true,
+  "review": "Speech translated",
+  "cues": [
+   "AN_10-0254",
+   "AN_10-0375",
+   "AN_10-0481",
+   "AN_10-0523",
+   "AN_10-0660",
+   "AN_10-1102"
+  ]
+ },
+ "/CH04/AN_11A.SFD": {
+  "sha256": "bc6af20226f344b96d86bc8bcf9c171c755402672f83db00dbf4b4a6e1d5441c",
+  "frames": 2037,
+  "edited": true,
+  "review": "Speech translated",
+  "cues": [
+   "AN_11A-0139",
+   "AN_11A-0285",
+   "AN_11A-0438",
+   "AN_11A-0595",
+   "AN_11A-0725",
+   "AN_11A-0858",
+   "AN_11A-1044",
+   "AN_11A-1107",
+   "AN_11A-1158",
+   "AN_11A-1190",
+   "AN_11A-1236",
+   "AN_11A-1317",
+   "AN_11A-1365",
+   "AN_11A-1522",
+   "AN_11A-1663",
+   "AN_11A-1754",
+   "AN_11A-1810",
+   "AN_11A-1890"
+  ]
+ },
+ "/CH04/AN_11B.SFD": {
+  "sha256": "b7fb3e770c58ac688d67bbb9fb1e9a48a23a6b69868b0f81e6e735231623dd61",
+  "frames": 2209,
+  "edited": true,
+  "review": "Speech translated",
+  "cues": [
+   "AN_11B-0070",
+   "AN_11B-0171",
+   "AN_11B-0255",
+   "AN_11B-0360",
+   "AN_11B-0485",
+   "AN_11B-0530",
+   "AN_11B-0661",
+   "AN_11B-0853",
+   "AN_11B-0900",
+   "AN_11B-0969",
+   "AN_11B-1094",
+   "AN_11B-1352",
+   "AN_11B-1468",
+   "AN_11B-1548",
+   "AN_11B-1619",
+   "AN_11B-1838"
+  ]
+ },
+ "/CH04/AN_11C.SFD": {
+  "sha256": "000bc2173d64c6537bc4d559c317b3fd3c511542f165b338a1a73d5a35f1f9fb",
+  "frames": 2132,
+  "edited": true,
+  "review": "Speech translated",
+  "cues": [
+   "AN_11C-0070",
+   "AN_11C-0171",
+   "AN_11C-0255",
+   "AN_11C-0360",
+   "AN_11C-0485",
+   "AN_11C-0530",
+   "AN_11C-0661",
+   "AN_11C-0853",
+   "AN_11C-0900",
+   "AN_11C-0969",
+   "AN_11C-1094",
+   "AN_11C-1342",
+   "AN_11C-1458",
+   "AN_11C-1539",
+   "AN_11C-1664",
+   "AN_11C-1777"
+  ]
+ },
+ "/CH04/AN_16.SFD": {
+  "sha256": "7cb6782232b4e6ea93bef37c5415549ef65ccb8c741a00299b30a247ce1b1665",
+  "frames": 2192,
+  "edited": true,
+  "review": "Speech translated",
+  "cues": [
+   "AN_16-1560",
+   "AN_16-1663",
+   "AN_16-1780",
+   "AN_16-1854"
+  ]
+ },
+ "/CH04/PE09.SFD": {
+  "sha256": "d3677cd824bfe90f7d2d8d707eb21c4104e84b5f01b95e80cce5929f85e0580b",
+  "frames": 210,
+  "edited": false,
+  "review": "No dialogue identified",
+  "cues": []
+ },
+ "/CH04/PE10.SFD": {
+  "sha256": "d3fcb0942060c8d8f9618ba1970f174a2e11d6976f8cd235f5f3d226290b8907",
+  "frames": 270,
+  "edited": false,
+  "review": "No dialogue identified",
+  "cues": []
+ },
+ "/CH04/STUFF.SFD": {
+  "sha256": "aabe8079309a98732e53b287ed7a1da609891414cb754a38237af69aee543d41",
+  "frames": 7350,
+  "edited": true,
+  "review": "Song retained, no spoken dialogue identified",
+  "cues": []
+ },
+ "/ESP.SFD": {
+  "sha256": "b2a6c984a8112648e7e6426f89164869846bf06402cbd56b5b327d413ee2ec65",
+  "frames": 60,
+  "edited": false,
+  "review": "English brand name",
+  "cues": []
+ },
+ "/EYECATCH.SFD": {
+  "sha256": "99baa11ea6a5a460a425c762d7d43f946f74f35cd58eef0250f742a4d6ec7788",
+  "frames": 121,
+  "edited": false,
+  "review": "No dialogue identified",
+  "cues": []
+ },
+ "/OPENING.SFD": {
+  "sha256": "7df5d21d95c36cab4524150941033369e250f36aa01131d597799c4a028da852",
+  "frames": 2703,
+  "edited": true,
+  "review": "Song retained, no spoken dialogue identified",
+  "cues": []
+ }
+}

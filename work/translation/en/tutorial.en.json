@@ -1,0 +1,322 @@
+{
+ "002-0029": {
+  "sha": "a13d00bd4d8df02532439119f38b8298e3f3653170faff82cfe958b4062913d5",
+  "en": "The Nadesico is about to engage{br6}the enemy fleet. Captain, this is{br6}your first real battle... isn't it?"
+ },
+ "002-007E": {
+  "sha": "20cc846f0a041f60a0a09fe2ce5fab83423c45e6832051f56c921fb8fed3a04c",
+  "en": "Yes, it is."
+ },
+ "002-008F": {
+  "sha": "d40a0f07d6e203a6b700817d38ca93344855150313ccf82db5f34cfd06d7848f",
+  "en": "No, I've seen combat before."
+ },
+ "002-00BA": {
+  "sha": "144758cb5bb593000640b1f4f4f5425889c62a38896da37735c75115fd9bed3b",
+  "en": "Then, if I may, I'll explain."
+ },
+ "002-00DD": {
+  "sha": "5c41fe69b638a5dedeafefe76550d698395f86bec4589046e122c096a269e216",
+  "en": "Now, where shall we begin?"
+ },
+ "002-0102": {
+  "sha": "84c2dd6e625b2f35c330a2eaefea9bfea42669203e2dc4f1b672138bdaf289e5",
+  "en": "What shall I explain next?"
+ },
+ "002-0127": {
+  "sha": "0368acd02662e64afbce499b728d751b42b3c8e9aba22feffef9b5886614b4d1",
+  "en": "How turns work"
+ },
+ "002-0136": {
+  "sha": "b3d5c89f1498d6798791fa32ea020635c88be7e8bbc05cda3bacc04c716c52ec",
+  "en": "Action commands"
+ },
+ "002-014B": {
+  "sha": "638f02611bdec7424cc4bce1a7e6b4b81a1f163c2b672c308215bb29e2e0598e",
+  "en": "Filling command gauges"
+ },
+ "002-0166": {
+  "sha": "768e45bf44bd2f32450ed3ac60e58656cf72371730bcb7e634ddb7439cba381c",
+  "en": "Issuing multiple commands"
+ },
+ "002-017B": {
+  "sha": "496a9d8701ab8632f02a86d17d7373dfda5b636411c8791b931188ad43f03922",
+  "en": "End briefing"
+ },
+ "002-0188": {
+  "sha": "f48e19f725e06ca632aff4097a88e9d2a73fe37fd028dcb04af0e2a0ca840c4d",
+  "en": "First, the Nadesico can only act{br6}when it's our turn."
+ },
+ "002-01D8": {
+  "sha": "4229170e48db113b31fa124b13369e2d5f10edaef2534e8415c21dea491dca04",
+  "en": "Even then, Captain, we can't{br6}possibly run a battleship like this{tab27}{br6}without your orders."
+ },
+ "002-026A": {
+  "sha": "9f3b75f92991328c7b39553cac9b92a49b609103928e45e29e27d4adc2e85c09",
+  "en": "The enemy won't move on our turn.{br6}Think your orders through, Captain."
+ },
+ "002-02B8": {
+  "sha": "2b995fad1c434138f529c2ba6b52ae7f7d9d68071aa0d5d593874711a1a908c6",
+  "en": "When you wish to end your turn,{br6}select Wait. The next unit will{br6}then take its turn."
+ },
+ "002-031F": {
+  "sha": "3764420e525e9367e608c395b261d93d635cf6f65150ee61aca0f9d0ba70c071",
+  "en": "Select Action first.{br6}You can then choose a combat{br6}command such as Attack."
+ },
+ "002-0386": {
+  "sha": "55cfdc607eec7e68658c4b531484f4ac86d9873e2b971dd8d6225323d8f03e61",
+  "en": "The six Action commands are{br6}Attack, Special, Evade, Barrier,{br6}Launch and Repair."
+ },
+ "002-03EB": {
+  "sha": "df8f6bbc88fc996f93bb83c3dffe59baa987c0066af58322dba8aea8152e1137",
+  "en": "Each of these six commands{br6}has its own command gauge..."
+ },
+ "002-0435": {
+  "sha": "d0fc7b31324fccd987e777c6bc455e9cf6251c1bdfae66bc9023f6de840790bd",
+  "en": "Each time you issue a command,{br6}you spend at least one level{br6}of its gauge."
+ },
+ "002-048C": {
+  "sha": "c2d85be3e62cdf2eba29095e324151fd5e4a79828071e3322d04c0aeb17c6916",
+  "en": "The number of levels you spend{br6}depends on the command."
+ },
+ "002-04C6": {
+  "sha": "465576a5c5c0bd6809e8bed1c79b0ed6e437080943a84473f0bf39dbd6c19ab7",
+  "en": "The command gauges you draw on{br6}when you select Action fill up{br6}over time, but..."
+ },
+ "002-052F": {
+  "sha": "c91c23e8508e4c6b4d2556976608f5c99b0d4d3187c6b3f50d058ed2ec4010d8",
+  "en": "That time isn't tied directly to{br6}the number of turns we've taken."
+ },
+ "002-056F": {
+  "sha": "7670e6f8529de49ed681029a4e48fc7c84df6c5a606842aba6249dcca988484e",
+  "en": "You see, the more we do in one{br6}turn, the longer we have to wait{br6}for our next one."
+ },
+ "002-05D8": {
+  "sha": "8ee5c5d5789f09cd1f70c7aa6d33bb239c2605639f57bbc93b9bfca936584b76",
+  "en": "At times, you may be better off{br6}doing nothing at all and letting{br6}your command gauges fill up."
+ },
+ "002-062B": {
+  "sha": "24d3ec3f5886e60c33d725a5e94e600e5937e1288767e09077f42ef548e37b66",
+  "en": "When you select a command{br6}such as Move or Attack, the crew{br6}will carry out your orders."
+ },
+ "002-0690": {
+  "sha": "b39b0f2afca151afcf0d656a8fd2ada2d97b09bd4143641cae246b9d9ddc616c",
+  "en": "The Nadesico can carry out several{br6}commands in a single turn, but..."
+ },
+ "002-06D6": {
+  "sha": "c6638b9b8fd8d07dd43a6039a731622601c45684aa552d4889c2876d13709f08",
+  "en": "If you issue too many at once,{br6}you'll have to wait longer than{br6}usual for your next turn."
+ },
+ "002-0749": {
+  "sha": "ca5302c32d7403dd6f271e319590c52c5f4d1f809c4f6ce9b3cd42e48ce6b63c",
+  "en": "I'll explain each command{br6}during the battle."
+ },
+ "002-0783": {
+  "sha": "dfde7e05cd36a2147e13374dbfb28811528a7509d4beb70dcb9aeac484366843",
+  "en": "Do pay close attention, Captain.{br6}You won't want to miss a word."
+ },
+ "002-07BF": {
+  "sha": "defb17ccf4761e4f4f830b13bfcd00002845d2f423c2db7cf924bacdafb5690e",
+  "en": "Shall we end the briefing?"
+ },
+ "002-07E0": {
+  "sha": "3496289fbea03fd731ba0c92b62546185c78d6e42d9055b4460027c5552b148c",
+  "en": "Not yet."
+ },
+ "002-07E9": {
+  "sha": "048d0f27e87676135848dadb3942bda2102f2e107ac996c33ade307cb7395144",
+  "en": "Yes, I'm all set."
+ },
+ "002-07F8": {
+  "sha": "973a8e9120a634c6744751ed9af136a66c623de72c09eccc86d737608e59f0fd",
+  "en": "Do you need a combat briefing...?"
+ },
+ "002-0819": {
+  "sha": "32a28137067d9e680a0b1dd0d3ce978573686ae430cb87936e35b35d6e2fc055",
+  "en": "Yes, just in case."
+ },
+ "002-082C": {
+  "sha": "6edd6ec464e085fe6372f9cea68b7e08444fad9038cb6d07552fd014cfa0e011",
+  "en": "No, I'm fine."
+ },
+ "002-083D": {
+  "sha": "ff8dbd294825a3bcc875d6cbaaae1bbe5970caed01bbf632834d5c434d93398b",
+  "en": "Very well. Here we go!"
+ },
+ "002-084E": {
+  "sha": "f1742cd528b3ac6e8be1da17afd67791c70e3fde3a7e0e22637c721ae964a9b6",
+  "en": "...Nadesico, launch!"
+ },
+ "002-0863": {
+  "sha": "c9ab1b38c6c5efac59d27879d9022f6c92e807cea442e7addd5fb4dbeb307819",
+  "en": "Hmm. How very reassuring!"
+ },
+ "002-0886": {
+  "sha": "d973593837a1e0ddee2020151d1023f518b2a28aa0736d997604b1652638ce45",
+  "en": "We're entering the combat zone."
+ },
+ "002-08A1": {
+  "sha": "c7d7a39cf4b75c840ec2c9626b04b8e0540004039faaeae42ec4d557c6de4492",
+  "en": "Analyzing enemy forces..."
+ },
+ "002-08C5": {
+  "sha": "af9799435c38185a5ae4bd0ed8d488fbbae297f01f54b64dc1689ed5588462cf",
+  "en": "It looks like just one Katonbo."
+ },
+ "002-08EA": {
+  "sha": "6ca689e80ed5660729c8f181493efe7b103e1834c923255110cd652ca69c0dfa",
+  "en": "Against a foe like that, we'll win{br6}easily even in a head-on fight."
+ },
+ "002-093A": {
+  "sha": "f3444672b96b6b957e54b54a31fa094d25cb2deabdd68ef010a9810b16276afe",
+  "en": "By the way, Captain, did you know?"
+ },
+ "002-0959": {
+  "sha": "d38422be710c613ab36e8e0dff5084b050e1748db3f062ad30c097c95ffa37df",
+  "en": "Moving or firing the Gravity Blast{br8}drains the Nadesico's phase{br8}transition engine gauge."
+ },
+ "002-09C8": {
+  "sha": "1c3a4878688fd15aa3f7edb89ef585c30207c7a4378236d5d5f20260c57a7152",
+  "en": "The engine gauge also drops when{br8}we take enemy fire with our{br8}Distortion Field up."
+ },
+ "002-0A3B": {
+  "sha": "f3012810b10efc100ce84e2684081b10111c78ff2d3d51147a09a7a69ed1c8a6",
+  "en": "If the engine gauge drops too low,{br8}you may lose access to Attack,{br8}Special and Barrier."
+ },
+ "002-0AAE": {
+  "sha": "3a5a5e28654721ba3ca71643a527c0a73f9f32bb47fa551673e21bc27093fbe4",
+  "en": "We could lose our ultimate weapon,{br8}the Gravity Blast, our barrier, even{br8}the ability to move. Do be careful!"
+ },
+ "002-0B43": {
+  "sha": "066067df84ddb7fea6e996e73e8b00e2a8e6b124c534209244122bd2c558a603",
+  "en": "For help with any command,{br8}place the cursor over it and{br8}press START at any time."
+ },
+ "002-0BB2": {
+  "sha": "279d9d1387db08721d85c80402173e90e7f48a8e696fbad27a79840e65709e45",
+  "en": "A captain really ought to know{br8}the ship inside and out, after all..."
+ },
+ "002-0C08": {
+  "sha": "fd47413c3fbd9f7e65e5741ef13a3c8ce8524ea88e8cc087922ce611fc7ad67c",
+  "en": "Phase transition engine{br8}charged to 75%!{br8}Gravity Blast ready to fire!"
+ },
+ "002-0C65": {
+  "sha": "1c0050a763b820db664bcd35964e62950b24cffaea6758ebc8d0590efba15d3f",
+  "en": "Nothing hits like the Gravity Blast,{br8}but it drains the engine gauge fast."
+ },
+ "002-0CBD": {
+  "sha": "112f872d9fe918ca041c62f44cceb21437ae1a41ee2746e337789ab0471a30aa",
+  "en": "You can only fire the Gravity Blast{tab27}{br8}before you move, so do choose{tab27}{br8}your moment carefully."
+ },
+ "002-0D71": {
+  "sha": "a19cb7d4535fb7efcb1288f364a50621f2058a34a7e92e0def11c871ecf8bb60",
+  "en": "Captain, this command orders{br8}the Nadesico to stand by, ending{br8}our actions for this turn."
+ },
+ "002-0DD4": {
+  "sha": "c91ef8af1f8282c1f7a7ba44c946166ff53819b7505225e0d66976c75589afcc",
+  "en": "It's a good choice if you've nothing{br8}left to do, or if you'd like to see{br8}what the enemy does next."
+ },
+ "002-0E3F": {
+  "sha": "897a4ce66124e3ba6999957452d8823aeb1e91ae4491eda4dc5872cd768b4042",
+  "en": "If you wish to wait, please{br8}select the command again."
+ },
+ "002-0E89": {
+  "sha": "3a6b94922b7887f8d94544311942c86da7dbdff26e4c60a62d3752a55d91e9f8",
+  "en": "This lists every unit on the map,{br8}friend and foe alike."
+ },
+ "002-0EC5": {
+  "sha": "d2481cc4371e88d4ab294a6780d958d6949e58c572e7683ee42dedf35cdcbb36",
+  "en": "Select a unit from the list{br8}to take a look at it."
+ },
+ "002-0F1D": {
+  "sha": "816777aa6bf7e0a6d88d07487d6bbda7cdead0eca708fad97676a544245dbec6",
+  "en": "This launches a missile strike,{br8}the Nadesico's standard attack."
+ },
+ "002-0F57": {
+  "sha": "8ddbb5ea20c8a288debd52198d14d51b8944cf195e73d0dd40cd9e281bd94449",
+  "en": "Missiles have several firing modes.{br8}You can only use modes up to the{br8}current level of the command gauge."
+ },
+ "002-0FD4": {
+  "sha": "eddf93f85236b4800c02c4f4d2ec86f836da3aaf665b6417a0f8bc129aeff664",
+  "en": "Choose a firing mode, then a target.{br8}Depending on the mode, your target{br8}may be out of range."
+ },
+ "002-1049": {
+  "sha": "e4c1dff7ff54037ea6bda12e657730587aafb6bcb9f1b2c1555061db6541b212",
+  "en": "To find a target, press left or right{br8}on the D-pad to look around for{br8}the enemy you want to attack."
+ },
+ "002-10A6": {
+  "sha": "36b3171b20726ae2c86fca00992323872623acf4663e28d7c3f0acfa1e406314",
+  "en": "We lock on automatically when an{br8}enemy nears the center of the screen.{br8}Press Confirm to attack."
+ },
+ "002-1115": {
+  "sha": "c092fb651156e36c464cfffac43c691bb6e1e272e0848101aef8119005466868",
+  "en": "Once locked on, press Confirm{br8}to see the attack forecast. Press{br8}Confirm again to go ahead."
+ },
+ "002-1194": {
+  "sha": "19274408c5cb08dac567d756811821e8580c4c99f3614bd104307c79d596b467",
+  "en": "Missiles are our standard attack.{br8}Work with your allies to learn new{br8}ways to fire them... firing modes."
+ },
+ "002-120D": {
+  "sha": "491d763b9ab685295449e40f660b92ea6846f6f645d6bdcbb267e67f76b42023",
+  "en": "Higher-level firing modes let you{br8}choose more powerful attacks."
+ },
+ "002-124F": {
+  "sha": "67a017d567951778fa35364336e3759a5500e6047e000b0bbdc91d4b3e1d0d90",
+  "en": "Each attack costs as many gauge{br8}levels as its firing mode, so the{br8}stronger the attack, the higher the cost."
+ },
+ "002-12C4": {
+  "sha": "2756c7e6c8f0d62bfc13902591f71c8fbfcc1b954e1cf14870e5eb03d7a2fc3c",
+  "en": "And the stronger the attack, the{br8}higher the missile bill, so... I'd be{br8}grateful if you'd show some restraint."
+ },
+ "002-1342": {
+  "sha": "f3569443e6e7db94e988ae943e67d2f75fda61464977f8907ca3ed5e2e9683bb",
+  "en": "Use this command to move{br8}the Nadesico around the battlefield."
+ },
+ "002-1386": {
+  "sha": "aa0efe651163249560ceb13321c094f1b941df686b6faf4e4aa8886a425639dc",
+  "en": "A movement bar will appear in front{br8}of the Nadesico. The tip of the bar{br8}marks your destination."
+ },
+ "002-13F3": {
+  "sha": "fc910dfae2ada8e41689a9583cef0974d27211393732c3e8764d0ed12f59133b",
+  "en": "Use the D-pad to adjust the bar's{br8}length and direction. Press Confirm{br8}to start moving."
+ },
+ "002-1456": {
+  "sha": "9871d8d5d0f4e1064f867188703dd15ca36cc9c1e79cd4396534c571b27e8486",
+  "en": "I'm afraid you can't move onto{br8}an obstacle or into the area{br8}immediately around another unit."
+ },
+ "002-14C1": {
+  "sha": "d6c424df631da62299421aace25c2dea35b90f9c236f9d2e435aa101c735b99c",
+  "en": "You can slip past an enemy unit,{br8}but it cuts your range considerably."
+ },
+ "002-1519": {
+  "sha": "355b5e8f341ec848ff4673aa0e58c8e77c9b94cb1b828a4680e66d2e18e466c3",
+  "en": "You may move once per turn.{br8}The farther you go, the more of{br8}the engine gauge you use."
+ },
+ "002-157C": {
+  "sha": "08e67ec90eda1e7cefe1e8c343cc2ba7a896f28fbdbe53a065431fb705c27b1e",
+  "en": "Movement determines how units{br8}are positioned relative to each other.{br8}It could make or break your plan."
+ },
+ "002-15F7": {
+  "sha": "3cc56cdfb30236a48dec8aaf51a671eef2d42affc4151b262065a0060a442280",
+  "en": "This fires the Gravity Blast,{br9}the Nadesico's most powerful weapon."
+ },
+ "002-1638": {
+  "sha": "2d6df26c6d5a07eff6046819a7c445a3366c31e71d1976925131f30578da2320",
+  "en": "The Gravity Blast is devastating,{br9}but you need at least 75% charge{br9}and you must fire before moving."
+ },
+ "002-16B9": {
+  "sha": "a723425da49b0d1065316911720d59a55c33516627753cfcf4d69ee66fd46455",
+  "en": "It's a double-edged sword, though.{br9}It drains much of the engine gauge."
+ },
+ "002-170C": {
+  "sha": "8240fdca511bd49a4a96c19e8d86e57573f03dc0f549c3a260355cdc9ac7a6a5",
+  "en": "Engine output is too low right now{br9}to fire the Gravity Blast."
+ },
+ "002-175B": {
+  "sha": "89485877cecce72ea5f68d89eb182bacf67932fbffb02a6492ecf052dd8dcd30",
+  "en": "To fire the Gravity Blast,{br9}the phase transition engine gauge{br9}must be at least 75% full."
+ },
+ "002-17BC": {
+  "sha": "a8a096f73ebdca17fd1dd8fc9d499681da0db8b98a1667e8fa6abc1cdff03a98",
+  "en": "That's the power of the Gravity Blast!{br8}An ultimate weapon indeed."
+ }
+}

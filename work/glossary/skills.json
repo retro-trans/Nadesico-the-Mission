@@ -1,0 +1,62 @@
+{
+ "超反応": {
+  "en": "Hyper Reflexes",
+  "menu": "134-24C5",
+  "description_table": "0E7D74"
+ },
+ "集中力": {
+  "en": "Focus",
+  "menu": "134-24CC",
+  "description_table": "0E7D80"
+ },
+ "弱点攻撃": {
+  "en": "Weak Point Strike",
+  "menu": "134-224A",
+  "description_table": "0E7D8C"
+ },
+ "必殺攻撃": {
+  "en": "Special Attack",
+  "menu": "134-2241",
+  "description_table": "0E7D98"
+ },
+ "精神障壁": {
+  "en": "Mental Barrier",
+  "menu": "134-2395",
+  "description_table": "0E7DA4"
+ },
+ "忍耐力": {
+  "en": "Endurance",
+  "menu": "134-238E",
+  "description_table": "0E7DB0"
+ },
+ "高速移動": {
+  "en": "Rapid Move",
+  "menu": "134-2438",
+  "description_table": "0E7DBC"
+ },
+ "移動力上昇": {
+  "en": "Move Up",
+  "menu": "134-2441",
+  "description_table": "0E7DC8"
+ },
+ "先制攻撃": {
+  "en": "First Strike",
+  "menu": "134-24D3",
+  "description_table": "0E7DD4"
+ },
+ "命中力上昇": {
+  "en": "Accuracy Up",
+  "menu": "134-2236",
+  "description_table": "0E7DE0"
+ },
+ "回避力上昇": {
+  "en": "Evasion Up",
+  "menu": "134-2383",
+  "description_table": "0E7DEC"
+ },
+ "予備電源起動": {
+  "en": "Backup Power",
+  "menu": "134-244C",
+  "description_table": "0E7DF8"
+ }
+}

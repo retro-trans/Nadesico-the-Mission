@@ -1,0 +1,17 @@
+press START 5
+advance 800
+shot
+press A 5
+advance 160
+press RIGHT 5
+advance 50
+press START 5
+advance 600
+shot
+press A 5
+advance 140
+press RIGHT 5
+advance 50
+press START 5
+advance 600
+shot

@@ -1,0 +1,31 @@
+{
+ "version": "0.1.24",
+ "size": [
+  640,
+  480
+ ],
+ "captures": [
+  "save-slot-024-en.png",
+  "load-slot-024-en.png"
+ ],
+ "labels": [
+  {
+   "id": "EX-08D2D0",
+   "text": "Capt.",
+   "x": 272,
+   "y": 192,
+   "width": 40,
+   "height": 16,
+   "advance": 38
+  },
+  {
+   "id": "runtime-player",
+   "text": "AAAAAA",
+   "x": 312,
+   "y": 192,
+   "height": 16,
+   "max_chars": 6
+  }
+ ],
+ "note": "Save prompt triggered on a diagnostic copy. Cold load on the standard GDI."
+}

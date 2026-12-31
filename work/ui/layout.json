@@ -1,0 +1,40 @@
+{
+  "resolution": [
+    640,
+    480
+  ],
+  "build": "0.1.2",
+  "speaker": {
+    "x": 138,
+    "y": 319,
+    "width": 164,
+    "height": 24
+  },
+  "dialogue": {
+    "x": 138,
+    "y": 347,
+    "width": 456,
+    "line_height": 28,
+    "lines": 3
+  },
+  "title_choices": {
+    "x": 230,
+    "y": 296,
+    "width": 180,
+    "line_height": 32,
+    "lines": 3
+  },
+  "choices": {
+    "x": 116,
+    "y": 134,
+    "width": 405,
+    "line_height": 56,
+    "example": "route-12.png"
+  },
+  "battle": {
+    "x": 148,
+    "y": 398,
+    "example": "route-21.png",
+    "texture": "STC2.PVR"
+  }
+}
