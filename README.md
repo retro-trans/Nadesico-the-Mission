@@ -8,17 +8,21 @@ Help proofread dialogue, check the crew's voices and test optional scenes. Share
 
 ## Play it
 
-**No patch has been published yet.** The current local build is **0.1.31**. It translates dialogue, menus, battle commands and movie captions. Voices and songs remain in Japanese. Some original artwork, logos and credit nameplates retain Japanese text.
+[Download English v0.8.0](https://github.com/retro-trans/Nadesico-the-Mission/releases/tag/v0.8.0), the first public patch. It translates dialogue, menus, battle commands and movie captions. Original voices and songs are unchanged. Some artwork, logos and credit nameplates retain Japanese text.
 
 ### Apply
 
-| Source | Local patch produced by the build |
+1. Open [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest), refresh the catalog and choose **Automatic**.
+2. Select the original Japanese CUE with all three BIN tracks beside it. Confirm **Martian Successor Nadesico: The Mission**, English **0.8.0**.
+3. Choose **GDI**, select a new output folder and click **Patch**. Open the resulting GDI in Flycast. Keep its tracks together.
+
+| Source | Full patch |
 | --- | --- |
-| Japanese Dreamcast GD-ROM T27901M V1.003, three raw BIN tracks | `Nadesico-English-0.1.31.dcp` |
+| Japanese Dreamcast T27901M V1.003, original CUE + 3 BIN tracks | [Nadesico-English-0.8.0.dcp](https://github.com/retro-trans/Nadesico-the-Mission/releases/download/v0.8.0/Nadesico-English-0.8.0.dcp) |
 
-Use a clean dump of your own game. Check the [track hashes](docs/debug_tools.md) before building. The [build guide](docs/BUILD.md) explains how to generate the patch and a playable disc together. The builder checks all 280 file deltas against the original files. External DCP installation remains unverified.
+For manual installation, download the DCP above. In Retro Trans, select the **DCP** tab, the original CUE and the downloaded DCP. Choose GDI and a new folder, then click **Patch**. Check [original track hashes](https://github.com/retro-trans/Nadesico-the-Mission/releases/download/v0.8.0/SOURCE-SHA256.txt) and [download checksums](https://github.com/retro-trans/Nadesico-the-Mission/releases/download/v0.8.0/SHA256SUMS.txt).
 
-For Flycast, open `work/output/English-0.1.31.gdi` with the generated `English-track03.iso` and original Track 1 and Track 2 BINs beside it. Cold boot with a backup of your VMU. Earlier English Earth saves loaded in testing. Avoid emulator states from older builds. Later saves and original consoles still need testing.
+Back up your VMU and cold boot. Earlier English Earth saves loaded during development. Avoid emulator states from older builds. Japanese saves, later saves and original consoles still need testing.
 
 ## Check the translation
 
@@ -62,4 +66,4 @@ Supply your own copy of the game. Noncommercial forks, changes and further trans
 
 All **11,578 static script entries** across 146 blocks have English text. The other 121 extracted locations are runtime speaker fields. The executable inventory has no pending entries. There are 203 spoken subtitle cues across 17 movies. See the [script](docs/script-status.json), [executable](docs/executable-status.json) and [movie](docs/movie-status.json) inventories.
 
-The 30 automated tests passed on 0.1.31. Flycast checks across 0.1.30 and 0.1.31 covered the training simulation, first Earth victory, Tulip battle, defeat and recovery, and VMU save and reload. Complete human proofreading, optional branches, endings and hardware testing remain open. See the [changelog](docs/CHANGELOG.md).
+The public patch uses the English game files from 0.1.31, which passed 30 automated tests. Flycast checks across 0.1.30 and 0.1.31 covered the training simulation, first Earth victory, Tulip battle, defeat and recovery, and VMU save and reload. Complete human proofreading, optional branches, endings and hardware testing remain open. See the [changelog](docs/CHANGELOG.md).

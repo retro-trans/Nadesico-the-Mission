@@ -200,3 +200,9 @@
 - Added the contributor guide, licenses and private repository setup for pow. Added English-only export and restore commands for the working inputs. Local game build remains 0.1.31.
 - Kept original discs, local builds, screenshots, working scripts and saves out of Git.
 - Verified that a clean checkout restored all 194 English inputs and reproduced the 0.1.31 data track byte for byte. Documented the local path metadata in DCP delta headers.
+
+## 0.8.0 - 2026-12-31
+
+- First public English patch for the Japanese Dreamcast disc T27901M V1.003. Use the original CUE and three BIN tracks. The English game files match 0.1.31.
+- Added the full DCP route for Retro Trans Automatic and registered the Dreamcast product ID. Removed machine-specific filenames from all 280 delta headers. Fixed ZIP timestamps for local builds.
+- No earlier public patch or upgrade is required. Back up your VMU before starting a new build.

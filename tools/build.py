@@ -2,7 +2,7 @@ from script import *
 import executable,font,zipfile,tempfile,shutil
 sys.path.insert(0,str(work/'deps'))
 import pyxdelta
-version='0.1.31'
+version='0.8.0'
 out=work/'output'
 def english(s):
     data=bytearray()
@@ -95,6 +95,18 @@ def verify(data,trans):
                 expected_image[start:start+len(expected)+1]=expected+b'\0'
             else:assert off==int(k[4:],16),k
     assert expected_image==data,'Unexpected script modifications'
+def portable_delta(data):
+    # pyxdelta stores absolute filenames in the optional VCDIFF application header.
+    assert data[:5]==b'\xd6\xc3\xc4\x00\x04'
+    size=0
+    for i in range(5,10):
+        size=(size<<7)|(data[i]&127)
+        if data[i]<128:
+            end=i+1+size
+            assert end<len(data)
+            return data[:4]+b'\0'+data[end:]
+    raise ValueError('Invalid VCDIFF header')
+
 def dcp(changes):
     with tempfile.TemporaryDirectory(dir=work) as tmp:
         tmp=Path(tmp)
@@ -108,7 +120,7 @@ def dcp(changes):
                 changed.write_bytes(data)
                 delta=tmp/(f[1:]+'.xdelta')
                 assert pyxdelta.run(str(clean),str(changed),str(delta))
-                z.write(delta,f[1:]+'.xdelta')
+                z.writestr(zipfile.ZipInfo(f[1:]+'.xdelta'),portable_delta(delta.read_bytes()),zipfile.ZIP_DEFLATED)
         with zipfile.ZipFile(path) as z:
             for f,data in changes.items():
                 delta=z.extract(f[1:]+'.xdelta',tmp/'apply')
