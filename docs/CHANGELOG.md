@@ -199,3 +199,4 @@
 
 - Added the contributor guide, licenses and private repository setup for pow. Added English-only export and restore commands for the working inputs. Local game build remains 0.1.31.
 - Kept original discs, local builds, screenshots, working scripts and saves out of Git.
+- Verified that a clean checkout restored all 194 English inputs and reproduced the 0.1.31 data track byte for byte. Documented the local path metadata in DCP delta headers.
